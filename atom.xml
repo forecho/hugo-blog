@@ -1,4 +1,81 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>forecho's Blog</title><link>https://blog.forecho.com/</link><description>Recent content on forecho's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Tue, 24 Nov 2026 17:30:00 +0800</lastBuildDate><atom:link href="https://blog.forecho.com/atom.xml" rel="self" type="application/rss+xml"/><item><title>连赢 12 天后一把亏光：Al Brooks 交易室社区的一场真实复盘</title><link>https://blog.forecho.com/why-winning-streaks-lead-to-blowups.html</link><pubDate>Tue, 24 Nov 2026 17:30:00 +0800</pubDate><guid>https://blog.forecho.com/why-winning-streaks-lead-to-blowups.html</guid><description>&lt;p>&lt;img src="https://imgant.forecho.com/2026/11/24/81ce4c05.png" alt="连赢 12 天后一把亏光：突然加仓、逆势开盘与报复交易的复盘">&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>forecho's Blog</title><link>https://blog.forecho.com/</link><description>Recent content on forecho's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Mon, 30 Nov 2026 18:00:00 +0800</lastBuildDate><atom:link href="https://blog.forecho.com/atom.xml" rel="self" type="application/rss+xml"/><item><title>用波段点分清趋势与震荡：Tim Fairweather 的逐根 K 线刻意练习</title><link>https://blog.forecho.com/price-action-swing-points-trend-vs-trading-range.html</link><pubDate>Mon, 30 Nov 2026 18:00:00 +0800</pubDate><guid>https://blog.forecho.com/price-action-swing-points-trend-vs-trading-range.html</guid><description>&lt;p>&lt;img src="https://imgant.forecho.com/2026/11/30/1d241873.png" alt="用波段点分清趋势与震荡：逐根 K 线刻意练习">&lt;/p>
+&lt;h2 id="引言">引言&lt;/h2>
+&lt;p>复盘看静态图的时候，趋势总是清楚得不行：这里是一段多头突破，那里是一条标准通道。可真到了实盘，K 线一根接一根往右跳的时候，脑子很容易犯迷糊——眼前这波回调到底是顺势上车的买点，还是趋势已经走坏、正在切入震荡区间？&lt;/p>
+&lt;p>最近翻到了 &lt;strong>Tim Fairweather&lt;/strong> 写的 &lt;em>Trade Like a Samurai&lt;/em>（像武士一样交易）系列第一篇，专门针对这个问题设计了一套盘前刻意练习：&lt;strong>用波段点（Swing Points）区分趋势与震荡区间&lt;/strong>。&lt;/p>
+&lt;p>简单交代一下作者背景。Tim 是澳洲全职日内交易员，也是 Al Brooks 价格行为社区（Brooks Price Action Discord）的管理员兼讲师，平时会在自己的网站 Zen Trading Tech 和 YouTube 频道分享训练方法。&lt;/p>
+&lt;p>说实话，光看他博客那篇原文挺容易一头雾水的——正文花了不少篇幅聊宫本武藏的《五轮书》和日本武士每天必练的「&lt;strong>基本功&lt;/strong>」（Kihon），真正的画图规则只塞在一张英文配图里，逐根 K 线的推演逻辑全放在了配套的 13 分钟 YouTube 视频里。我把文章、配图和视频字幕合在一起啃了一遍，觉得这套看似笨拙的「画框练习」非常实用，按自己的理解重新整理成这篇笔记。&lt;/p>
+&lt;h2 id="为什么复盘看得懂实盘总是慢半拍">为什么复盘看得懂，实盘总是慢半拍&lt;/h2>
+&lt;p>我们在收盘后的图表上画趋势，很容易不自觉地开「上帝视角」。比如看到下午走出了一波多头通道，随手就把方框或通道线往左一拉，直接包住最低点，觉得整段行情一目了然。&lt;/p>
+&lt;p>Tim 在视频里一针见血地指出了这种练法的毛病：&lt;strong>你在静态图上看到的漂亮通道，实盘里往往要走完一个半小时之后才看得出来。&lt;/strong> 光在收盘图上连高低点，到了实盘只会让你犹豫不决，因为你根本没练过「当下这一根 K 线走完时，我该认什么状态」。&lt;/p>
+&lt;p>他的解决思路是把盘前热身退回到最基础的动作：打开一张干净的白底标普 500 期货（ES）5 分钟图，关掉所有杂七杂八的指标，只留一根 &lt;code>20 EMA&lt;/code> 均线和 K 线编号，从开盘第 1 根 K 线开始，一根一根往右推，只练所谓的「&lt;strong>单根 K 线精度&lt;/strong>」（One-bar precision）——搞清楚究竟是哪一根 K 线正式确认了趋势，又是哪一根 K 线宣告趋势结束。&lt;/p>
+&lt;h2 id="这套练习怎么画波段点趋势线和红绿框">这套练习怎么画：波段点、趋势线和红绿框&lt;/h2>
+&lt;p>整套练习不看复杂形态，只用三条死规矩在图上做标记。&lt;/p>
+&lt;h3 id="1-盯微观波段点连孕线也算进去">1. 盯微观波段点，连孕线也算进去&lt;/h3>
+&lt;p>趋势的定义用最朴素的高低点关系：&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>多头趋势&lt;/strong>：更高的高点（HH）+ 更高的低点（HL）；&lt;/li>
+&lt;li>&lt;strong>空头趋势&lt;/strong>：更低的低点（LL）+ 更低的高点（LH）。&lt;/li>
+&lt;/ul>
+&lt;p>这里有一个实操细节很容易漏掉：&lt;strong>练习时看的是微观波段点（Micro Swing Points），连孕线（Inside Bar）也要算进去&lt;/strong>。&lt;/p>
+&lt;p>比如价格正在往上推，中间哪怕只停顿了一根孕线（高点没过前高、低点也没破前低），只要随后继续向上突破创出新高，刚才那根孕线的低点就算作一个新的微观波段低点。后面一旦有 K 线跌破这根孕线的低点，微观多头结构就算破了。空头趋势里看待孕线高点也是同理。&lt;/p>
+&lt;h3 id="2-趋势线画在防守侧专门用来看破位">2. 趋势线画在「防守侧」，专门用来看破位&lt;/h3>
+&lt;p>画趋势线时，多头和空头的画法正好相反：&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>多头趋势&lt;/strong>：把蓝色斜虚线画在波段低点&lt;strong>下方&lt;/strong>，按 &lt;code>1→2&lt;/code>、&lt;code>2→3&lt;/code> 顺次连接（通道线可以顺手画在上方），同时用水平虚线把每个波段低点向右延伸出去；&lt;/li>
+&lt;li>&lt;strong>空头趋势&lt;/strong>：把红色斜虚线画在波段高点&lt;strong>上方&lt;/strong>（通道线放下方），同样用水平虚线标出每个波段高点。&lt;/li>
+&lt;/ul>
+&lt;p>之所以把主趋势线放在防守侧（多头放下面、空头放上面），目的很直接：不是为了画出来好看，而是为了价格一旦反向穿透时，你第一眼就能看到结构破了。&lt;/p>
+&lt;h3 id="3-只从确认趋势的那根-k-线开始画框">3. 只从「确认趋势的那根 K 线」开始画框&lt;/h3>
+&lt;p>这是整套训练里最核心、也最反直觉的一条规矩：&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>绿色框（多头趋势）&lt;/strong>：先创出高点，回调做出更高的低点（HL），直到某根 K 线&lt;strong>向上突破前高、客观确认 HH + HL 成立&lt;/strong>，绿框才从&lt;strong>这一根确认 K 线&lt;/strong>开始画；后面一旦有 K 线向下跌破最新的微观波段低点或趋势线，绿框就在&lt;strong>跌破的那根 K 线&lt;/strong>立刻结束。&lt;/li>
+&lt;li>&lt;strong>红色框（空头趋势）&lt;/strong>：先创出低点，反弹做出更低的高点（LH），直到某根 K 线&lt;strong>向下跌破前低、确认空头结构成立&lt;/strong>，红框才从&lt;strong>这根跌破 K 线&lt;/strong>开始；后面一旦向上升破前一个波段高点（LH），红框就在那根 K 线结束。如果连着突破两个波段高点，说明空头已经彻底失效，盘面往往直接转多。&lt;/li>
+&lt;/ul>
+&lt;p>画完之后，很多人手痒想把方框往左拽回波段最高点或最低点——&lt;strong>练习时一定要忍住别拽&lt;/strong>。因为在实盘里，直到突破确认的那根 K 线走出来之前，趋势并没有成立。卡死这根起点 K 线，练的就是「从哪一根 K 线开始，盘面才正式允许我顺势找机会」。&lt;/p>
+&lt;p>那图上既没有绿框、也没有红框的&lt;strong>空白地带&lt;/strong>是什么？答案就是&lt;strong>震荡区间&lt;/strong>（Trading Range）。多头绿框刚被跌破时，市场并不会自动变成空头趋势；在空头老老实实走完「创新低 → 反弹做出更低高点 → 再跌破前低」之前，中间这段真空期一律默认按震荡区间对待。&lt;/p>
+&lt;h2 id="三个-es-实盘案例框画出来以后怎么指导下单">三个 ES 实盘案例：框画出来以后怎么指导下单&lt;/h2>
+&lt;p>规则看着简单，放到真实盘面里跑一遍，就能看出它怎么帮我们在盘中切换打法。下面顺着 Tim 给的三个 ES 案例逐个拆开看。&lt;/p>
+&lt;h3 id="案例一fomc-前的震荡日框一断就切换下单方式2025-年-10-月-29-日">案例一：FOMC 前的震荡日，框一断就切换下单方式（2025 年 10 月 29 日）&lt;/h3>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/11/30/02868b04.png" alt="2025 年 10 月 29 日 ES 5 分钟图：早盘短多破位后转短空，全天以震荡区间为主">&lt;/p>
+&lt;p>这天是美联储议息会议（FOMC）前的典型震荡日。开盘向上突破前一日高点，很快确认了一小段绿框；但走到 &lt;code>10:05&lt;/code> 左右，一根大阴线直接砸穿了前一个微观波段低点，绿框就此结束。&lt;/p>
+&lt;p>重点看 &lt;code>10:05 - 10:35&lt;/code> 中间那段空白区：绿框虽然破了，但红框并没有马上出来——因为市场只跌出了新低，还没完成「反弹做出更低高点（LH）再跌破前低」的确认动作。在这段真空期里，追涨杀跌最容易挨耳光，盘面呈现典型的震荡特征：买方在 K 线下方逢低接（Buy below），卖方在 K 线上方逢高卖（Sell above）。&lt;/p>
+&lt;p>一直等到 &lt;code>10:40&lt;/code> 前后，大阴线向下跌破前低（&lt;code>6,938.75&lt;/code> 一带），凑齐了更低的高点和更低的低点，红色空头框才正式亮灯。框一确认，空头就可以放心地在 K 线上方逢高挂单做空；直到 &lt;code>11:20&lt;/code> 后阳线连续突破两个波段高点，红框终结，盘面再次退回震荡，午盘 &lt;code>12:25&lt;/code> 后才又走出一段偏横向的小绿框。&lt;/p>
+&lt;p>整天画下来，红绿框都很短促，大部分时间落在空白区。盘中一旦画出这种节奏，就等于在提醒自己：今天大概率是震荡日，别拿着趋势单死扛，框外老老实实用区间交易的限价单思路处理。&lt;/p>
+&lt;h3 id="案例二喇叭口开盘与碎绿框配合-15-分钟图看清通道2023-年-4-月-6-日">案例二：喇叭口开盘与「碎绿框」，配合 15 分钟图看清通道（2023 年 4 月 6 日）&lt;/h3>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/11/30/02c2d267.png" alt="2023 年 4 月 6 日 ES 5 分钟图：早盘扩张三角形无框，突破后走出多段断续的小绿框">&lt;/p>
+&lt;p>第二个案例是我看完视频觉得最有收获的一段。&lt;/p>
+&lt;p>当天开盘前一个多小时走成了最难交易的&lt;strong>扩张三角形&lt;/strong>（先向下破新低，拉起来破新高，接着又跌回区间中间）。如果严格按「新高 + 更高低点 + 再创新高」的规矩来卡，前一个多小时在图上&lt;strong>连一个框都画不出来&lt;/strong>。这恰恰帮了大忙——既然多空两边都没确认出趋势，开盘那波上蹿下跳就全当洗盘看，能管住手少亏好几笔冤枉钱。&lt;/p>
+&lt;p>等到 &lt;code>11:30&lt;/code> 左右，市场走出开盘区间突破（Opening Range Breakout），拉出当天第一块干净的绿框。在这块绿框存续期间，顺势做突破入场是很顺畅的。&lt;/p>
+&lt;p>有意思的变化出在 &lt;code>12:15&lt;/code> 之后：下午价格明明一路推高到了 &lt;code>4,706&lt;/code>，可要是死抠 5 分钟图的每一根 K 线，你会发现每次创新高后的回调，都会轻微刺穿前一个微观波段低点（或孕线低点）。结果画出来不是一整块大绿框，而是&lt;strong>几块断断续续的小碎绿框&lt;/strong>，尾盘甚至还短暂冒出一小块红框。&lt;/p>
+&lt;p>Tim 解释了为什么这种「碎框」对实盘特别有用：&lt;strong>当一段趋势开始频繁跌破微观波段点时，说明它已经不是开盘那种强突破（Spike）了，而是降级成了一条斜向上的宽通道（或者说倾斜的震荡区间）&lt;/strong>。这时候最忌讳继续在高位挂 Stop 单追突破；看到绿框一直在断，你就知道该把手法切成通道模式——等回调再买，绝不追高。&lt;/p>
+&lt;p>那怎么防止因为 5 分钟图上框碎了、尾盘又冒出个小红框，就脑子一热去逆势摸顶做空呢？办法是&lt;strong>往上切一个周期，看 15 分钟图&lt;/strong>：&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/11/30/02f6c97c.png" alt="2023 年 4 月 6 日 ES 15 分钟图：过滤掉 5 分钟毛刺后，整个下午是一整块完整的大绿框">&lt;/p>
+&lt;p>在 15 分钟图上按一模一样的规则重画一遍，5 分钟里的那些小破位全被过滤掉了——从上午突破确认开始，一直到 &lt;code>15:00&lt;/code> 过后才第一次跌破波段低点，整整一下午就是一个完整的大绿框。&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/11/30/03311ce6.png" alt="把 15 分钟大绿框与通道投射回 5 分钟图">&lt;/p>
+&lt;p>把这个 15 分钟的大绿框投射回 5 分钟图，两张图合在一起分工就非常清楚了：&lt;strong>15 分钟大绿框定大方向&lt;/strong>（全天多头通道主导，尾盘那个极小的 5 分钟红框千万别去重仓硬空），&lt;strong>5 分钟的碎框定入场节奏&lt;/strong>（&lt;code>12:15&lt;/code> 之后别追突破，耐心等通道回调找买点）。&lt;/p>
+&lt;h3 id="案例三跳空低开却连走三段多头午后才转单边空头2025-年-8-月-25-日">案例三：跳空低开却连走三段多头，午后才转单边空头（2025 年 8 月 25 日）&lt;/h3>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/11/30/03735946.png" alt="2025 年 8 月 25 日 ES 5 分钟图：跳空低开后上午三度转多，13:25 后开启整个下午的单边大红框">&lt;/p>
+&lt;p>第三个案例是一天很容易把人做晕的反转行情。早盘大幅&lt;strong>跳空低开&lt;/strong>（Gap Down），很多人看到大缺口向下，第一反应就是找地方追空。&lt;/p>
+&lt;p>但如果老老实实从第 1 根 K 线往后数，开盘创出低点后根本没走出空头确认结构，反而先抬高高低点，在 &lt;code>10:00&lt;/code> 左右确认了一小段绿框；随后跌破孕线短暂转入一小段红框但很快失败，紧接着站上 &lt;code>20 EMA&lt;/code> 均线，在上午到中午又接连走出两段绿框（不少价格行为交易者会把上午这三次转多看成「三推」结构）。&lt;/p>
+&lt;p>照着框来做，早盘虽然跳空低开，但因为红框一直没确认、绿框反而先亮了，你就不会一开盘逆着眼前的买盘去乱空；绿框在的时候顺势短多或回调买，框一破就停手回到观望。&lt;/p>
+&lt;p>真正的空头主跌浪直到下午才来：&lt;code>13:00&lt;/code> 那根大阴线一口气砸穿了突破阳线与波段低点，把盘面打回「震荡或潜在转空」；随后经过小幅横盘和孕线停顿，向下跌破孕线与前低（&lt;code>13:25&lt;/code> 前后），&lt;strong>红色空头框正式启动&lt;/strong>。整个下午，空头途中的每一次停顿和孕线高点都没再被突破，红框一直延续到收盘。上午靠规则避开乱空保住心态，下午这一整块大红框足够吃饱。&lt;/p>
+&lt;h2 id="自己拿来练时要注意的几个边界">自己拿来练时要注意的几个边界&lt;/h2>
+&lt;p>如果打算把这套练习加进日常复盘，有几条边界得提前想清楚：&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>确认框是「方向许可」，不是无脑市价追单信号&lt;/strong>：Tim 在视频里专门提醒过，比如红框确认的那根跌破阴线，并不是让你闭着眼在它收盘下方 &lt;code>1 tick&lt;/code> 硬追进去，而是告诉你「从这根 K 线起，空头趋势确认了，现在开始找机会做空是合理的」。具体是在阴线上方挂限价单卖，还是等回调信号棒进场，还要结合均线距离和左侧支撑阻力来看。&lt;/li>
+&lt;li>&lt;strong>图表越素越好&lt;/strong>：Tim 给读者批改作业时提过一个硬要求——&lt;strong>白底图表，关掉除 &lt;code>20 EMA&lt;/code> 和 K 线编号（Bar Count）之外的所有指标&lt;/strong>。图上画满了别的线，注意力就不会放在最纯粹的高低点关系上。&lt;/li>
+&lt;li>&lt;strong>两个周期对照着练&lt;/strong>：只看 5 分钟图容易陷进毛刺里，只看 15 分钟图又容易进场太晚、止损太大。复盘时先在 5 分钟图上逐根抠完微观框，再切到 15 分钟图看一眼大框在哪，慢慢就能找到「大周期看趋势、小周期看它是突破还是通道」的节奏。&lt;/li>
+&lt;/ul>
+&lt;h2 id="总结">总结&lt;/h2>
+&lt;p>学价格行为学久了，脑子里很容易塞满各种形态名词，真到下单那一秒，却连最基本的「现在到底是趋势还是震荡」都没达成客观标准。&lt;/p>
+&lt;p>Tim Fairweather 这套练习好就好在足够「笨」：&lt;strong>不猜顶底、不事后拉框，就用高低点抬升/降低和微观拐点破位这两条硬标准，逼自己一棒一棒认清趋势从哪根 K 线真正开始、在哪根 K 线结束&lt;/strong>。绿框里只找买点，红框里只找卖点，框一破就承认市场退回了震荡区间，收起追突破的手；要是同方向接连画出好几个碎框，就知道行情已经磨成了通道，老老实实等回调。&lt;/p>
+&lt;p>规则本身几分钟就能看懂，真正拉开差距的，是每天开盘前愿不愿意花上十来分钟，遮住右边走势，一棒一棒把这套基本功练成肌肉记忆。后面复盘 ES 的时候，我打算先把这个动作加进自己的盘前热身里跑一段时间。&lt;/p>
+&lt;h2 id="参考来源">参考来源&lt;/h2>
+&lt;ul>
+&lt;li>原文：&lt;a href="https://zentradingtech.com/2025/10/31/trade-like-a-samurai-with-deliberate-practice-drills-trend-vs-trading-range-1-swing-points/">Trade Like a Samurai Scroll I: Swing Points – Zen Trading Tech&lt;/a>&lt;/li>
+&lt;li>配套视频：&lt;a href="https://www.youtube.com/watch?v=0QDPwiHw8OE">How to Trade Swing Points: Scroll I - Trade Like a Samurai (YouTube)&lt;/a>&lt;/li>
+&lt;li>原文高清图表（TradingView）：&lt;a href="https://www.tradingview.com/x/SztB8Rk6/">案例一（2025-10-29）&lt;/a>、&lt;a href="https://www.tradingview.com/x/tGXXzlC6/">案例二 5m（2023-04-06）&lt;/a>、&lt;a href="https://www.tradingview.com/x/QGt5FpKK/">案例二 15m（2023-04-06）&lt;/a>、&lt;a href="https://www.tradingview.com/x/pLijEHVl/">案例三（2025-08-25）&lt;/a>&lt;/li>
+&lt;/ul></description></item><item><title>连赢 12 天后一把亏光：Al Brooks 交易室社区的一场真实复盘</title><link>https://blog.forecho.com/why-winning-streaks-lead-to-blowups.html</link><pubDate>Tue, 24 Nov 2026 17:30:00 +0800</pubDate><guid>https://blog.forecho.com/why-winning-streaks-lead-to-blowups.html</guid><description>&lt;p>&lt;img src="https://imgant.forecho.com/2026/11/24/81ce4c05.png" alt="连赢 12 天后一把亏光：突然加仓、逆势开盘与报复交易的复盘">&lt;/p>
 &lt;h2 id="引言">引言&lt;/h2>
 &lt;p>学价格行为学（Price Action）的人，大概都踩过或者怕踩同一个坑：&lt;strong>连赢了一两周，顺手得不行，结果某一天突然大亏，紧接着上头想翻本，一把把前面赚的吐光，甚至直接爆仓。&lt;/strong>&lt;/p>
 &lt;p>今天在 Al Brooks 交易室的 Discord 群里，刚好撞见一场特别真实的现场复盘。一位群友连着 12 天没亏钱，结果直接从 4 手跳加到 10 手，开盘连损三单后又 15 手报复性反手，一天把两周利润全部打光。&lt;/p>
@@ -1647,70 +1724,4 @@ MES 张数 = 计划单笔风险 ÷ (止损点数 × $5)
 &lt;p>所以这条线不只是个进场点，它还在持续告诉你：现在到底是谁占上风、该顺势还是该反转。背景判断对了，后面就顺了：趋势里别老惦记着抓反转，震荡里别去追突破。这也是为什么他每天在图上画一大堆缺口，画顺手了，扫一眼就能定方向。&lt;/p>
 &lt;h2 id="写在最后">写在最后&lt;/h2>
 &lt;p>把这件事说穿，其实就一句话：&lt;strong>z 说的缺口不是价格上的空白，是被套的人的成本线。&lt;/strong> 想通这一点，那根线为什么画在那、为什么挑那几根 K 线、画出来又拿它判断什么，基本就都通了。&lt;/p>
-&lt;p>他的主页在 &lt;a href="https://space.bilibili.com/101513971">B 站 @z 说交易&lt;/a>，缺口分了两期讲，想看原片可以去翻。我这篇只是把自己看懂的部分用更直白的话复述一遍，难免有理解偏差，一切以他的原片为准。&lt;/p></description></item><item><title>富途、老虎之后，大陆用户还能怎么买美股：我会试试 Bitget 美股代币</title><link>https://blog.forecho.com/buy-us-stocks-with-usdt-bitget-stock-tokens.html</link><pubDate>Mon, 22 Jun 2026 14:00:00 +0800</pubDate><guid>https://blog.forecho.com/buy-us-stocks-with-usdt-bitget-stock-tokens.html</guid><description>&lt;p>&lt;img src="https://imgant.forecho.com/2026/06/21/10cda0f5.png" alt="用 USDT 买美股：富途、老虎之后的新路 · Bitget 美股代币">&lt;/p>
-&lt;h2 id="引言">引言&lt;/h2>
-&lt;p>最近总有人问我同一个问题：富途、老虎之后，大陆身份还能怎么买美股？&lt;/p>
-&lt;p>传统券商这条路没断，但门槛肉眼可见地变高。要海外地址证明，要银行卡跨境入金，到账等一两个工作日，还要扛汇兑损耗。我自己开美国期货账户的时候，光一个「补地址证明」就卡了很久。&lt;/p>
-&lt;p>所以我开始看另一条路：用 USDT 直接买美股代币。先把话说在前面，Bitget 的美股 2.0 是我目前看过最完整的方案，但它&lt;strong>本质是 1:1 映射美股的 RWA 代币，不是让你在美国券商真实开户持股&lt;/strong>。这条边界搞不清楚，后面很容易用错。&lt;/p>
-&lt;blockquote>
-&lt;p>文中注册链接是我的专属渠道链接。美股相关产品价格波动大，这篇只是我的研究笔记，不构成投资建议。&lt;/p>
-&lt;/blockquote>
-&lt;h2 id="你买到的到底是什么">你买到的到底是什么&lt;/h2>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/06/21/9998b04f.png" alt="你买的是 1:1 映射美股的代币，不是真实股权">&lt;/p>
-&lt;p>这点我想放最前面讲，因为太多人会想当然。&lt;/p>
-&lt;p>Bitget 美股代币，比如 &lt;code>rAAPL&lt;/code>、&lt;code>rTSLA&lt;/code>，价格、流动性、分红、拆股都按 1:1 映射传统美股。但你手里拿的是链上代币化的「受益权凭证」，不是底层股票的直接所有权。&lt;/p>
-&lt;p>把链路拆开看就清楚了。底层股票由 FINRA 注册、SIPC 成员的托管经纪商持有，最终在 DTCC 登记。这部分股票装在一个独立的破产隔离 SPV 里，唯一用途就是 1:1 持有底层股票，只有用户对它有第一顺位追索权。发行方是 Parsa Financial Services (Pty) Ltd，依南非《2002 金融咨询与中介服务法》第 8 条持牌。透明度上，有第三方美国持牌审计公司每天核对链上代币数量和实际持股数量，网站上能查到实时抵押比例。&lt;/p>
-&lt;p>说白了，涨跌、分红、拆股这些经济收益 1:1 给你，但法律意义上的股权和投票权不归你。这跟在富途买一股苹果，是两种东西。&lt;/p>
-&lt;h2 id="它解决了哪些痛点">它解决了哪些痛点&lt;/h2>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/06/21/9a93b62a.png" alt="开户、出入金、门槛、交易时间、账户：传统券商 vs Bitget">&lt;/p>
-&lt;p>对照传统券商看一圈（上图），真正打动我的就两点。&lt;/p>
-&lt;p>一是开户和出入金的门槛几乎没了：手机号加身份证、秒级通过，USDT 直接进出、7×24 到账，不用海外地址证明，也不碰跨境银行卡和汇兑损耗。二是起投低又灵活，1 USDT 起、支持碎股，想配一点英伟达不用先攒够一整股，还能一个账户把现货、合约、加密货币放一起管。&lt;/p>
-&lt;p>交易时间虽然是 7×24，但有个心眼得留：美股传统交易所休市、盘前盘后那会儿流动性本来就薄，大额单别硬冲。&lt;/p>
-&lt;h2 id="三种玩法">三种玩法&lt;/h2>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/06/21/9b8ef1cc.png" alt="现货、合约、Pre-IPO，分清楚再下手">&lt;/p>
-&lt;p>Bitget 美股 2.0 不是一个产品，是认购、现货、合约、理财一整套。普通人主要碰前三个，玩法和风险差别很大，别混着用。&lt;/p>
-&lt;h3 id="现货代币想长期拿就用它">现货代币：想长期拿就用它&lt;/h3>
-&lt;p>想长线拿、吃分红的，用这个。价格 1:1 映射，股息实时到账、现金股息自动折成 USDT，T+0、支持碎股，关键是没有资金费率。主流标的基本都覆盖了，AAPL、TSLA、NVDA、QQQ、SPY 这些想买都买得到。&lt;/p>
-&lt;p>所以&lt;strong>长线持仓我会优先用现货&lt;/strong>：没有资金费率损耗，还能拿股息。&lt;/p>
-&lt;h3 id="永续合约要做空加杠杆才用">永续合约：要做空、加杠杆才用&lt;/h3>
-&lt;p>想做空、加杠杆才用永续，最高 100x。报价来自多家传统市场数据源，机制上没太大惊喜，真正要记住的是两个坑。&lt;/p>
-&lt;p>一个是跳空：传统市场开盘高开或低开，可能直接穿仓爆仓，开盘前得盯紧标的、及时补保证金。另一个是资金费率：每 8 小时结算一次，单边行情下费率会涨，长期扛单光这一项就磨掉一层。所以&lt;strong>想长期拿就别用合约，回现货&lt;/strong>。&lt;/p>
-&lt;h3 id="ipo-prime上市前打新">IPO Prime：上市前打新&lt;/h3>
-&lt;p>想博 Pre-IPO 的可以看看。不分 VIP，符合条件就能参与，按投入比例分配、避免大资金垄断，历史项目里有 SpaceX、OpenAI 这种平时根本碰不到的标的。&lt;/p>
-&lt;p>但边界要钉死：认购的是发行方对你的债务凭证，不是真实股票，没有投票分红权；万一标的没在约定期限内完成 IPO 或被收购，按协议里的备用条款兑付。本金可能亏，只投能承受损失的钱。&lt;/p>
-&lt;h2 id="费率">费率&lt;/h2>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/06/21/9c966763.png" alt="现货一口价 0.05%，合约还要算资金费率">&lt;/p>
-&lt;p>别只盯着「一口价」三个字，拆开看更清楚。&lt;/p>
-&lt;p>现货优惠期内不分 VIP、一口价，口径干净——有些平台现货还要另收单边平台费，对比之下舒服不少，这个优惠到 8 月 30 日。合约则要在挂单 / 吃单费之外，再叠加每 8 小时的资金费率，长期持仓一定要把这块算进成本。VIP 等级按近 30 天交易量或资产折算，越高费率越低，短线高频的人这点差距比想象中大。&lt;/p>
-&lt;h2 id="上手三步">上手三步&lt;/h2>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/06/21/9d8f4798.png" alt="注册、充 USDT、进美股专区下单">&lt;/p>
-&lt;p>整个流程比传统券商简单太多。&lt;/p>
-&lt;p>第一步，注册和实名。用&lt;a href="https://partner.zysh.xyz/bg/QKMD9M">我的专属渠道链接&lt;/a>注册 Bitget，下载 App，手机号或邮箱注册，做 KYC（建议用护照），不需要海外地址证明。&lt;/p>
-&lt;p>第二步，充 USDT。法币买币或者链上转账都行，把 USDT 充进现货账户。链上充值记得选对网络，别充错链。&lt;/p>
-&lt;p>第三步，进美股专区下单。首页搜「美股」「股票」或者具体标的（Apple、Tesla、NVIDIA），选现货代币或合约，输数量、确认下单。持仓在资产页看，股息自动到账，随时能交易或提现。&lt;/p>
-&lt;h2 id="转仓加速计划老券商的仓位搬过来有补贴">转仓加速计划：老券商的仓位搬过来有补贴&lt;/h2>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/06/22/d1ec3018.png" alt="从富途、老虎等券商转仓到 Bitget，按市值阶梯补贴转仓费">&lt;/p>
-&lt;p>写这篇的时候正好赶上 Bitget 上线了一个限时活动，顺手记一下。如果你本来就在富途、老虎这些券商有美股仓位，现在转到 Bitget 美股账户能领一笔转仓费补贴，转得越多封顶越高，具体券商、档位和报名时间都在上图。&lt;/p>
-&lt;p>几个容易忽略的细节：补贴是按你实际付的转仓费来补、不是直接送钱，档位只是上限；券商那边的账户名要和 Bitget 实名一致，对不上不认；补贴以 USDT 现金券发放、每周一一发，转仓失败或卡在第三方延迟的不算数，同一笔费用也不能重复领。报名得先做完 KYC，活动规则随时可能调整，以&lt;a href="https://www.bitget.com/zh-CN/support/articles/12560603886156">官方公告&lt;/a>为准。&lt;/p>
-&lt;h2 id="几个容易踩的坑">几个容易踩的坑&lt;/h2>
-&lt;p>说几个我自己会特别注意的地方。&lt;/p>
-&lt;p>最大的误区，是把 rToken 当成「我在美国真实持有这只股票」。它是受益权凭证，涨跌分红的钱你能拿到，但没有股东投票权，追索对象是 SPV 持有的底层股票。如果你的需求是真实股权，比如某些身份或税务安排，这条路不适合。&lt;/p>
-&lt;p>第二个，是图省心拿合约长期扛单。合约有资金费率，单边行情下越扛越亏，长期持有一律回现货。&lt;/p>
-&lt;p>第三个，是盘前盘后挂大额市价单。这些时段流动性薄，大额交易优先用限价单锁价，或者拆单、等常规交易时段，别用大额市价单去吃滑点。&lt;/p>
-&lt;p>还有税。股息默认被托管经纪商预扣 30%，各国一致。交易所得平台不代扣，按自己所在地情况自行申报，别拖到出问题才补。&lt;/p>
-&lt;h2 id="资金安全怎么看">资金安全怎么看&lt;/h2>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/06/21/9fb77ae5.png" alt="破产隔离 SPV、每日审计、用户保护基金">&lt;/p>
-&lt;p>我不会因为「100% 担保」四个字就放心，但 Bitget 这套结构相对清楚：资产兑付担保、规模可观的用户保护基金和风险准备金、按月披露储备证明并支持默克尔树验证，底层股票还装在独立破产隔离 SPV 里、每天第三方审计（具体数额见上图）。&lt;/p>
-&lt;p>真正得自己拎清楚的是边界：SIPC 保护的是 SIPC 成员券商处的客户账户，它的直接客户是托管层，终端用户这一层是 Bitget 自己兜底，别把它等同于「我在美国券商受 SIPC 保护」。另外平台会限制受制裁、受监管地区的访问，下单前确认自己所在地在不在允许范围。&lt;/p>
-&lt;h2 id="我的结论">我的结论&lt;/h2>
-&lt;p>路子是通的。富途、老虎之外，用 USDT 买美股代币确实是一条现实可行的新路，开户和出入金体验对大陆用户友好太多。但本质得认清，你买的是 1:1 映射的 RWA 代币，不是真实股权，没有投票权，股息预扣 30%，想明白再上车。&lt;/p>
-&lt;p>品种别用错：长线拿现货代币，做空或加杠杆才用合约，Pre-IPO 只投能承受损失的钱。真要开始，先小额把全流程跑通，注册、KYC、充一点 USDT、买一笔现货、试一次提现，走顺了再加仓。&lt;/p>
-&lt;p>想试的话，可以用&lt;a href="https://partner.zysh.xyz/bg/QKMD9M">我的专属渠道链接&lt;/a>注册。开户、KYC、出入金这些步骤有不懂的，欢迎进&lt;a href="https://t.me/+Kj7IrxBZtOk3YTk1">开户交流 Telegram 群&lt;/a>一起问。先把流程跑顺，再谈策略。&lt;/p>
-&lt;h2 id="参考链接">参考链接&lt;/h2>
-&lt;ul>
-&lt;li>&lt;a href="https://www.bitget.com/">Bitget 官网&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://www.bitget.com/zh-CN/support/articles/12560603886156">美股转仓加速计划（官方公告）&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://partner.zysh.xyz/bg/QKMD9M">我的专属注册渠道&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://t.me/+Kj7IrxBZtOk3YTk1">开户交流 Telegram 群&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://docs.qq.com/doc/DT1BJQkppTU1ydnRF">富途、老虎之后，大陆投资者还能怎么投资美股？（腾讯文档）&lt;/a>&lt;/li>
-&lt;/ul></description></item></channel></rss>
+&lt;p>他的主页在 &lt;a href="https://space.bilibili.com/101513971">B 站 @z 说交易&lt;/a>，缺口分了两期讲，想看原片可以去翻。我这篇只是把自己看懂的部分用更直白的话复述一遍，难免有理解偏差，一切以他的原片为准。&lt;/p></description></item></channel></rss>
