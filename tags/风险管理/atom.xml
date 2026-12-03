@@ -1,4 +1,8 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>风险管理 on forecho's Blog</title><link>https://blog.forecho.com/tags/%E9%A3%8E%E9%99%A9%E7%AE%A1%E7%90%86.html</link><description>Recent content in 风险管理 on forecho's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Thu, 27 Aug 2026 01:00:00 +0800</lastBuildDate><atom:link href="https://blog.forecho.com/tags/%E9%A3%8E%E9%99%A9%E7%AE%A1%E7%90%86/atom.xml" rel="self" type="application/rss+xml"/><item><title>玩了 1 年半 Prop Firm，我才搞懂考试号和出金号的玩法</title><link>https://blog.forecho.com/prop-firm-evaluation-and-funded-account-strategy.html</link><pubDate>Thu, 27 Aug 2026 01:00:00 +0800</pubDate><guid>https://blog.forecho.com/prop-firm-evaluation-and-funded-account-strategy.html</guid><description>&lt;h2 id="引言">引言&lt;/h2>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>风险管理 on forecho's Blog</title><link>https://blog.forecho.com/tags/%E9%A3%8E%E9%99%A9%E7%AE%A1%E7%90%86.html</link><description>Recent content in 风险管理 on forecho's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Thu, 03 Dec 2026 13:30:00 +0800</lastBuildDate><atom:link href="https://blog.forecho.com/tags/%E9%A3%8E%E9%99%A9%E7%AE%A1%E7%90%86/atom.xml" rel="self" type="application/rss+xml"/><item><title>为什么看对了方向还是亏钱：从 MAE 止损数据、两次出局原则到挂单即忘</title><link>https://blog.forecho.com/why-you-still-cant-make-money-even-if-you-read-the-market-right.html</link><pubDate>Thu, 03 Dec 2026 13:30:00 +0800</pubDate><guid>https://blog.forecho.com/why-you-still-cant-make-money-even-if-you-read-the-market-right.html</guid><description>&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/3959da1a.png" alt="看对方向为什么还是亏钱：MAE 止损实证、两次出局与挂单即忘">&lt;/p>
+&lt;h2 id="引言">引言&lt;/h2>
+&lt;p>整本《Nine Transitions》最打动我的部分，其实不是前面那些精巧的 &lt;code>A2&lt;/code> 或 &lt;code>W1P&lt;/code> 形态，而是原书第一章占了整整 55 页篇幅的「交易心理学与执行护栏」（第 34–88 页），外加后面他拿自己上百笔实盘交割单算出来的止损统计。&lt;/p>
+&lt;p>交易做久了的人，几乎都掉进过同一个让人抓狂的怪圈：收盘看图，今天的大方向我明明看对了，甚至连拐点都在我计划的区域里；可翻开账户一看却是绿油油的亏损——要么止损塞得太近被一脚扫掉，要么怕回吐刚赚两跳就跑了，要么连亏两笔以后心态炸裂，在止损位赌气原地反手，半小时把一周的利润全赔光。&lt;/p>
+&lt;p>以前写总结时，我也爱写点「克服恐惧、保持耐心」之类的场面话；可真到了盘中上头那一秒，鸡汤是一点用都没有的。Cadaver 最厉害的地方，是他从来不指望靠意志力去压制人性，而是直接用&lt;strong>硬邦邦的统计数字和死规矩&lt;/strong>，把你在盘中犯浑的空间物理锁死。&lt;/p></description></item><item><title>玩了 1 年半 Prop Firm，我才搞懂考试号和出金号的玩法</title><link>https://blog.forecho.com/prop-firm-evaluation-and-funded-account-strategy.html</link><pubDate>Thu, 27 Aug 2026 01:00:00 +0800</pubDate><guid>https://blog.forecho.com/prop-firm-evaluation-and-funded-account-strategy.html</guid><description>&lt;h2 id="引言">引言&lt;/h2>
 &lt;p>我玩 Prop Firm（期货自营交易）已经一年半了，前后买号花了不少钱，却一直没有顺利通过考试拿到出金。&lt;/p>
 &lt;p>前几天我看了一期专门讲期货自营交易底层逻辑和数学计算的视频，看完之后整个人愣住了。我才意识到，我这一年半完全在用做实盘和出金号的思路在打考试号。&lt;/p>
 &lt;p>我平时特别怕自己亏钱上头，所以在软件里设了 &lt;code>$350&lt;/code> 的每日亏损上限（PDLL），一旦触发平台就自动锁号，同时还严格限制了 MNQ 和 MES 的最大持仓张数。这套防守机制确实保护了我——我 8 月份做了 16 个交易日，总盈利 &lt;code>$1,516.58&lt;/code>，盈利日占比 &lt;code>62.5%&lt;/code>。但它同时也把考试过程拉得无比漫长：每天赚一点、亏一点就锁号，平均一天推进 &lt;code>$94.79&lt;/code>，要打满 &lt;code>$3,000&lt;/code> 的目标需要连续奋战 30 多个交易日。&lt;/p>
@@ -7,21 +11,7 @@
 &lt;h2 id="引言">引言&lt;/h2>
 &lt;p>最近打 PA（价格行为）的自营考试号，本来还差 300 刀就通关了，结果又爆仓了。&lt;/p>
 &lt;p>复盘下来原因特别老套：方向做反了，不甘心止损，开始逆市加仓想把均价拉回来打平，结果遇到单边突破，仓位越来越重，一波直接带走。&lt;/p>
-&lt;p>亏完之后我老实了。靠自律和意志力去克制「上头加仓」真的很扯淡，人在情绪上头的时候根本没有理智可言。最管用的办法，还是利用 TopstepX、TradeSea、Tradovate 这类平台自带的风控硬设置，在系统层面把犯错的通道直接焊死。&lt;/p></description></item><item><title>为什么你看对了方向，还是赚不到钱</title><link>https://blog.forecho.com/why-you-still-cant-make-money-even-if-you-read-the-market-right.html</link><pubDate>Tue, 31 Mar 2026 23:10:00 +0800</pubDate><guid>https://blog.forecho.com/why-you-still-cant-make-money-even-if-you-read-the-market-right.html</guid><description>&lt;h2 id="系列导航">系列导航&lt;/h2>
-&lt;p>这一组文章建议按顺序阅读：&lt;/p>
-&lt;ul>
-&lt;li>&lt;a href="https://blog.forecho.com/how-to-read-the-open-first-30-minutes.html">开盘 30 分钟怎么读盘：跳空、第一根 K 线与当天主方向&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://blog.forecho.com/first-reversal-and-first-pullback.html">1Rev 与 1PB：开盘后最重要的两类机会&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://blog.forecho.com/what-is-a2-price-action-setup.html">A2 是什么：最值得先练的价格行为 setup&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://blog.forecho.com/most-breakouts-fail-trading-range-playbook.html">大多数突破都会失败：区间行情里值得做的机会&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://blog.forecho.com/trend-day-hard-trend-soft-trend-playbook.html">趋势日怎么做：硬趋势、软趋势与 Spike and Channel&lt;/a>&lt;/li>
-&lt;li>&lt;strong>为什么你看对了方向，还是赚不到钱（当前）&lt;/strong>&lt;/li>
-&lt;/ul>
-&lt;h2 id="引言">引言&lt;/h2>
-&lt;p>交易里最难受的一类单子，是方向看对了，账户没赚钱。&lt;/p>
-&lt;p>价格后来确实按你的预期走，但你已经被洗出去了；刚有一点浮盈，你先跑了；入场位置还可以，止损放得太近；本来是波段 setup，最后被你做成了一个小 scalp。&lt;/p>
-&lt;p>这种亏损会让人怀疑自己只差一点运气。实际大多是执行问题。&lt;/p>
-&lt;p>方向判断只是交易的一部分。把判断变成结果，靠的是进场、止损、仓位、出场和持仓管理。&lt;/p></description></item><item><title>交易心理学深度剖析：真正决定盈亏的，不是技术而是你怎么面对亏损</title><link>https://blog.forecho.com/trading-psychology-deep-analysis.html</link><pubDate>Tue, 31 Mar 2026 16:30:00 +0800</pubDate><guid>https://blog.forecho.com/trading-psychology-deep-analysis.html</guid><description>&lt;h2 id="引言">引言&lt;/h2>
+&lt;p>亏完之后我老实了。靠自律和意志力去克制「上头加仓」真的很扯淡，人在情绪上头的时候根本没有理智可言。最管用的办法，还是利用 TopstepX、TradeSea、Tradovate 这类平台自带的风控硬设置，在系统层面把犯错的通道直接焊死。&lt;/p></description></item><item><title>交易心理学深度剖析：真正决定盈亏的，不是技术而是你怎么面对亏损</title><link>https://blog.forecho.com/trading-psychology-deep-analysis.html</link><pubDate>Tue, 31 Mar 2026 16:30:00 +0800</pubDate><guid>https://blog.forecho.com/trading-psychology-deep-analysis.html</guid><description>&lt;h2 id="引言">引言&lt;/h2>
 &lt;p>很多人一提到交易心理，第一反应是“控制情绪”。这句话没错，但太浅了。&lt;/p>
 &lt;p>我越来越确认一件事：&lt;strong>交易心理并不是在下单那一刻靠意志力压住情绪，而是在下单之前，就用规则、风险上限和执行流程，把情绪能破坏你的空间压缩到最小。&lt;/strong>&lt;/p>
 &lt;p>真正让交易员持续亏损的，往往不是不会看图，也不是完全没有方法，而是明明知道该怎么做，到了盘中却做不出来：该止损的时候犹豫，不该追的时候手痒，连亏两笔之后开始报复性交易，连续顺利几天之后又突然自信膨胀。&lt;/p>
