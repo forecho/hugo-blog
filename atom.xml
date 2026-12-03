@@ -19,12 +19,16 @@
 &lt;p>看上面这张原书散点图（在 &lt;code>ES&lt;/code> 上 &lt;code>1&lt;/code> 跳等于 &lt;code>$12.50&lt;/code>，所以横轴的 &lt;code>$0&lt;/code>、&lt;code>$12.5&lt;/code>、&lt;code>$25&lt;/code>、&lt;code>$37.5&lt;/code>、&lt;code>$50&lt;/code> 刚好对应逆向回撤 &lt;strong>&lt;code>0&lt;/code> 跳、&lt;code>1&lt;/code> 跳、&lt;code>2&lt;/code> 跳、&lt;code>3&lt;/code> 跳、&lt;code>4&lt;/code> 跳&lt;/strong>）：&lt;/p>
 &lt;p>视觉冲击力太强了——&lt;strong>超过 90% 的优质盈利单，密密麻麻全挤在最左边 &lt;code>0&lt;/code> 到 &lt;code>4&lt;/code> 跳（&lt;code>$0–$50&lt;/code>）那五列里！&lt;/strong> 一旦某笔单子触发成交后，逆着你的方向回撤超过了 &lt;code>4&lt;/code> 跳，最终还能侥幸翻盘赚钱的概率直接暴跌到不足 &lt;code>10%&lt;/code>；而在那不到一成的侥幸单里，最后能跑出 &lt;code>10&lt;/code> 跳（&lt;code>2.5&lt;/code> 点）以上像样利润的，一百多笔里总共只有可怜的 &lt;strong>3 笔&lt;/strong>！&lt;/p>
 &lt;p>这个数据直接打醒了我：真正抓在日内主拐点上的顶级信号棒，一旦突破触发就会迅速脱离成本区，根本不会回头深蹲。如果你奔着抓波段进场，结果价格回头逆着你走了五六跳以上，说明你这枪大概率打偏了，这时候用 &lt;strong>&lt;code>5&lt;/code> 跳（标准信号棒）或 &lt;code>6&lt;/code> 跳（&lt;code>-1.5&lt;/code> 点，针对内包或微重叠棒）的固定止损&lt;/strong>痛快认赔，一点都不冤枉（当然，如果你交易的是当前五六千点的 &lt;code>ES&lt;/code> 或高波动时段，必须拉出自己的交割单统计专属的 &lt;code>MAE&lt;/code> 跳数，而不是机械照搬十年前的绝对值）。&lt;/p>
+&lt;p>对照同一天（原书第 391 页，2012 年 7 月 16 日）配套的这张 &lt;code>ES&lt;/code> 日内实盘原图看更直观——当天全天真正值得出手的四个主级别拐点：&lt;code>b8&lt;/code> 逆向回撤 &lt;code>4&lt;/code> 跳、&lt;code>b23&lt;/code> 回撤 &lt;code>2&lt;/code> 跳、&lt;code>b40&lt;/code>（&lt;code>+2.5&lt;/code> 首仓落袋并抱到 &lt;code>b59&lt;/code>）更是夸张的 &lt;strong>&lt;code>0&lt;/code> 跳零回撤&lt;/strong>，&lt;code>b59&lt;/code> 回撤 &lt;code>1&lt;/code> 跳，全部严丝合缝落在 &lt;code>5&lt;/code> 跳止损保护圈以内：&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/9fc50b81.png" alt="原书第 391 页实盘原图（2012-07-16）：全天四大主拐点（b8 / b23 / b40 / b59）触发后逆向回撤均 ≤ 4 跳">&lt;/p>
 &lt;h2 id="三道硬护栏两次出局熔断挂单即忘与波段九大离场线">三道硬护栏：两次出局熔断、挂单即忘与波段九大离场线&lt;/h2>
 &lt;p>有了 &lt;code>MAE&lt;/code> 止损标尺打底，再配上原书第 13 页的「&lt;strong>两次出局原则&lt;/strong>」（Two Strikes）和第 15 页的「&lt;strong>十倍法则&lt;/strong>」（Rule of Ten），整套风控护栏就严丝合缝了：&lt;/p>
 &lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/3a4ed9ed.png" alt="把方向看对变成账户盈利：止损数学、两次出局熔断与十倍进阶护栏">&lt;/p>
 &lt;p>图里的具体概率分布和解锁指标已经列得很清楚了，我只补充三条自己在实盘执行时感触最深的细则。&lt;/p>
 &lt;h3 id="1-为什么25-两次出局专治账户暴毙">1. 为什么「2/5 两次出局」专治账户暴毙&lt;/h3>
 &lt;p>看左边那张概率表最反直觉的一点：就算你的系统长期每天能稳赚 &lt;code>+1&lt;/code> 个点的正期望值，&lt;strong>依然有接近一半的日子你当天第一笔单子就会亏钱，有高达 &lt;code>38%&lt;/code> 的日子你会因为触发「满 2 损停手」而带着 &lt;code>-3&lt;/code> 点或 &lt;code>-1&lt;/code> 点的亏损关机下班！&lt;/strong>&lt;/p>
+&lt;p>这里也把原书第 13 页那张经典的 &lt;code>Two Strikes&lt;/code> 原始全排列彩色概率表一并附上，方便直观核对每一种胜负序列（&lt;code>LL&lt;/code>、&lt;code>LWL&lt;/code>、&lt;code>WLWL&lt;/code> 直至五连胜 &lt;code>WWWWW&lt;/code>）对应的概率与期望值贡献：&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/a06441b6.png" alt="原书第 13 页原版彩色 Two Strikes（2/5 两次出局原则）全序列概率与数学期望表">&lt;/p>
 &lt;p>绝大多数交易员之所以长期亏钱，根本不是在顺风日赚不到钱，而是在那 &lt;code>18%&lt;/code> 开局连损两笔（&lt;code>L → L&lt;/code>）的倒霉日子里不肯认命。两笔止损一打，脑门充血开始第 3 笔、第 4 笔、第 8 笔报复性交易，一天亏掉 &lt;code>-15&lt;/code> 个点，直接把后面半个月辛苦攒下的利润一把清零。卡死 &lt;strong>&lt;code>2/5&lt;/code> 规矩&lt;/strong>（一天最多做 5 笔，累计亏满 2 笔立刻关软件走人），本质上是强行替你的坏日子盖上一块 &lt;code>-3&lt;/code> 点的天花板。哪怕前两周在开盘半小时内就把两次额度用光被迫看戏，熬过去之后，你出手的准星和耐心都会脱胎换骨。&lt;/p>
 &lt;h3 id="2-挂单即忘与-4-根-k-线时间止损">2. 「挂单即忘」与 4 根 K 线时间止损&lt;/h3>
 &lt;p>为了根治盘中盯着账户浮盈浮亏乱改主意的毛病（原书第 49–53 页点名的「K 线半途做决定」和「仓位过大恐惧症」），Cadaver 推崇最彻底的 &lt;strong>OCO 括号单「挂单即忘」&lt;/strong>（Fire and Forget，原书第 37 页）：用亏掉也毫不在乎的仓位（「&lt;strong>不在乎仓位&lt;/strong>」，I don&amp;rsquo;t care size），进场前算好突破位、止损位和首仓 &lt;code>2R&lt;/code> 止盈位一次性挂上去，成交之后就把视线从盈亏金额挪开，绝不在 K 线还没走完的半途手贱撤单或提前平仓。&lt;/p>
@@ -33,6 +37,7 @@
 &lt;li>&lt;strong>4 到 5 根 K 线时间止损&lt;/strong>：如果突破单成交后，整整过了 4 到 5 根 5 分钟 K 线（二十多分钟），价格既没打止损也没脱离成本区，一直死气沉沉横在原地，说明多空预期落空，这时候果断挂保本或微利刮擦离场；&lt;/li>
 &lt;li>&lt;strong>波段底仓的九大离场线&lt;/strong>（原书第 214 页）：首仓落袋、底仓推保本之后，只有真正值得拿波段的四大王牌（&lt;code>1PB&lt;/code>、&lt;code>A2&lt;/code>、&lt;code>W1P&lt;/code>、&lt;code>BP&lt;/code>）才留 runner。持仓期间别被一两根小反向棒吓跑，直到盘面真正亮出九大谢幕信号之一——（1）单次刺穿趋势通道线 &lt;code>4&lt;/code> 跳以上；（2）连续第二次刺穿通道线 &lt;code>2&lt;/code> 跳以上；（3）破趋势线后回测极值不创新高/新低；（4）出现失败的 &lt;code>A2&lt;/code>（&lt;code>fA2&lt;/code>）；（5）逆势一段式直接收盘越过 &lt;code>20 EMA&lt;/code>；（6）单根巨棒反穿均线并吞没前波段点；（7）滑入窄幅震荡 &lt;code>TTR&lt;/code>；（8）震荡中筑双顶/双底破趋势线；（9）精准触及核心一倍等距目标（&lt;code>MM&lt;/code>）——这时候再从容把波段底仓落袋为安。&lt;/li>
 &lt;/ul>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/a0db7f5e.png" alt="原书第 214 页实盘原图（2011-06-01）：早盘 1PB 进场后依托九大离场标准一路持有空头波段至收盘">&lt;/p>
 &lt;h2 id="最后">最后&lt;/h2>
 &lt;p>花了好几天时间把《Nine Transitions》全书 405 页译完，又把这组总结推倒重来扩写成 8 篇，我自己最大的感触反而回到了一种很朴素的踏实感。&lt;/p>
 &lt;p>交易做到最后，拼的从来不是谁认识的冷门形态多，也不是谁能在盘后复盘写出花团锦簇的分析，而是在真金白银跳动的时候，你敢不敢承认「大部分盘面我看不懂、也不归我赚」，然后老老实实守着自己练熟的那一把飞刀（哪怕只是最笨的 &lt;code>A2&lt;/code>），用固定的止损、固定的 &lt;code>2/5&lt;/code> 停手红线和「挂单即忘」的纪律，一笔一笔把大数定律熬出来。&lt;/p>
@@ -62,11 +67,16 @@
 &lt;li>哪怕偶尔探出头 &lt;code>1&lt;/code> 跳到 &lt;code>5&lt;/code> 跳，下一根立刻被重新吸回泥潭。&lt;/li>
 &lt;/ul>
 &lt;p>面对 &lt;code>TTR&lt;/code> 和区间正中间的位置，唯一的保命法则就是&lt;strong>双手离开鼠标&lt;/strong>。在 &lt;code>TTR&lt;/code> 内部不存在任何有数学优势的开仓点，你唯一能等的机会，是等一根强趋势大棒彻底冲出泥潭之后，在外面接回踩确认。&lt;/p>
+&lt;p>看看原书第 338 页（2012 年 2 月 2 日）那张著名的「欢迎来到十字星斯坦（Dojistan）」实盘原图，一整天 &lt;code>20 EMA&lt;/code> 像尺子一样水平穿过 K 线肚子，满屏都是三四跳高的小十字星，谁在里面挂突破单谁挨宰：&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/9ed70033.png" alt="原书第 338 页实盘原图（2012-02-02）：「十字星斯坦」水平极窄幅震荡区间（TTR）">&lt;/p>
 &lt;h2 id="震荡区间的左右护法两腿回踩2l-bp与楔形假突破wfbo">震荡区间的左右护法：两腿回踩（2L BP）与楔形假突破（WfBO）&lt;/h2>
 &lt;p>那当区间宽度达标、或者价格终于决定破局走出新趋势时，具体靠哪两招下嘴？看下面这组震荡破局的核心对照：&lt;/p>
 &lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/381fbe17.png" alt="震荡区间破局双翼：两腿回踩真突破（2L BP）vs. 三推楔形假突破（WfBO）">&lt;/p>
 &lt;p>先说左边怎么抓真突破。既然大多数突破都会失败，追第一根突破棒往往既要背很宽的止损、又要承受极高的假破位风险。原书第 11 页和第 98 页给出的最优解是：&lt;strong>放过突破第一下，如果突破发生后的两三根 K 线内没有立刻跌回区间，就耐心等突破回调（&lt;code>BP&lt;/code>），尤其是胜率极高的「两腿突破回调」（&lt;code>2L BP&lt;/code>）。&lt;/strong>&lt;/p>
 &lt;p>看左图的博弈过程就懂了：强阳线冲破区间上沿后，不服气的空头先后两次试图把价格重新砸回原区间内部，结果两次都在原阻力（现已变成支撑）附近败下阵来。对手盘连试两次都打不回去，等于亲手替你验明了这次突破是真货。另外，原书第 11 页还给过三条提前嗅出「哪一侧即将真突破」的盘面线索：&lt;/p>
+&lt;p>原书第 98 页（2010 年 12 月 17 日）这张专门讲解「如何交易突破与 &lt;code>TTR&lt;/code>」的实盘原图，就把这套耐性演绎到了极致——早盘围绕窄幅区间连续假突破洗盘，直到 &lt;code>b26&lt;/code> 强阳线真正向上冲出 &lt;code>TTR&lt;/code>（图上标有 &lt;code>BO above TTR&lt;/code>），随后空头在 &lt;code>b28&lt;/code> 和 &lt;code>b32&lt;/code> 两次下压均未跌回区间，在 &lt;code>b36&lt;/code> 构筑出黄金买点 &lt;code>BP of TTR, A2&lt;/code>，一举拉出主升波段：&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/9f5c6415.png" alt="原书第 98 页实盘原图（2010-12-17）：冲出 TTR 后的黄金两腿突破回调（BP of TTR, A2）">&lt;/p>
+&lt;p>在此基础上，还可以重点留意这三条预判突破方向的线索：&lt;/p>
 &lt;ul>
 &lt;li>&lt;strong>边缘双底/双顶回调&lt;/strong>（&lt;code>DP&lt;/code>）：区间底部筑成双底回调（&lt;code>DP&lt;/code>），往往预示价格蓄力向上突破上沿；同理，区间顶部出现双顶回调，常预示即将向下破位；&lt;/li>
 &lt;li>&lt;strong>一侧假突破引爆另一侧真突破&lt;/strong>：一端刚上演了清晰的 &lt;code>fBO&lt;/code> 把追突破的人套牢，反向力量推到区间另一端时，借着止损燃料极易直接冲破对侧走出 &lt;code>BP&lt;/code>；&lt;/li>
@@ -117,6 +127,8 @@
 &lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/36bde1a2.png" alt="趋势谢幕的两种结局：只平仓的趋势终结（TT）vs. 可反手的楔形 W1P">&lt;/p>
 &lt;p>重点看左半边这张图还原的空头谢幕过程：下跌三推之后，多头尝试抄底，但收出来的只是一根瘦弱的内包线或十字星，根本吸引不到多少买盘跟进，反转很快失败；紧接着价格横向晃了两小腿摸到 &lt;code>20 EMA&lt;/code>，按理说该轮到空头主力用 &lt;code>A2&lt;/code> 发威往下砸了吧？结果空头端出来的 &lt;code>A2&lt;/code> 信号棒同样是一根夹在半中间的 &lt;code>3&lt;/code> 跳小十字星，触发后象征性地刺破前低 &lt;code>1&lt;/code> 跳（&lt;code>1tf&lt;/code>，纯粹是最后一点残余老空头在前低挂限价买单平仓止盈），随后彻底躺平进入垃圾震荡时间。&lt;/p>
 &lt;p>遇到这三种 &lt;code>TT&lt;/code> 剧本，操作纪律只有八个字：&lt;strong>平掉底仓，空手看戏。&lt;/strong> 既然多空双方端出来的信号都软绵绵没有跟进，你这时候冲进去赌反转，无异于主动跳进泥潭里挨两边耳光。&lt;/p>
+&lt;p>原书第 336 页（2012 年 1 月 31 日）这张实盘原图就是最典型的活教材——早盘空头三推下跌后，&lt;code>b22&lt;/code> 的多头反转软弱无力，紧接着 &lt;code>b27&lt;/code> 的空头 &lt;code>A2&lt;/code> 也收成夹在区间中间的弱十字星，到了 &lt;code>b29&lt;/code> 仅刺破前低 &lt;code>1&lt;/code> 跳（&lt;code>1tf&lt;/code>）就彻底熄火，从 &lt;code>b30&lt;/code> 一直横盘磨到收盘：&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/9dc13ded.png" alt="原书第 336 页实盘原图（2012-01-31）：弱反转失败 + 弱 A2 再失败宣告空头趋势终结（TT）">&lt;/p>
 &lt;h2 id="为什么我不爱直接摸-w而是死等-w1p">为什么我不爱直接摸 W，而是死等 W1P&lt;/h2>
 &lt;p>那什么时候才允许真正反手做逆势呢？在 Cadaver 的四大核心武器（&lt;code>A2 → W1P → DP → fBO&lt;/code>）里，排在第二位的主力反转形态不是三推楔形 &lt;code>W&lt;/code> 本身，而是 &lt;strong>&lt;code>W1P&lt;/code>&lt;/strong>——也就是楔形反转初步成立之后，顺着新方向去接&lt;strong>第一个更高的低点（&lt;code>HL&lt;/code>）或更低的高点（&lt;code>LH&lt;/code>）&lt;/strong>。&lt;/p>
 &lt;p>原书第 10 页、第 11 页和第 146 页把「为什么少摸 &lt;code>W&lt;/code>、多做 &lt;code>W1P&lt;/code>」的账算得明明白白：当你试图在第三推极值处直接左侧或右侧抓 &lt;code>W&lt;/code> 时，你手里只有一根反转 K 线的信息；而只要你忍住这几分钟，等第一波反转冲出去再回撤形成 &lt;code>W1P&lt;/code>，市场已经免费替你做完了全套压力测试。&lt;/p>
@@ -129,6 +141,8 @@
 &lt;li>&lt;strong>第一波反转以一段式流畅运动直接抵达 &lt;code>20 EMA&lt;/code> 均线&lt;/strong>（如果猛到直接大幅收盘站稳均线另一侧，后面甚至会直接走成新趋势的 &lt;code>A2&lt;/code>）。&lt;/li>
 &lt;/ol>
 &lt;p>相反，如果所谓的楔形只刺穿了通道线 &lt;code>1&lt;/code> 到 &lt;code>2&lt;/code> 跳、毫无恐慌或狂热宣泄感，信号棒和入场棒都软弱无力（原书第 350 页提醒：三小推往往只能终结当前一小段浪，根本掀不翻大趋势），那它多半只是个诱人的假动作。&lt;/p>
+&lt;p>对比原书第 90 页（2010 年 12 月 9 日）展示的强力楔形反转原图，就能看出真家伙的气势有多干脆——早盘开盘区间假跌破筑成双底后，向上连续打出三推并在通道线上方超调衰竭，顶部楔形空单触发后一路顺畅杀到盘中反向多头楔形才止盈：&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/9e575785.png" alt="原书第 90 页实盘原图（2010-12-09）：三推超调强力楔形见顶反转全过程">&lt;/p>
 &lt;h2 id="一天之内三次楔形同框看-w1p-怎么帮你躲开两颗雷">一天之内三次楔形同框：看 W1P 怎么帮你躲开两颗雷&lt;/h2>
 &lt;p>把上面那五条规矩放到原书第 146 页（2011 年 2 月 23 日）这张实盘图上跑一遍，你会立刻明白什么叫「规则救命」：&lt;/p>
 &lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/372737a0.png" alt="同日三次楔形对比：前两次破相假反转 vs 下午教科书级 W1P">&lt;/p>
@@ -178,16 +192,21 @@
 &lt;h2 id="软趋势与-1chbo精准伏击通道里的第一根反色棒">软趋势与 1chbo：精准伏击「通道里的第一根反色棒」&lt;/h2>
 &lt;p>如果说硬趋势考验的是胆量，那软趋势（冰川慢推日）考验的就是耐性。整天 K 线重叠得像麻花一样，看着随时要反转，可谁做逆势谁死。&lt;/p>
 &lt;p>在软趋势通道里，原书第 138 页和第 357 页教过一招胜率极高的看家本领——&lt;strong>&lt;code>1chbo&lt;/code>（首次通道突破失败顺势入场）&lt;/strong>。&lt;/p>
+&lt;p>先看原书第 32 页（2011 年 3 月 3 日）这张温和软趋势全天原图——红点标示 &lt;code>L1&lt;/code>，蓝点标示 &lt;code>L2&lt;/code>（即失败的 &lt;code>L2&lt;/code> 多头买点），全天每一次回调几乎只刺破前棒低点 &lt;code>1&lt;/code> 到 &lt;code>2&lt;/code> 跳，顺势底仓的保本虚线从早到晚都没被碰掉过：&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/9c856913.png" alt="原书第 32 页实盘原图（2011-03-03）：温和软趋势日沿保本虚线顺势推进全貌">&lt;/p>
 &lt;p>它的严格执行规矩非常干净，千万别做变形了：&lt;/p>
 &lt;ol>
 &lt;li>假设当前是一段紧密的上升微通道（每根 K 线低点都在抬高），突然出现&lt;strong>第一根&lt;/strong>跌破前一根 K 线低点（刺破微型趋势线）的回调棒，比如叫它 &lt;code>b43&lt;/code>；&lt;/li>
 &lt;li>你的顺势买单&lt;strong>直接挂在 &lt;code>b43&lt;/code> 这一根破位棒本身的高点上方 &lt;code>1&lt;/code> 跳&lt;/strong>！如果下一根 K 线直接向上突破 &lt;code>b43&lt;/code> 高点，说明空头第一次试图砸穿通道的尝试当场宣告失败，多头趋势立刻恢复；&lt;/li>
 &lt;li>&lt;strong>关键放弃条件&lt;/strong>：万一下一根 K 线&lt;strong>没有&lt;/strong>向上突破 &lt;code>b43&lt;/code> 高点触发你的买单，反而继续往下跌破了 &lt;code>b43&lt;/code> 的低点走出了第二根下探棒，&lt;strong>这时候必须立刻撤单放弃 &lt;code>1chbo&lt;/code>！&lt;/strong> 因为连续两根下探棒意味着行情已经从「单棒假破位」演变成了更深的两腿回调甚至铁丝网，再去第二根棒上面硬追很容易挨耳光，老老实实退回来等完整的 &lt;code>A2&lt;/code> 就行。&lt;/li>
 &lt;/ol>
+&lt;p>对照原书第 138 页（2011 年 2 月 4 日）这张专门讲解 &lt;code>1chbo&lt;/code> 触发纪律的原图就一目了然了：前面 &lt;code>b27&lt;/code> 虽然首次跌破小通道，但下一棒 &lt;code>b28&lt;/code> 继续破低未触发买单，就必须果断放弃 &lt;code>1chbo&lt;/code> 等 &lt;code>b35&lt;/code> 的 &lt;code>A2&lt;/code>；而后面 &lt;code>b34–b42&lt;/code> 通道里，&lt;code>b43&lt;/code> 首次刺破微趋势线后下一棒立刻向上突破 &lt;code>b43&lt;/code> 高点，才是教科书级的 &lt;code>1chbo&lt;/code>：&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/9cf56656.png" alt="原书第 138 页实盘原图（2011-02-04）：b27–b28 放弃追高 vs. b43 标准 1chbo 触发">&lt;/p>
 &lt;p>原书第 357 页甚至还给老手补充了一个更犀利的观察角度：在一段从头到尾几乎全是同色 K 线的紧凑通道里，&lt;strong>第一次冒出来的那根实体饱满的「反色趋势棒」&lt;/strong>（比如一串阴线下跌通道里突然蹦出第一根饱满阳线），十有八九就是诱骗抄底盘进场的 &lt;code>1chbo&lt;/code> 陷阱。保守点等下一根阴线反包做突破空单，激进的老手甚至会直接在那根反色阳线收盘时挂限价空单，只带两三跳极窄止损去抓通道恢复。&lt;/p>
 &lt;h2 id="spike-and-channel进在早盘浅回调出在三推破位回起点">Spike and Channel：进在早盘浅回调，出在三推破位回起点&lt;/h2>
 &lt;p>第三种常见趋势日是&lt;strong>急速与通道&lt;/strong>（Spike and Channel，原书第 33 页、第 189 页）：早盘突然连拉几根同向大棒（急速段 Spike），紧接着第一次回调极浅（回撤幅度不到急速段的 &lt;code>1/3&lt;/code>），随后转入一段斜率平缓的通道一路慢磨。&lt;/p>
 &lt;p>做这种日子最容易犯的错，就是开头嫌涨太猛不敢上车，中间嫌通道磨叽拿不住单，等到尾盘通道走了老远终于忍不住追进去，刚好买在崩盘前最后一棒。&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/9d554f77.png" alt="原书第 189 页实盘原图（2011-04-26）：Spike and Channel 急速段、三推通道破位回测起点 b49 与 G2 反抽">&lt;/p>
 &lt;p>按照原书第 189 页拆解的全生命周期剧本，Spike and Channel 其实有三次非常清楚的节奏点：&lt;/p>
 &lt;ul>
 &lt;li>&lt;strong>顺势上车只盯通道开头&lt;/strong>：只要早盘急速段收盘极强（贴近最高或最低点），最舒服的顺势上车点就在急速段刚结束后的&lt;strong>第一次或第二次浅回调&lt;/strong>。哪怕那几根回调棒有点重叠（平时属于不该碰的铁丝网），在强急速段背书下也是必须果断上车的例外，而且一定要留一部分波段底仓；&lt;/li>
@@ -228,6 +247,8 @@
 &lt;li>&lt;strong>深回调王牌 &lt;code>G2&lt;/code>&lt;/strong>（2nd Gap Bar，二次均线缺口棒，原书第 228 页）：当一轮强趋势一口气走了二十多根 K 线都没碰过均线，随后迎来&lt;strong>第一次深幅回调&lt;/strong>并直接杀穿到 &lt;code>20 EMA&lt;/code> 另一侧（整根 K 线与均线之间留出缺口），多头第一次试图站回均线上方失败后，紧接着发起的&lt;strong>第二次回补均线缺口尝试&lt;/strong>就是 &lt;code>G2&lt;/code>。&lt;/li>
 &lt;/ol>
 &lt;p>很多人一看到价格跌破 &lt;code>20 EMA&lt;/code> 就吓得不敢做多了，觉得趋势坏了。恰恰相反，原书第 228 页专门强调：在强趋势经历漫长推进后的&lt;strong>第一次&lt;/strong>均线下方深回调里，&lt;code>G2&lt;/code> 的胜率高得惊人！因为场外踏空了一上午的顺势机构资金，等的就是这次难得的打折上车机会。做 &lt;code>G2&lt;/code> 只需要卡死两条硬边界：一是&lt;strong>前方距离原趋势前高至少要留有 &lt;code>4&lt;/code> 个点以上的利润空间&lt;/strong>（回得太浅说明还没洗透）；二是同一轮趋势里只做第一次深回调的 &lt;code>G2&lt;/code>，如果后面第二次、第三次反复杀穿均线，那已经是震荡区间甚至反转前兆了。&lt;/p>
+&lt;p>直接看原书第 228 页（2011 年 6 月 21 日）这张 &lt;code>G2&lt;/code> 专题实盘原图：早盘从 &lt;code>b4&lt;/code> 双底一路单边拉升到 &lt;code>b26&lt;/code> 从未破过均线，午盘第一次深幅回撤杀到 &lt;code>20 EMA&lt;/code> 下方，&lt;code>b49&lt;/code> 首次回补均线缺口失败后，&lt;code>b51–b52&lt;/code> 以三推楔形回撤构筑出极其漂亮的二次均线缺口棒 &lt;code>G2&lt;/code>，一举把价格重新推上 &lt;code>b62&lt;/code> 全天新高：&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/9b85304c.png" alt="原书第 228 页实盘原图（2011-06-21）：强趋势首次杀穿均线后的二次均线缺口王牌 G2">&lt;/p>
 &lt;h2 id="跟着原书实盘图走一遍什么叫一眼看懂与共振加分">跟着原书实盘图走一遍：什么叫「一眼看懂」与「共振加分」&lt;/h2>
 &lt;p>光讲规则容易飘，直接看原书第 140 页（2011 年 2 月 8 日）那张被作者称为「教科书级经典 &lt;code>A2&lt;/code>」的全天复盘图：&lt;/p>
 &lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/34f1ad7d.png" alt="教科书级多头 A2 与强趋势深回调 G2 实盘对比">&lt;/p>
@@ -238,6 +259,7 @@
 &lt;h2 id="当王牌突然哑火为什么失败的-a2是顶级反手信号">当王牌突然哑火：为什么「失败的 A2」是顶级反手信号&lt;/h2>
 &lt;p>既然 &lt;code>A2&lt;/code> 是健康趋势里胜率最稳的顺势形态，反过来想：&lt;strong>如果连最稳的 &lt;code>A2&lt;/code> 在均线附近正常触发后，居然推不动了、甚至转头被一根大反向棒砸穿了信号棒低点，这说明什么？&lt;/strong>&lt;/p>
 &lt;p>原书第 112 页、第 212 页和第 215 页专门把 &lt;code>1PB&lt;/code>、&lt;code>A2&lt;/code> 和 &lt;code>W1P&lt;/code> 并称为「&lt;strong>三大自带失败即反手基因的可逆形态&lt;/strong>」（Reversible Trades）。&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/9c0f010d.png" alt="原书第 215 页实盘原图（2011-06-02）：顺势空头 A2 触发后吃损（-1.25）警报趋势终结">&lt;/p>
 &lt;p>原因就在上一篇总纲提过的「被套盘燃料」：全市场看价格行为的顺势交易员都在盯着均线处的 &lt;code>A2&lt;/code> 挂突破单做多，止损齐刷刷摆在信号棒低点下方 &lt;code>1&lt;/code> 跳。如果多头趋势真的健康，这股合力理应轻松把价格推离成本区；一旦买单刚刚触发（往往只越过信号棒高点 &lt;code>1&lt;/code> 跳到 &lt;code>5&lt;/code> 跳，走出 &lt;code>1tf&lt;/code> 或 &lt;code>5tf&lt;/code>），立刻被空头大单按着头砸穿信号棒低点，这批最坚定的顺势多头就会集体止损平仓，叠加逆势空头的开仓盘，瞬间引爆一轮反杀。&lt;/p>
 &lt;p>所以在实盘里执行 &lt;code>A2&lt;/code> 时，我的脑子里永远留着两手准备：&lt;/p>
 &lt;ul>
@@ -276,10 +298,13 @@
 &lt;li>&lt;strong>锁死全天极值的 &lt;code>XOD&lt;/code>&lt;/strong>（Extreme of Day）：这一类才是真正能从早盘抱到收盘的大鱼。它通常有两种长相——要么是跳空开盘后回踩 &lt;code>20 EMA&lt;/code> 均线直接反转（相当于一笔跨日的顺势 &lt;code>A2&lt;/code>）；要么是早盘先拉出一段急促的初始趋势，精准打到开盘区间的一倍等距目标位（Measured Move，原书第 325 页），动能彻底宣泄后上演剧烈反转，直接把当天的最高点或最低点焊死在那里。&lt;/li>
 &lt;/ul>
 &lt;p>把这三类拆开以后，过滤标准一下就清楚了：&lt;strong>任何没有踩在关键磁力位（昨高低收、&lt;code>20 EMA&lt;/code>、一倍等距位）上、纯粹在半空中冒出来的反向 K 线，一律不配叫 &lt;code>1Rev&lt;/code>。&lt;/strong>&lt;/p>
+&lt;p>看原书第 296 页（2011 年 10 月 18 日）正式启用这套三分法时的实盘原图：早盘先向下急杀一段初始趋势，在 &lt;code>b7–b8&lt;/code> 极值处拉出强力 V 型反转锁死全天最低点（标准 &lt;code>XOD&lt;/code>），随后回踩给出了稳稳的 &lt;code>1PB&lt;/code>（&lt;code>+4&lt;/code> 点波段），全天沿着 &lt;code>20 EMA&lt;/code> 连续走出三次多头 &lt;code>A2&lt;/code> 一路推到收盘：&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/9a7e6758.png" alt="原书第 296 页实盘原图（2011-10-18）：早盘极值反转 XOD 衔接 1PB 与全天多头 A2">&lt;/p>
 &lt;h2 id="悬空抢反转失败转身就是对手盘最肥的-1pb">悬空抢反转失败，转身就是对手盘最肥的 1PB&lt;/h2>
 &lt;p>理解了 &lt;code>1Rev&lt;/code> 必须靠山吃山，再看它和 &lt;code>1PB&lt;/code> 的关系就豁然开朗了：&lt;/p>
 &lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/3346d5e6.png" alt="早盘方向博弈：有效 1Rev 衔接 1PB vs. 失败 1Rev 反杀成顺势燃料">&lt;/p>
 &lt;p>看右半边那种走法（对应原书第 270 页 2011 年 8 月 25 日实盘）：早盘连砸三根贴着最低点收盘的大阴线，空头势头正盛。这时候半空中突然冒出一根小阳线，脚下既没有前一日低点托底，头顶离 &lt;code>20 EMA&lt;/code> 还隔着十万八千里。手急的抄底客一看到阳线高点被突破就冲进去赌 &lt;code>1Rev&lt;/code>，结果下一根阴线直接反包砸穿阳线低点——&lt;strong>这笔失败的首次反转（Failed &lt;code>1Rev&lt;/code>），当场就变成了顺应开盘空头主方向的绝佳首次回调（&lt;code>1PB&lt;/code>）！&lt;/strong>&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/9afec136.png" alt="原书第 270 页实盘原图（2011-08-25）：早盘悬空抢 1Rev 失败当场转化为顺势空头 1PB">&lt;/p>
 &lt;p>这也是为什么我在实盘里越来越偏爱原书第 120 页给的那套保守策略：&lt;strong>凡是拿不准、位置勉强的 &lt;code>1Rev&lt;/code> 一律放过不做，耐心等多空双方把第一轮架打完；真反转成功了，我去接它回头确认的第一个 &lt;code>1PB&lt;/code>；假反转失败了，我顺着原趋势去吃抄底盘止损送出来的顺势 &lt;code>1PB&lt;/code>。&lt;/strong>&lt;/p>
 &lt;p>少抢那一下最早的拐点，看似丢掉了几跳的极限成本优势，实际上躲开了早盘至少一大半的逆势飞刀。&lt;/p>
 &lt;h2 id="最纯粹的标准-1pb-怎么抓两步成型与微楔形洗盘">最纯粹的标准 1PB 怎么抓：两步成型与微楔形洗盘&lt;/h2>
@@ -335,11 +360,14 @@
 &lt;p>首根 K 线 &lt;code>b1&lt;/code> 是全天最早的标尺，但它的尺寸绝不是越大越好。&lt;/p>
 &lt;p>最舒服的趋势启动棒，幅度通常在中等偏强（原书当时的 &lt;code>ES&lt;/code> 大约 &lt;code>2&lt;/code> 到 &lt;code>3&lt;/code> 个点，光头光脚或顺势方向影线不超过 &lt;code>1&lt;/code> 跳），紧跟着 &lt;code>b2&lt;/code> 同向推进、两根 K 线几乎不重叠，这才是标准的开盘趋势（Opening Trend）。&lt;/p>
 &lt;p>一旦 &lt;code>b1&lt;/code> 拉得异常硕大（比如单根 5 分钟 K 线就干出平时半天的振幅），性质就完全变了。原书第 118 页和第 195 页反复警告：&lt;strong>过大的开盘首根 K 线，它自己本身就是一个交易区间。&lt;/strong>&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/99094870.png" alt="原书第 118 页实盘原图（2011-01-10）：巨型首根 K 线 b1 充当开盘区间与突破回撤">&lt;/p>
 &lt;p>想想里面的账就明白了：一根巨型 &lt;code>b1&lt;/code> 走完，如果再去它的最高点上方或最低点下方挂突破单追进去，你的结构止损得放在整根巨棒的另一端，止损动辄五六个点，随便一个正常的获利回吐就能把你洗得干干净净。实盘遇到巨型 &lt;code>b1&lt;/code>，更聪明的做法是把它当成区间的上下边界——第一次突破 &lt;code>b1&lt;/code> 极值时不仅不追，反而睁大眼睛盯着有没有 &lt;code>1tf&lt;/code> 或 &lt;code>5tf&lt;/code> 的假突破反转信号（&lt;code>opening fBO&lt;/code>）；真要顺势做，也得等它突破出去并老老实实给出回踩确认再说。&lt;/p>
 &lt;h2 id="碰上喇叭口和铁丝网开盘唯一的正解是空手等">碰上喇叭口和铁丝网开盘，唯一的正解是空手等&lt;/h2>
 &lt;p>早盘还有两类专治手痒的绞肉机盘面，认出来就能帮账户省下大把冤枉钱。&lt;/p>
 &lt;p>第一类是原书第 97 页专门拎出来讲的&lt;strong>扩张三角形开盘&lt;/strong>（Expanding Triangle Open，俗称喇叭口）：比如 &lt;code>b2&lt;/code> 先向上突破 &lt;code>b1&lt;/code> 高点把追多的人骗进去，转头 &lt;code>b3–b4&lt;/code> 直接砸穿 &lt;code>b1&lt;/code> 低点扫掉多头止损并诱空，紧接着 &lt;code>b5–b6&lt;/code> 又反拉回区间正中间。只要前 30 分钟走出这种「高点更高、低点更低、实体全糊在一起」的形态，说明多空两边都在扫止损，在它正式走出五浪收敛破局并给出回踩（&lt;code>BP&lt;/code>）之前，里面没有任何值得用真金白银去赌的单子。&lt;/p>
 &lt;p>第二类是开盘连续三四根带长上下影线的十字星挤在均线附近，也就是臭名昭著的&lt;strong>铁丝网&lt;/strong>（Barb Wire）。早盘看不清方向并不丢人，常规时段有整整 81 根 K 线，前 6 根 K 线只管泡杯茶看多空双方先把阵型摆出来，等价格真正离开这团泥潭再动手，全天好做的波段才刚刚开始。&lt;/p>
+&lt;p>再对比原书第 97 页这张经典的早盘假突破转趋势原图：早盘向上突破 &lt;code>b1&lt;/code> 失败走出 &lt;code>fBO b1&lt;/code> 后，多头并没有死磕区间中间，而是等回撤双底确认、冲出泥潭并在均线上方走出 &lt;code>BP of TTR&lt;/code>（窄幅区间突破回踩）才顺势发力，一路打到左上角标出的两处等距测量目标（&lt;code>MM&lt;/code>）：&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/99743db4.png" alt="原书第 97 页实盘原图：早盘 b1 假突破（fBO b1）与突破回踩等距目标推演">&lt;/p>
 &lt;h2 id="总结">总结&lt;/h2>
 &lt;p>开盘前 30 分钟读盘，核心就是克制住「第一根 K 线走完就想下单」的冲动，按顺序把三个路标对清楚：&lt;/p>
 &lt;ul>
@@ -366,6 +394,8 @@
 &lt;h2 id="为什么九种状态切换最后只剩四类单子可做">为什么九种状态切换，最后只剩四类单子可做&lt;/h2>
 &lt;p>Cadaver 在全书扉页只写了一段话：市场在任何时刻都只能朝三个方向运行——&lt;strong>上涨&lt;/strong>（UP）、&lt;strong>横盘&lt;/strong>（FLAT）或&lt;strong>下跌&lt;/strong>（DOWN）。从当前状态出发，下一步要么延续原方向，要么切换到另外两个状态之一，排列组合下来一共只有 &lt;code>3 × 3 = 9&lt;/code> 种可能。&lt;/p>
 &lt;p>听起来像句废话，但把它画成原书第 12 页那张经典的形态总表（Setup Chart）之后，盘面上所有让人眼花缭乱的缩写突然就有了严格的座位表：&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/97f4aeef.png" alt="原书第 12 页原版彩色九种转换形态总表（1.3 Setup Chart）">&lt;/p>
+&lt;p>为了方便对照原表里的缩写代码阅读，我把每个格子的触发语境整理成了下面这张中文速查图：&lt;/p>
 &lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/314f120c.png" alt="九种转换 3×3 状态矩阵与交易形态全图">&lt;/p>
 &lt;p>以前我看图最常犯的毛病，是把「状态切换」和「开仓信号」混为一谈。比如多头趋势走累了，K 线开始横向重叠或者收出双顶，我第一反应就是赶紧找地方摸顶做空。&lt;/p>
 &lt;p>但仔细看上面这张矩阵里最显眼的那两格橙色区域——「&lt;strong>上涨转横盘&lt;/strong>」和「&lt;strong>下跌转横盘&lt;/strong>」，Cadaver 填进去的并不是任何开仓代码，而是 &lt;code>TT&lt;/code>（Trend Termination，趋势终结）。他在原书里反复叮嘱：&lt;strong>&lt;code>TT&lt;/code> 不是让你进场做单的形态，而是催你把手里的顺势仓位平掉、老老实实退出来看戏的离场警报。&lt;/strong>&lt;/p>
@@ -377,6 +407,8 @@
 &lt;li>&lt;strong>区间假突破&lt;/strong>（&lt;code>FLAT → FLAT&lt;/code>）：只要震荡区间足够宽（在 &lt;code>ES&lt;/code> 上至少有 &lt;code>4&lt;/code> 个点以上的高度），边界刺穿后重返区间内部的 &lt;code>fBO&lt;/code> 就能用来做高胜率阻击，其中威力最大的是三推衰竭的楔形假突破 &lt;code>WfBO&lt;/code> 和边缘双底/双顶回调 &lt;code>DP&lt;/code>。&lt;/li>
 &lt;/ol>
 &lt;p>在这四大家族之外，全天只有开盘头一个小时允许额外关注两类特殊机会：承接开盘初始趋势的&lt;strong>首次回调&lt;/strong> &lt;code>1PB&lt;/code>，以及在昨日高低点、缺口或等距目标位抓拐点的&lt;strong>首次反转&lt;/strong> &lt;code>1Rev&lt;/code>。除此之外的盘面波动，哪怕走得再热闹，在他的字典里都属于「不归我管的钱」。&lt;/p>
+&lt;p>拿原书封面选用的这张全天代表作（&lt;code>ES&lt;/code> 5 分钟实盘原图）对照着看，就能直观感受到一张图是怎么把九种转换串成闭环的——早盘底部由 &lt;code>1Rev&lt;/code> 完成方向反转，紧接着 &lt;code>b7&lt;/code> 给出全天第一次顺势上车的 &lt;code>1PB&lt;/code>；盘中沿着 &lt;code>20 EMA&lt;/code> 连续送出三笔教科书级的多头延续 &lt;code>A2&lt;/code>（&lt;code>b24&lt;/code>、&lt;code>b36&lt;/code>、&lt;code>b51&lt;/code>），直到尾盘三推刺穿通道线上沿，由 &lt;code>W&lt;/code> 楔形反转宣告整轮多头趋势谢幕：&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/986685f3.png" alt="原书封面 ES 全天状态转换实盘原图：1Rev → 1PB → 三次 A2 → 顶部楔形 W">&lt;/p>
 &lt;h2 id="看懂原书图表前先对齐-es-的盘面标尺与5-跳失败">看懂原书图表前，先对齐 ES 的盘面标尺与「5 跳失败」&lt;/h2>
 &lt;p>如果你直接翻开原书看复盘图，上来很容易被图上的数字和代码唬住。为了让后面几篇实战拆解不至于对不上口径，这里先把他的底层看盘环境交代清楚。&lt;/p>
 &lt;p>Cadaver 只盯一张极其干净的图表：&lt;strong>标普 500 迷你期货（&lt;code>ES&lt;/code>）常规交易时段（RTH，美西时间 &lt;code>6:30–13:15&lt;/code>，对应美东 &lt;code>9:30–16:15&lt;/code>）的 5 分钟 K 线图&lt;/strong>。因为常规时段正好是 6 小时 45 分钟，全天固定只有 &lt;strong>81 根 5 分钟 K 线&lt;/strong>，图上统一按 &lt;code>b1&lt;/code> 到 &lt;code>b81&lt;/code> 编号；除了唯一一根蓝色的 &lt;strong>&lt;code>20 EMA&lt;/code> 指数移动平均线&lt;/strong>之外，没有任何副图指标，也不切换多周期找借口（只有遇到罕见的超巨幅跳空开盘时，他偶尔会切到 1 分钟图看前几分钟的结构）。&lt;/p>
