@@ -1,4 +1,8 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>价格行为学 on forecho's Blog</title><link>https://blog.forecho.com/tags/%E4%BB%B7%E6%A0%BC%E8%A1%8C%E4%B8%BA%E5%AD%A6.html</link><description>Recent content in 价格行为学 on forecho's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Mon, 07 Dec 2026 23:45:00 +0800</lastBuildDate><atom:link href="https://blog.forecho.com/tags/%E4%BB%B7%E6%A0%BC%E8%A1%8C%E4%B8%BA%E5%AD%A6/atom.xml" rel="self" type="application/rss+xml"/><item><title>价格行为学 - 震荡日里的 Limit Order Market 与被套解套逻辑</title><link>https://blog.forecho.com/price-action-rose-limit-order-market.html</link><pubDate>Mon, 07 Dec 2026 23:45:00 +0800</pubDate><guid>https://blog.forecho.com/price-action-rose-limit-order-market.html</guid><description>&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/08/074959.346-abd0cb55-dce250c6.png" alt="震荡日生存指南：Limit Order Market 与被套解套逻辑">&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>价格行为学 on forecho's Blog</title><link>https://blog.forecho.com/tags/%E4%BB%B7%E6%A0%BC%E8%A1%8C%E4%B8%BA%E5%AD%A6.html</link><description>Recent content in 价格行为学 on forecho's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Tue, 08 Dec 2026 00:08:00 +0800</lastBuildDate><atom:link href="https://blog.forecho.com/tags/%E4%BB%B7%E6%A0%BC%E8%A1%8C%E4%B8%BA%E5%AD%A6/atom.xml" rel="self" type="application/rss+xml"/><item><title>价格行为学 - Rose 的微观读盘法则：Bad Signal Bar、实体重叠与配对原则</title><link>https://blog.forecho.com/price-action-rose-micro-reading-rules.html</link><pubDate>Tue, 08 Dec 2026 00:08:00 +0800</pubDate><guid>https://blog.forecho.com/price-action-rose-micro-reading-rules.html</guid><description>&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/08/081044.436-2cdf8d64-fec7a8da.png" alt="Rose 微观读盘法则：Bad Signal Bar、实体重叠与配对原则">&lt;/p>
+&lt;h2 id="引言">引言&lt;/h2>
+&lt;p>在复盘 Rose 2026 年 11 月 30 日那期 57 分钟的 &lt;a href="https://www.youtube.com/watch?v=RFPNGuq3I8k">ES 5 分钟图实盘视频&lt;/a> 时，前两篇我们已经分别拆解了她的 &lt;a href="https://blog.forecho.com/price-action-rose-atr-bar.html">ATR Bar 策略&lt;/a> 和 &lt;a href="https://blog.forecho.com/price-action-rose-limit-order-market.html">震荡日里的 Limit Order Market 与被套解套逻辑&lt;/a>。&lt;/p>
+&lt;p>但如果只看大框架，实盘中你依然会在具体某根 K 线面前犯嘀咕：&lt;strong>这波回调到底还能不能拿波段？刚拉出一根强阳线是不是该反转了？Inside Bar 突破该看多远？站上 20 EMA 到底算不算真突破？&lt;/strong>&lt;/p>
+&lt;p>这篇文章把 Rose 在这期复盘里反复用到的 &lt;strong>5 条微观 K 线读盘法则&lt;/strong>单独提炼出来，组成一张日常看盘可直接对照的“微观信号过滤器”。&lt;/p></description></item><item><title>价格行为学 - 震荡日里的 Limit Order Market 与被套解套逻辑</title><link>https://blog.forecho.com/price-action-rose-limit-order-market.html</link><pubDate>Mon, 07 Dec 2026 23:45:00 +0800</pubDate><guid>https://blog.forecho.com/price-action-rose-limit-order-market.html</guid><description>&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/08/074959.346-abd0cb55-dce250c6.png" alt="震荡日生存指南：Limit Order Market 与被套解套逻辑">&lt;/p>
 &lt;h2 id="引言">引言&lt;/h2>
 &lt;p>做价格行为交易，最让人怀疑人生的日子，往往不是大暴跌，而是&lt;strong>看起来到处都是强突破、但你每追一笔都被精准扫损的震荡日（Trading Range Day）&lt;/strong>。&lt;/p>
 &lt;p>上一篇我们重梳了 Rose 的 &lt;a href="https://blog.forecho.com/price-action-rose-atr-bar.html">ATR Bar 策略&lt;/a>，聊了她在 2026 年 11 月 30 日 ES 5 分钟图复盘里围绕 Bar 41 的双向收割。但如果你把那期 57 分钟的 &lt;a href="https://www.youtube.com/watch?v=RFPNGuq3I8k">实盘复盘视频&lt;/a> 从头看到尾，会发现 Rose 反复强调的底层背景其实只有一句话：&lt;strong>今天是典型的 Limit Order Market（限价单市场），Stop Order（突破单）一整天几乎全军覆没。&lt;/strong>&lt;/p>
@@ -92,16 +96,4 @@
 &lt;p>很多交易者都有过这种经历：入场了一笔看起来完美的交易，但随后的 K 线走得磨磨唧唧，甚至出现反向信号。这时候你心里犯嘀咕：“感觉不太对……”，但看了一眼下方的硬止损（Hard Stop），心想：“还没打止损呢，再拿一拿。”&lt;/p>
 &lt;p>结果往往是：你在痛苦中煎熬了几根 K 线，最后被狠狠打掉止损。&lt;/p>
 &lt;p>“气味测试”的核心逻辑就是为了解决这个问题：&lt;strong>当一笔交易“闻起来”不对劲（像臭鼬一样臭）时，不要等硬止损触发，也不要把它移到半山腰（Skunk Stop），而是立刻市价离场。&lt;/strong>&lt;/p>
-&lt;p>下面我按「核心逻辑 → 识别信号 → 数学期望 → 执行难点」把这个策略拆解清楚。&lt;/p></description></item><item><title>Rose 的 Mother Bar 交易法：从区间剥头皮到突破跟随</title><link>https://blog.forecho.com/mb-setup-scalping.html</link><pubDate>Fri, 24 Oct 2025 16:00:00 +0800</pubDate><guid>https://blog.forecho.com/mb-setup-scalping.html</guid><description>&lt;h2 id="引言">引言&lt;/h2>
-&lt;p>&lt;img src="https://img.forecho.com/1VWMDW.png" alt="">&lt;/p>
-&lt;p>我之前写过一篇 &lt;a href="https://blog.forecho.com/price-action-rose-mother-bar.html">《价格行为学 - Rose 的 Mother Bar (孕线) 策略》&lt;/a>，那篇更偏概念。这篇想聊得更实战一点：&lt;strong>看到 Mother Bar 之后，到底该怎么做。&lt;/strong>&lt;/p>
-&lt;p>很多人看到 MB（Mother Bar）后，第一反应就是“等突破”。但我现在的理解刚好相反：&lt;/p>
-&lt;blockquote>
-&lt;p>&lt;strong>Mother Bar 首先是一个区间，其次才可能发展成突破。&lt;/strong>&lt;/p>
-&lt;/blockquote>
-&lt;p>只要先接受这一点，整套思路就会清楚很多：&lt;/p>
-&lt;ul>
-&lt;li>区间里，优先做 &lt;strong>低买高卖（BLSHS）&lt;/strong>&lt;/li>
-&lt;li>真正走出区间后，再切换到 &lt;strong>突破跟随（BO）&lt;/strong>&lt;/li>
-&lt;/ul>
-&lt;p>这篇文章我尽量不写得太硬，也不堆太多术语，而是按照“看图时怎么想”的顺序来讲。&lt;/p></description></item></channel></rss>
+&lt;p>下面我按「核心逻辑 → 识别信号 → 数学期望 → 执行难点」把这个策略拆解清楚。&lt;/p></description></item></channel></rss>
