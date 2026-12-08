@@ -1,4 +1,77 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>forecho's Blog</title><link>https://blog.forecho.com/</link><description>Recent content on forecho's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Thu, 03 Dec 2026 13:30:00 +0800</lastBuildDate><atom:link href="https://blog.forecho.com/atom.xml" rel="self" type="application/rss+xml"/><item><title>为什么看对了方向还是亏钱：从 MAE 止损数据、两次出局原则到挂单即忘</title><link>https://blog.forecho.com/why-you-still-cant-make-money-even-if-you-read-the-market-right.html</link><pubDate>Thu, 03 Dec 2026 13:30:00 +0800</pubDate><guid>https://blog.forecho.com/why-you-still-cant-make-money-even-if-you-read-the-market-right.html</guid><description>&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/3959da1a.png" alt="看对方向为什么还是亏钱：MAE 止损实证、两次出局与挂单即忘">&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>forecho's Blog</title><link>https://blog.forecho.com/</link><description>Recent content on forecho's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Mon, 07 Dec 2026 23:45:00 +0800</lastBuildDate><atom:link href="https://blog.forecho.com/atom.xml" rel="self" type="application/rss+xml"/><item><title>价格行为学 - 震荡日里的 Limit Order Market 与被套解套逻辑</title><link>https://blog.forecho.com/price-action-rose-limit-order-market.html</link><pubDate>Mon, 07 Dec 2026 23:45:00 +0800</pubDate><guid>https://blog.forecho.com/price-action-rose-limit-order-market.html</guid><description>&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/08/074959.346-abd0cb55-dce250c6.png" alt="震荡日生存指南：Limit Order Market 与被套解套逻辑">&lt;/p>
+&lt;h2 id="引言">引言&lt;/h2>
+&lt;p>做价格行为交易，最让人怀疑人生的日子，往往不是大暴跌，而是&lt;strong>看起来到处都是强突破、但你每追一笔都被精准扫损的震荡日（Trading Range Day）&lt;/strong>。&lt;/p>
+&lt;p>上一篇我们重梳了 Rose 的 &lt;a href="https://blog.forecho.com/price-action-rose-atr-bar.html">ATR Bar 策略&lt;/a>，聊了她在 2026 年 11 月 30 日 ES 5 分钟图复盘里围绕 Bar 41 的双向收割。但如果你把那期 57 分钟的 &lt;a href="https://www.youtube.com/watch?v=RFPNGuq3I8k">实盘复盘视频&lt;/a> 从头看到尾，会发现 Rose 反复强调的底层背景其实只有一句话：&lt;strong>今天是典型的 Limit Order Market（限价单市场），Stop Order（突破单）一整天几乎全军覆没。&lt;/strong>&lt;/p>
+&lt;p>这篇文章就把那期视频里关于&lt;strong>限价单市场识别、Doji 三分之一挂单法、以及最隐蔽的“被套单加仓保本（Scaling in to Break Even）”剧本&lt;/strong>完整拆透，并对照 2026-11-30 的实盘走势逐段复盘。&lt;/p>
+&lt;h2 id="一如何第一时间确诊-limit-order-market">一、如何第一时间确诊 Limit Order Market？&lt;/h2>
+&lt;p>在趋势日里，市场奖励突破单（Stop Order）：看到一根实体饱满的大阳线，在它上方 1 tick 挂追涨单，价格会顺势拉出第二段。但在震荡日里，游戏规则完全相反——&lt;strong>机构算法专门惩罚追突破的人，奖励反向接盘的人&lt;/strong>。&lt;/p>
+&lt;p>Rose 在复盘中给出了两个非常直接的“盘面指纹”，只要盘中出现任意一个，就该立刻把突破单收起来：&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/08/075004.950-2af809f2-de48365a.png" alt="如何第一时间确诊 Limit Order Market（限价单市场）">&lt;/p>
+&lt;ol>
+&lt;li>&lt;strong>指纹一：强趋势 K 线刚出跟随，大部分实体立刻被反向吞没&lt;/strong>
+当你看到一根很漂亮的阳线，甚至走出了一点点跟随（Follow-through），结果紧接着就被一根阴线把绝大部分实体吞没否定——Rose 的经验结论非常干脆：&lt;strong>一旦发生这种事，市场已经切换进震荡基因，接下来至少会横盘拉锯 10 到 20 根 K 线。&lt;/strong> 此时再拿突破单追高杀低，无异于往绞肉机里伸手。&lt;/li>
+&lt;li>&lt;strong>指纹二：收在最低点的强阴线被直接买起，强阳线收盘被直接砸空&lt;/strong>
+这是限价单市场最露骨的铁证。正常趋势里，一根收在最低点的大阴线应该引发恐慌抛售；但在限价单市场里，机构买方直接在它的收盘价挂单接飞刀，下一根直接拉出一根大阳线；而当这根大阳线看似强势冲上均线时，空头机器又会用一模一样的手法在阳线收盘价反手砸空。&lt;/li>
+&lt;/ol>
+&lt;p>&lt;strong>确诊之后的心理切换&lt;/strong>：别再幻想“拿个 2R、3R 大波段”，把预期立刻降级为 &lt;strong>Scalp（剥头皮）&lt;/strong>，只做高抛低吸，打到前高、前低或区间中轴（20 EMA）就果断落袋。&lt;/p>
+&lt;h2 id="二实战武器doji-三分之一挂单法与铁律禁忌">二、实战武器：Doji 三分之一挂单法与铁律禁忌&lt;/h2>
+&lt;p>切换成限价单模式后，新手最容易犯的错就是“凭感觉瞎抄底摸顶”。Rose 在震荡日里从不凭空猜顶底，她的锚点非常具体：&lt;strong>找最近的十字星（Doji）或停顿 K 线，测出它的整根振幅，只在上三分之一或下三分之一区域分层挂单。&lt;/strong>&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/08/075010.071-8c349a0d-df8fa61f.png" alt="震荡日实战武器：Doji 三分之一限价挂单法与铁律禁忌">&lt;/p>
+&lt;h3 id="1-正确的分层挂单姿势">1. 正确的分层挂单姿势&lt;/h3>
+&lt;ul>
+&lt;li>&lt;strong>区间高位做空（Upper Third）&lt;/strong>：两段上涨来到区间顶部或前高附近、且出现假突破或十字星（如 2026-11-30 的 Bar 1、Bar 57/58）时，把这根 Doji 切成三等份，在&lt;strong>上三分之一区间&lt;/strong>分层铺设限价空单（Staggered Limit Orders）。目标不需要贪心，打回这根 Doji 低点或前一波强阴线的收盘价即可止盈。&lt;/li>
+&lt;li>&lt;strong>区间低位做多（Lower Third）&lt;/strong>：两段下跌测试区间底部失败后，在底部 Doji 的&lt;strong>下三分之一区间&lt;/strong>分批挂限价买单。&lt;/li>
+&lt;li>&lt;strong>K 线选择偏好&lt;/strong>：做多时，Rose 明确表示&lt;strong>不喜欢买在纯阴十字星下方&lt;/strong>，她更愿意等一根&lt;strong>阳十字星或带长下影线的 K 线&lt;/strong>出现后再在下方接多，胜率高出一截。&lt;/li>
+&lt;/ul>
+&lt;h3 id="2-rose-严令禁止的红线反弹挂空单绝不能挂在阳线上方">2. Rose 严令禁止的红线：反弹挂空单，绝不能挂在阳线上方&lt;/h3>
+&lt;p>&lt;img src="https://cdn.imgant.com/2026/12/08/075956.950-d4395185-6806a235.png" alt="">&lt;/p>
+&lt;p>在视频 &lt;code>38:30&lt;/code>–&lt;code>39:25&lt;/code> 复盘 Bar 63–65 时，Rose 结合一个非常真实的盘中困境，点出了一条极易踩坑的红线：&lt;strong>哪怕你确认要趁反弹挂限价空单，也绝对不要挂在一根阳线（Bull Bar）的上方！&lt;/strong>&lt;/p>
+&lt;p>这条规则的真实背景，其实是**“空头追低被套后，想趁反弹加仓解套（或高抛做空）”**：&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>盘面背景&lt;/strong>：在 Bar 63，一批空头试图向下砸穿前低（Bar 59 低点）结果失败，紧接着 Bar 64 收出阳线，把在 Bar 63 低点追空的空头直接套牢。&lt;/li>
+&lt;li>&lt;strong>常见错误&lt;/strong>：被套空头想在更高处挂限价空单拉高均价，随手就把空单挂在了刚走完的 Bar 64 阳线高点上方。&lt;/li>
+&lt;li>&lt;strong>为什么会挨打&lt;/strong>：Bar 64 是多头刚刚在低位反击得手的阳线，天然自带“走第二段上涨（Second Leg Up）”的惯性（随后 Bar 65 继续推高）。直接挂在阳线头顶做空，等于迎面去挡刚启动的反弹，极容易一触发就被拉爆。&lt;/li>
+&lt;/ul>
+&lt;p>&lt;strong>Rose 给出的正确替代动作只有两步&lt;/strong>：&lt;/p>
+&lt;ol>
+&lt;li>&lt;strong>等停顿信号&lt;/strong>：耐心等盘面先收出一根&lt;strong>阴线&lt;/strong>（尤其是&lt;strong>阴十字星 Bear Doji&lt;/strong>），确认多头反弹遇到阻力、动能停顿后，再把限价空单挂在这根阴线的上方，或测量它的&lt;strong>上三分之一&lt;/strong>分层布阵。&lt;/li>
+&lt;li>&lt;strong>回原点就撤&lt;/strong>：一旦高空成交、价格跌回此前被套的 &lt;strong>Bar 63 低点&lt;/strong>附近，立刻保本/微利平仓离场——因为空头前面已经多次砸不穿前低，大概率只是回踩解套，随后行情还是要涨回去的。&lt;/li>
+&lt;/ol>
+&lt;h2 id="三最隐蔽的资金剧本被套单的加仓保本与反杀">三、最隐蔽的资金剧本：被套单的「加仓保本」与反杀&lt;/h2>
+&lt;p>很多人看震荡日的图表时都有过一个困惑：&lt;strong>为什么价格气势汹汹地一路猛冲，精准摸到前面某根 K 线的高点（或收盘价）之后，连 1 tick 都过不去，紧接着就像断了电一样垂直砸下来？&lt;/strong>&lt;/p>
+&lt;p>这背后不是什么神秘阻力位，而是 Al Brooks 与 Rose 体系里最经典的订单流博弈——&lt;strong>Scaling in to Break Even（被套单加仓拉低均价，回到原入场位集体保本撤退）&lt;/strong>。&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/08/075016.525-8672d5fb-e0df3682.png" alt="震荡日最隐蔽的资金剧本：被套单的「加仓保本」与反杀">&lt;/p>
+&lt;p>整套剧本分四步走完：&lt;/p>
+&lt;ol>
+&lt;li>&lt;strong>Step 1 · 错把限价市场当趋势追高&lt;/strong>：一批多头看到一根强势大阳线（比如 Bar 55 冲上 20 EMA），按趋势习惯在收盘价或高点追多。结果限价单市场没有跟随，价格立刻拐头下跌，这批多头全被套在山顶。&lt;/li>
+&lt;li>&lt;strong>Step 2 · 下方精准加仓（Scale-in）&lt;/strong>：机构算法在震荡区间里不会轻易割肉，而是在价格下跌一定点数后（如 Bar 59–60 附近）分批加仓买入，把整体持仓成本拉到中段。&lt;/li>
+&lt;li>&lt;strong>Step 3 · 精准回到首批入场位，集体撤退&lt;/strong>：当多头合力把价格重新拉回 Bar 55 的收盘价/高点时，第一笔单子刚好保本（Break Even），下方加仓的第二笔单子大赚。此时所有被套多头在同一秒全部平仓离场——盘面上的直接表现，就是&lt;strong>价格精准触及前高，却连 1 tick 都推不动&lt;/strong>。&lt;/li>
+&lt;li>&lt;strong>Step 4 · 买盘真空，空头顺势反杀&lt;/strong>：解套盘全部撤光后，上方买盘瞬间出现真空，而原本埋伏在区间顶部的限价空头立刻接管盘面，把价格重新砸回 Bar 58/59 的低点收割利润。&lt;/li>
+&lt;/ol>
+&lt;p>&lt;strong>实战区分技巧&lt;/strong>：当价格反抽到前面被套 K 线的高点时，别急着喊“要向上突破了”——盯紧收盘：如果能用&lt;strong>饱满阳线实体收在前高上方&lt;/strong>，多头才会继续追进；如果只用影线点到前高、连 1 tick 都站不稳就收阴，那就是 100% 的保本逃命盘，千万别去接最后一棒。&lt;/p>
+&lt;h2 id="四实盘复盘2026-年-11-月-30-日-es-5-分钟图">四、实盘复盘：2026 年 11 月 30 日 ES 5 分钟图&lt;/h2>
+&lt;p>把上面三套武器放回 &lt;a href="https://www.youtube.com/watch?v=RFPNGuq3I8k">2026 年 11 月 30 日 ES 5 分钟图实盘&lt;/a> 里，你会发现当天最难熬的几段洗盘瞬间变得清清楚楚：&lt;/p>
+&lt;p>&lt;img src="https://cdn.imgant.com/2026/12/08/075707.115-483a6420-407233ea.png" alt="ES 2026 年 11 月 30 日 5 分钟图全天复盘">&lt;/p>
+&lt;h3 id="案例-1bar-17-开盘定调限价单市场">案例 1：Bar 1–7 开盘定调限价单市场&lt;/h3>
+&lt;p>开盘 Bar 1 就是一根标准的十字星（Doji），随后 Bar 2/3/4/5 连续重叠，Bar 6 虽然打出一根不错的强阴线，但多头直接在 Bar 7 强力买起拉出长上影线。Rose 在 Bar 7 走完时直接定调：&lt;strong>“Clearly a limit order market（铁打的限价单市场）”&lt;/strong>——因为多头在买强阴线，空头在卖强阳线，早盘就该彻底切入高抛低吸节奏。&lt;/p>
+&lt;h3 id="案例-2bar-5463-教科书级被套加仓保本与反杀">案例 2：Bar 54–63 教科书级「被套加仓保本」与反杀&lt;/h3>
+&lt;p>这是全天最经典的一段博弈：&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>Bar 54 → Bar 55（反常铁证）&lt;/strong>：Bar 54 是一根收在最低点的强阴线，结果 Bar 55 直接在收盘价被买成大阳线冲上均线。Rose 当场提醒大家别拿波段，因为限价空头一定会用同样的方式卖掉 Bar 55。&lt;/li>
+&lt;li>&lt;strong>Bar 56–59（追高被套与加仓）&lt;/strong>：在 Bar 55 收盘/高点追多的多头瞬间被套，价格一路跌出 Bar 58/59 两根收在低位的阴线。被套多头在 Bar 59–60 一带开始加仓拉低均价。&lt;/li>
+&lt;li>&lt;strong>Bar 60–62（精准保本撤退）&lt;/strong>：Bar 60 外包阳线启动反抽，Bar 61 继续推高，直到 Bar 62 &lt;strong>精准摸到 Bar 55 的高点，却连 1 tick 都过不去&lt;/strong>，随即收出阴线。所有 Bar 55 被套多头在这里集体保本离场。&lt;/li>
+&lt;li>&lt;strong>Bar 63（空头反杀）&lt;/strong>：买盘瞬间真空，空头顺势发力，直接把价格打回 Bar 59 低点附近测试。&lt;/li>
+&lt;/ul>
+&lt;h3 id="案例-3bar-6471-绝不在阳线上方挂空--空头力竭反转">案例 3：Bar 64–71 绝不在阳线上方挂空 &amp;amp; 空头力竭反转&lt;/h3>
+&lt;p>空头砸回 Bar 59 低点后，连续三次（Bar 63、64）都无法用阴线实体收在 Bar 59 低点下方，反而在 Bar 64 收出阳线。Rose 在这里特意提醒：&lt;strong>绝不能在 Bar 64 阳线上方挂空单&lt;/strong>，因为空头已经力竭、下跌旗形正在失效。随后 Bar 69 收出阳内包线，多头正式夺回主导权，一路推升并在 Bar 71 重新测试前高。&lt;/p>
+&lt;h2 id="五震荡日自检清单">五、震荡日自检清单&lt;/h2>
+&lt;p>下次盘中感觉自己“怎么买怎么错、一追就套”时，先停手 1 分钟，对照这四条自检：&lt;/p>
+&lt;ol>
+&lt;li>&lt;strong>定性&lt;/strong>：是不是刚出现强阳线就被阴线吞没，或者强阴线收盘直接被买飞？如果是，立刻把突破单（Stop Order）关掉。&lt;/li>
+&lt;li>&lt;strong>挂单&lt;/strong>：只找 Doji 或停顿 K 线的上/下三分之一分层挂限价单，&lt;strong>严禁在饱满阳线头顶挂空单&lt;/strong>。&lt;/li>
+&lt;li>&lt;strong>盯解套&lt;/strong>：看到价格猛冲回前一根大 K 线的高/低点，先看它是不是“被套资金保本逃命”，没看到实体有效突破前绝不追单。&lt;/li>
+&lt;li>&lt;strong>降预期&lt;/strong>：震荡日里大部分利润都是剥头皮（Scalp），到了前高、前低或 20 EMA 中轴，该走就走，别把利润坐回电梯。&lt;/li>
+&lt;/ol></description></item><item><title>为什么看对了方向还是亏钱：从 MAE 止损数据、两次出局原则到挂单即忘</title><link>https://blog.forecho.com/why-you-still-cant-make-money-even-if-you-read-the-market-right.html</link><pubDate>Thu, 03 Dec 2026 13:30:00 +0800</pubDate><guid>https://blog.forecho.com/why-you-still-cant-make-money-even-if-you-read-the-market-right.html</guid><description>&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/03/3959da1a.png" alt="看对方向为什么还是亏钱：MAE 止损实证、两次出局与挂单即忘">&lt;/p>
 &lt;h2 id="引言">引言&lt;/h2>
 &lt;p>整本《Nine Transitions》最打动我的部分，其实不是前面那些精巧的 &lt;code>A2&lt;/code> 或 &lt;code>W1P&lt;/code> 形态，而是原书第一章占了整整 55 页篇幅的「交易心理学与执行护栏」（第 34–88 页），外加后面他拿自己上百笔实盘交割单算出来的止损统计。&lt;/p>
 &lt;p>交易做久了的人，几乎都掉进过同一个让人抓狂的怪圈：收盘看图，今天的大方向我明明看对了，甚至连拐点都在我计划的区域里；可翻开账户一看却是绿油油的亏损——要么止损塞得太近被一脚扫掉，要么怕回吐刚赚两跳就跑了，要么连亏两笔以后心态炸裂，在止损位赌气原地反手，半小时把一周的利润全赔光。&lt;/p>
@@ -1343,86 +1416,4 @@
 &lt;li>&lt;strong>打 PF 要克制&lt;/strong>：带几发子弹上战场，每天 1–2 笔高质量交易，拆解天数，把 PF 当成给个人实盘积累第一桶金的提款机。&lt;/li>
 &lt;/ol>
 &lt;hr>
-&lt;p>&lt;em>访谈原视频链接：&lt;a href="https://www.youtube.com/watch?v=Id05yBfKzy0">YouTube - David 对话 Rose 专访&lt;/a>&lt;/em>&lt;/p></description></item><item><title>新手如何上手自营交易（Prop Firm）：FundedNext 保姆级开户与配置指南</title><link>https://blog.forecho.com/fundednext-prop-firm-beginner-guide.html</link><pubDate>Thu, 27 Aug 2026 01:30:00 +0800</pubDate><guid>https://blog.forecho.com/fundednext-prop-firm-beginner-guide.html</guid><description>&lt;h2 id="引言">引言&lt;/h2>
-&lt;p>很多刚接触期货自营交易（Prop Firm / PF）的新手，经常在第一步就被各种英文术语、账户类型和平台登录给搞懵了。&lt;/p>
-&lt;p>自营交易简单来说，就是你花几十美元买一个考核账号，用平台提供的模拟资金在真实市场里交易。只要达成目标且不触碰最大回撤，就能通过考核并拿到出金分成。它最大的好处是用有限的报名费换取杠杆，避免一开始就拿几千上万刀的自有资金去实盘交学费。&lt;/p>
-&lt;p>市面上的 PF 平台很多，这篇文章专门针对完全没操作过的新手，以目前规则相对友好、没有月费的 &lt;strong>FundedNext&lt;/strong> 为例，把从选号、5 折优惠购买，到获取密码并绑定登录 Tradovate 的完整流程一步步走一遍。&lt;/p>
-&lt;h2 id="第一步选号与优惠购买">第一步：选号与优惠购买&lt;/h2>
-&lt;p>先打开 &lt;a href="https://fundednext.com/?fpr=PA">FundedNext 官网&lt;/a> 进行注册。&lt;/p>
-&lt;p>进入购买界面后，你会看到各种各样的规模和模式选项。&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/08/27/5fac7398.png" alt="">&lt;/p>
-&lt;h3 id="账户类型怎么选根据自身阶段对号入座">账户类型怎么选？（根据自身阶段对号入座）&lt;/h3>
-&lt;p>很多新手一进界面就懵了，模式五花八门。其实 FundedNext 目前最值得关注的主流期货账户就两个，按照你目前的阶段对号入座：&lt;/p>
-&lt;p>&lt;strong>选项 A：纯小白低成本体验，选「50k Futures Flex」（约 60–70 刀）&lt;/strong>&lt;/p>
-&lt;p>如果你是&lt;strong>刚接触期货、甚至还没体验过期货的波动和杠杆&lt;/strong>的纯新手，强烈建议先选 &lt;strong>50k Futures Flex&lt;/strong>：&lt;/p>
-&lt;ul>
-&lt;li>&lt;strong>极低试错成本&lt;/strong>：使用优惠码 &lt;code>PA&lt;/code> 享受折扣，原价 &lt;code>$133&lt;/code> 的账户折后约 &lt;strong>&lt;code>$69.99&lt;/code> 刀（新用户首次活动可低至约 60 刀）&lt;/strong>，是全场性价比极高、门槛极低的入门选择。&lt;/li>
-&lt;li>&lt;strong>无月费与日损陷阱&lt;/strong>：无月费（每 30 天只需交易 1 次即可保持活跃），且没有恶心的每日亏损限制（PDLL），提供 &lt;code>$1,500&lt;/code> 的真实最大回撤（EOD 日终回撤），打 &lt;code>$2,500&lt;/code> 的利润目标。&lt;/li>
-&lt;li>&lt;strong>考核节奏&lt;/strong>：考试阶段有 40% 一致性规则（单日盈利不能超过目标 40%，即单日最多计入 &lt;code>$1,000&lt;/code>），所以最快需要 3 天考过（例如 &lt;code>$1,000 + $1,000 + $500&lt;/code>）。&lt;/li>
-&lt;li>&lt;strong>出金规则&lt;/strong>：出金阶段&lt;strong>无一致性要求&lt;/strong>，但需要完成 &lt;strong>5 个大于 $200 的盈利日&lt;/strong>，单次提现上限为利润的 50%（最高提现 &lt;code>$1,500&lt;/code>），享受 &lt;strong>95% 分成且免激活费&lt;/strong>。&lt;/li>
-&lt;li>&lt;strong>💡 50k Flex 实战出金攻略&lt;/strong>：
-&lt;ol>
-&lt;li>拿到出金号后，先找机会打一笔大单（例如做到 &lt;code>$2,200&lt;/code> 利润）；&lt;/li>
-&lt;li>随后用 1 手 MNQ 极轻仓平稳混满剩下 4 个大于 &lt;code>$200&lt;/code> 的盈利日（&lt;code>4 × $200 = $800&lt;/code>），让总利润达到 &lt;code>$3,000&lt;/code>；&lt;/li>
-&lt;li>申请顶格出金 50% 也就是 &lt;code>$1,500&lt;/code>（到手约 &lt;code>$1,425&lt;/code>）；&lt;/li>
-&lt;li>出金后账户回撤线锁在 &lt;code>$50,100&lt;/code>，账户里仍保留 &lt;code>$1,500&lt;/code> 的大回撤垫，第二轮出金再做 5 个 &lt;code>$200&lt;/code> 盈利日提现，全部都是无风险净利润。&lt;/li>
-&lt;/ol>
-&lt;/li>
-&lt;/ul>
-&lt;p>&lt;strong>选项 B：有一定交易策略、想快速拿到出金，选「25k Rapid Pro」（约 85 刀）&lt;/strong>&lt;/p>
-&lt;p>如果你不是完全的新手，而是&lt;strong>已经有明确的交易策略和风控系统（比如做突破、大盈亏比趋势追踪），并且希望通过考核后能最快速度出金&lt;/strong>，那么 &lt;strong>25k Rapid Pro&lt;/strong> 是目前规则最友好、出金路径最短的模式：&lt;/p>
-&lt;ul>
-&lt;li>&lt;strong>无限次 5.4 折&lt;/strong>：使用优惠码 &lt;code>PA&lt;/code> 后，价格约为 &lt;strong>&lt;code>$84.99&lt;/code> 刀（新用户首次约 79 刀）&lt;/strong>。&lt;/li>
-&lt;li>&lt;strong>考试规则宽松（无日损、无一致性）&lt;/strong>：考试阶段用 &lt;code>$1,000&lt;/code> 回撤打 &lt;code>$1,500&lt;/code> 目标。因为&lt;strong>没有日损限制，也没有一致性要求&lt;/strong>，它不对你的考试天数做任何限制。
-&lt;ul>
-&lt;li>&lt;strong>⚠️ 切记不要妄想一天通关&lt;/strong>：很多新手一看到“没有一致性”，就想着重仓一把梭哈直接打满 &lt;code>$1,500&lt;/code>。除非你是经验极其丰富、能抓住单边暴利行情的顶级老手，否则&lt;strong>千万不要妄想一天刷完考题&lt;/strong>！在 &lt;code>$1,000&lt;/code> 回撤的约束下强行一天打 &lt;code>$1,500&lt;/code>，本质上是在用极高杠杆赌博，绝大多数人都会在一天内把账户打炸。&lt;/li>
-&lt;li>&lt;strong>最稳的考试节奏&lt;/strong>：把 &lt;code>$1,500&lt;/code> 的目标&lt;strong>主动拆解成 3 到 4 个交易日&lt;/strong>来做（例如每天做 &lt;code>$400–$500&lt;/code>）。没有日损的束缚，能让你在单日遇到震荡或轻微亏损时从容停手，第二天继续按既定策略稳扎稳打。&lt;/li>
-&lt;/ul>
-&lt;/li>
-&lt;li>&lt;strong>出金路径极短（无需熬盈利日）&lt;/strong>：出金阶段是这个模式最大的王牌——&lt;strong>不需要硬混 5 个盈利日&lt;/strong>，也没有缓冲垫限制，只要累计赚到 &lt;code>$800&lt;/code> 就可以申请出金 &lt;code>$800&lt;/code>。出金阶段只要求 40% 的一致性（单日利润最多计入 &lt;code>$320&lt;/code>）。&lt;/li>
-&lt;li>&lt;strong>💡 25k Rapid Pro 实战出金攻略&lt;/strong>：
-&lt;ul>
-&lt;li>&lt;strong>打法 1（最快出金流）&lt;/strong>：分 3 天打满 &lt;code>$800&lt;/code>（比如第一天 &lt;code>$300&lt;/code>、第二天 &lt;code>$300&lt;/code>、第三天 &lt;code>$200&lt;/code>），单日利润占比均未超过 40%，完全满足一致性。直接申请全额提走 &lt;code>$800&lt;/code>，扣除 90% 分成与手续费，&lt;strong>实际到手约 $700 刀&lt;/strong>。最快只需 3 天出金即可完成一次闭环！&lt;/li>
-&lt;li>&lt;strong>打法 2（留垫续期流）&lt;/strong>：行情顺畅时直接单日打到 &lt;code>$2,000&lt;/code> 利润，第一轮按 40% 规则申请出金 &lt;code>$800&lt;/code>。账户内沉淀的 &lt;code>$1,200&lt;/code> 利润全部作为安全垫，下次再做 &lt;code>$800&lt;/code> 出金时心态更从容。&lt;/li>
-&lt;/ul>
-&lt;/li>
-&lt;/ul>
-&lt;h3 id="关键规则与避坑提醒">关键规则与避坑提醒&lt;/h3>
-&lt;ol>
-&lt;li>&lt;strong>支付方式避坑&lt;/strong>：支付的时候&lt;strong>不要选银联&lt;/strong>，银联通道的手续费非常贵。推荐使用 &lt;strong>Visa 信用卡&lt;/strong> 或者 &lt;strong>加密货币（Crypto）&lt;/strong> 进行支付，费率好很多。&lt;/li>
-&lt;li>&lt;strong>10 秒微剥头皮限制&lt;/strong>：持仓时间不要过短，若超过 40% 的利润来自持仓少于 10 秒的超短线交易，会收到轻度违规警告邮件。&lt;/li>
-&lt;li>&lt;strong>禁止持仓过夜与新闻交易&lt;/strong>：期货自营均为日内交易，美股收盘前必须平仓；重大红色新闻数据（如 CPI、非农）公布前后几分钟避免持仓。&lt;/li>
-&lt;li>&lt;strong>网络与节点环境&lt;/strong>：中国地区支持使用魔法代理，但尽量固定在同一个国家/节点，避免频繁跨国切换 IP。&lt;/li>
-&lt;li>&lt;strong>官方交流群&lt;/strong>：遇到任何官方问题，可以加入 &lt;a href="https://t.me/+wXakjxC_-zUyZjdl">FundedNext 官方中文 Telegram 群组&lt;/a> 咨询。&lt;/li>
-&lt;/ol>
-&lt;h2 id="第二步获取-tradovate-登录信息">第二步：获取 Tradovate 登录信息&lt;/h2>
-&lt;p>买完账户之后，平台会为你自动生成对应的交易账户凭证。&lt;/p>
-&lt;p>进入 FundedNext 个人后台，找到你的账户列表详情页：&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/08/27/27c8468a.png" alt="">&lt;/p>
-&lt;p>在页面里可以看到分配给你的 &lt;strong>Login（账号）&lt;/strong> 和 &lt;strong>Password（密码）&lt;/strong>。注意：这里的账号密码是用来登录专门的期货交易软件 &lt;strong>Tradovate&lt;/strong> 的，而不是你登录 FundedNext 官网的账号密码。&lt;/p>
-&lt;h2 id="第三步登录-tradovate关键细节避坑">第三步：登录 Tradovate（关键细节避坑）&lt;/h2>
-&lt;p>拿到了账号密码后，打开网页端交易地址：&lt;a href="https://trader.tradovate.com/">https://trader.tradovate.com/&lt;/a>。&lt;/p>
-&lt;p>输入刚复制的账号和密码点击登录。&lt;/p>
-&lt;h3 id="1-完善个人资料">1. 完善个人资料&lt;/h3>
-&lt;p>第一次登录时，Tradovate 会弹出一些基础的协议签署和个人信息填写（如姓名、地址等），如实填写并勾选同意即可。&lt;/p>
-&lt;h3 id="2-切记选择模拟交易-simulation">2. 切记选择「模拟交易 (Simulation)」&lt;/h3>
-&lt;p>填完资料进入环境选择时，&lt;strong>一定要勾选「Simulation / 模拟交易」&lt;/strong>！&lt;/p>
-&lt;p>这是很多新手最容易卡住的地方：因为自营平台在通过考核前分配的都是模拟账户，如果你误点了 &amp;ldquo;Live Trading（实盘交易）&amp;quot;，系统会提示你没有实盘权限或直接报错进不去。切记选择模拟环境登录。&lt;/p>
-&lt;h2 id="第四步tradovate-界面配置与交易">第四步：Tradovate 界面配置与交易&lt;/h2>
-&lt;p>成功登录 Tradovate 之后，你就可以看到实时的期货行情并开始下单了。&lt;/p>
-&lt;p>默认的 Tradovate 界面非常凌乱，各种深度图、网格和英文面板挤在一起。为了让看盘和下单更顺手，建议做一些基础的界面清理和自动止损设置：&lt;/p>
-&lt;ul>
-&lt;li>&lt;strong>去除网格与清理指标&lt;/strong>：关闭多余窗口，只留干净的裸 K 线图；&lt;/li>
-&lt;li>&lt;strong>配置自动止损止盈（ATM / Bracket Orders）&lt;/strong>：在下单面板开启 ATM 策略，确保每一笔开仓在成交瞬间自动带上止损线，杜绝扛单上头；&lt;/li>
-&lt;li>&lt;strong>微型合约代码&lt;/strong>：新手练习建议优先做微型纳指（&lt;code>MNQ&lt;/code>）或微型标普（&lt;code>MES&lt;/code>），波动可控，每点价值更小。&lt;/li>
-&lt;/ul>
-&lt;p>关于 Tradovate 的完整极简配置、K 线颜色设置、快捷止损以及避坑细节，可以参考我之前写的这篇详细指南：&lt;a href="https://blog.forecho.com/tradovate-guide.html">《Tradovate 平台使用指南：从入门到精通》&lt;/a>。&lt;/p>
-&lt;h2 id="总结">总结&lt;/h2>
-&lt;p>梳理一下新手上手 PF 的完整路径：&lt;/p>
-&lt;ol>
-&lt;li>&lt;strong>选号&lt;/strong>：打开 &lt;a href="https://fundednext.com/?fpr=PA">FundedNext&lt;/a>，使用优惠码 &lt;code>PA&lt;/code>。纯小白想低成本体验期货波动首选 &lt;strong>50k Futures Flex&lt;/strong>（打 5 折约 60 刀）；有明确交易策略想最快拿到出金选 &lt;strong>25k Rapid Pro&lt;/strong>（打 5.4 折约 85 刀）；&lt;/li>
-&lt;li>&lt;strong>拿凭证&lt;/strong>：在后台复制分配的 Tradovate 专用账号与密码；&lt;/li>
-&lt;li>&lt;strong>登录&lt;/strong>：前往 &lt;a href="https://trader.tradovate.com/">trader.tradovate.com&lt;/a>，填完基础信息后，&lt;strong>务必选择模拟交易 (Simulation)&lt;/strong> 登录；&lt;/li>
-&lt;li>&lt;strong>看盘与交易&lt;/strong>：参考 &lt;a href="https://blog.forecho.com/tradovate-guide.html">Tradovate 平台使用指南&lt;/a> 配置好止损与图表，开始你的第一笔交易。&lt;/li>
-&lt;/ol>
-&lt;p>先用小成本的考试号熟悉规则和盘面节奏，做好每笔交易的风控，祝大家都能顺利通过考核并拿到出金！&lt;/p></description></item></channel></rss>
+&lt;p>&lt;em>访谈原视频链接：&lt;a href="https://www.youtube.com/watch?v=Id05yBfKzy0">YouTube - David 对话 Rose 专访&lt;/a>&lt;/em>&lt;/p></description></item></channel></rss>
