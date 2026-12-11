@@ -1,4 +1,113 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>forecho's Blog</title><link>https://blog.forecho.com/</link><description>Recent content on forecho's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Tue, 08 Dec 2026 00:08:00 +0800</lastBuildDate><atom:link href="https://blog.forecho.com/atom.xml" rel="self" type="application/rss+xml"/><item><title>价格行为学 - Rose 的微观读盘法则：Bad Signal Bar、实体重叠与配对原则</title><link>https://blog.forecho.com/price-action-rose-micro-reading-rules.html</link><pubDate>Tue, 08 Dec 2026 00:08:00 +0800</pubDate><guid>https://blog.forecho.com/price-action-rose-micro-reading-rules.html</guid><description>&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/08/081044.436-2cdf8d64-fec7a8da.png" alt="Rose 微观读盘法则：Bad Signal Bar、实体重叠与配对原则">&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>forecho's Blog</title><link>https://blog.forecho.com/</link><description>Recent content on forecho's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Fri, 11 Dec 2026 18:15:00 +0800</lastBuildDate><atom:link href="https://blog.forecho.com/atom.xml" rel="self" type="application/rss+xml"/><item><title>价格行为学 - Rose 的 Buy Zone 与 Sell Zone：精确画法与实盘交易规则</title><link>https://blog.forecho.com/price-action-rose-buy-sell-zones.html</link><pubDate>Fri, 11 Dec 2026 18:15:00 +0800</pubDate><guid>https://blog.forecho.com/price-action-rose-buy-sell-zones.html</guid><description>&lt;h2 id="引言">引言&lt;/h2>
+&lt;p>在听 Rose 的盘后复盘（例如 &lt;a href="https://www.youtube.com/watch?v=c1wMjbFIPGw">2026-12-08 标普 500 复盘视频&lt;/a>），或者看她在 Discord 里的实盘标注时，&lt;strong>Buy Zone（买区 / Demand Zone）&lt;/strong> 和 &lt;strong>Sell Zone（卖区 / Supply Zone）&lt;/strong> 是出现频率最高的两个词。&lt;/p>
+&lt;p>它们不是靠感觉随便画的支撑阻力框，而是一套&lt;strong>非常机械、没有例外的 K 线画法&lt;/strong>。这篇文章结合 Rose 在 YouTube 视频与 Discord 里的原话及原图，把 &lt;strong>怎么画、为什么有效、怎么进出场、何时失效反转&lt;/strong> 四件事一次讲透。&lt;/p>
+&lt;hr>
+&lt;h2 id="一精确画法3-根连续同色-k-线前的最后一根反向-k-线">一、精确画法：≥3 根连续同色 K 线前的最后一根反向 K 线&lt;/h2>
+&lt;p>Rose 在 Discord 里写过一段最标准的定义，群里很多人直接把这句话置顶当桌面备忘：&lt;/p>
+&lt;blockquote>
+&lt;p>&lt;em>&amp;ldquo;SUPPLY ZONE: must have minimum three consecutive bear bars. the last bull bar before the three consecutive bear bar sell off is the supply zone range.&amp;quot;&lt;/em>
+&lt;em>&amp;ldquo;DEMAND ZONE: must have minimum three consecutive bull bars. the last bear bar before the three consecutive bull bar buying is the demand zone range.&amp;quot;&lt;/em>&lt;/p>
+&lt;/blockquote>
+&lt;p>翻译成两条可以照抄的机械规则：&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>Buy Zone（买区 / Demand Zone）&lt;/strong>：先找到&lt;strong>至少连续 3 根阳线&lt;/strong>的上涨爆发，把上涨前&lt;strong>最后一根阴线&lt;/strong>的高低点范围框出来，就是 Buy Zone。&lt;/li>
+&lt;li>&lt;strong>Sell Zone（卖区 / Supply Zone）&lt;/strong>：先找到&lt;strong>至少连续 3 根阴线&lt;/strong>的下跌爆发，把下跌前&lt;strong>最后一根阳线&lt;/strong>的高低点范围框出来，就是 Sell Zone。&lt;/li>
+&lt;/ul>
+&lt;h3 id="1-怎么判断区域强弱">1. 怎么判断区域强弱？&lt;/h3>
+&lt;p>并不是所有 3 连阳/3 连阴画出来的区域质量都一样。下面这张是 Discord 群友整理并经 Rose 亲自审核认可的 &lt;strong>供需强度分级图&lt;/strong>：&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/11/103704.097-d2738206-b8d43a84.png" alt="Rose 审核认可的供需区强度分级：Strongest=2（强实体跳空无重叠）、Strong=1（连续同色微重叠）、Weak=0（夹杂反向K线）">&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>最强（Strongest = 2）&lt;/strong>：3 根连续大实体同色 K 线，&lt;strong>几乎无重叠且存在实体跳空（Gap）&lt;/strong>——画出来的 Buy/Sell Zone 质量最高。&lt;/li>
+&lt;li>&lt;strong>较强（Strong = 1）&lt;/strong>：连续同色推进，方向一致、略有重叠。&lt;/li>
+&lt;li>&lt;strong>弱（Weak = 0）&lt;/strong>：中间夹杂反向 K 线、重叠严重，&lt;strong>不算有效强供需区&lt;/strong>。&lt;/li>
+&lt;/ul>
+&lt;h3 id="2-铁律无例外不足-3-根绝不算数">2. 铁律无例外：不足 3 根绝不算数&lt;/h3>
+&lt;p>在 2026-12-08 视频 03:25–04:12 中，Rose 反复强调了一句话：&lt;strong>&amp;ldquo;Rules are rules, everybody. There&amp;rsquo;s no exception.&amp;quot;（规则就是规则，没有例外。）&lt;/strong>&lt;/p>
+&lt;p>下面这张视频截图就是她专门举的&lt;strong>反面教材&lt;/strong>：虽然 Bar 12–13 向下跳空力度很大，但数下来只有 &lt;strong>2 根连续阴线&lt;/strong>（不足 3 根），因此前面那根阳线 Bar 11 框出来的红色带&lt;strong>不能算有效 Sell Zone&lt;/strong>。结果后面多头反弹到 Bar 31 根本没遇到像样的卖压，直接往上突破。&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/11/103721.345-66436886-bc97d98e.png" alt="Rose 2026-12-08 视频反例：Bar 11 后只有 Bar 12、13 两根阴线（不足 3 根），不能算有效 Sell Zone">&lt;/p>
+&lt;hr>
+&lt;h2 id="二底层逻辑为什么框的是最后一根反向-k-线">二、底层逻辑：为什么框的是「最后一根反向 K 线」？&lt;/h2>
+&lt;p>很多人第一次听会疑惑：既然是 3 连阳启动的买盘，为什么不框第一根大阳线，偏要框前面的&lt;strong>最后一根阴线&lt;/strong>？&lt;/p>
+&lt;p>Rose 在 Discord 里用「案发现场（Crime Scene）」把背后的订单流心理讲得非常透彻：&lt;/p>
+&lt;blockquote>
+&lt;p>&lt;em>&amp;ldquo;Right before buying begins to show selling ended and market has changed sentiment, there was still selling. So that last bear bar before demand manifested in the market traders were still shorting. SUDDENLY those sellers got stuck and couldn&amp;rsquo;t exit. Next time when market returns to crime scene, they want to breakeven where they got stuck, not where buying was happening.&amp;quot;&lt;/em>
+&lt;em>&amp;ldquo;Last bear bar where bears got trapped is where your demand zone is. You need a tight area to put your sad little orders to get in. You don&amp;rsquo;t have 500k to scatter around like a bank does.&amp;quot;&lt;/em>&lt;/p>
+&lt;/blockquote>
+&lt;p>核心原因就两点：&lt;/p>
+&lt;ol>
+&lt;li>&lt;strong>被套盘的保本点就在这里&lt;/strong>：就在 3 连阳拉起前的那一刻，空头还在那根阴线上继续追空，随后瞬间被套、来不及止损。等价格下次跌回这个“案发现场”，他们最急着平仓保本的位置正是&lt;strong>自己被套的那根阴线&lt;/strong>（空头平仓＝买入），叠加新多头顺势接货，形成强支撑。&lt;/li>
+&lt;li>&lt;strong>给散户一个紧凑的入场带&lt;/strong>：散户没有大机构动辄几十万美金到处撒网分批建仓的本钱，框出这一根关键反向 K 线，能把进场区和止损距离压得足够紧。&lt;/li>
+&lt;/ol>
+&lt;hr>
+&lt;h2 id="三实盘怎么交易四步标准流程">三、实盘怎么交易？四步标准流程&lt;/h2>
+&lt;p>把画好的 Buy/Sell Zone 落地到实盘，Rose 在 2026-12-08 视频里演示了一套非常清晰的四步节奏：&lt;/p>
+&lt;h3 id="第-1-步盘前提前画好mark-before-open">第 1 步：盘前提前画好（Mark Before Open）&lt;/h3>
+&lt;p>Rose 特别强调，&lt;strong>必须在开盘前就把关键的 Buy/Sell Zone 标出来&lt;/strong>，不要等盘中价格剧烈波动了才手忙脚乱去找。大周期（如 1 小时图）上标好的区域，连 &lt;strong>News Bar 和 FOMC 重磅消息 K 线&lt;/strong> 往往都会精准尊重。&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/11/102513.979-9e9a9450-1343c3eb.png" alt="Rose 盘前 1 小时 ES 图：提前标出下方两个蓝色 Buy Zone">&lt;/p>
+&lt;h3 id="第-2-步等-3-段回调--二次入场second-entry">第 2 步：等 3 段回调 + 二次入场（Second Entry）&lt;/h3>
+&lt;p>价格第一次跌进 Buy Zone，&lt;strong>不要闭着眼直接抄底&lt;/strong>。来看 2026-12-08 视频 01:50–03:01 的标准案例：&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/11/103713.311-4e81b207-ba9d3077.png" alt="Rose 2026-12-08 5 分钟图：前一日 Bar 67 形成绿色 Buy Zone，次日 3 段下跌回踩后在 Bar 26 出现二次入场买点，止损放绿区下方">&lt;/p>
+&lt;ol>
+&lt;li>&lt;strong>画区&lt;/strong>：前一日 Bar 68–70 走出连续 3 根阳线，它们前面最后一根阴线 &lt;strong>Bar 67&lt;/strong> 就是图中的&lt;strong>绿色 Buy Zone&lt;/strong>。&lt;/li>
+&lt;li>&lt;strong>数回调&lt;/strong>：次日空头走完 &lt;strong>3 段下跌（3 legs down）&lt;/strong> 精准落入绿色 Buy Zone。&lt;/li>
+&lt;li>&lt;strong>等二次入场&lt;/strong>：Bar 20 给出第一个强阳信号（首次入场），但 Rose 提醒这类信号后通常 &lt;strong>5–8 根 K 线内还会再回踩一次&lt;/strong>；随后价格二次测试绿色区域，打出阳包阴 &lt;strong>Bar 26（Second Entry Long）&lt;/strong>——没进场的在 26 进场，20 进场的可以在 26 加仓。&lt;/li>
+&lt;/ol>
+&lt;h3 id="第-3-步止损放在区域外侧几个点">第 3 步：止损放在区域外侧几个点&lt;/h3>
+&lt;p>如图中蓝色光标所示，止损直接放在绿色 Buy Zone &lt;strong>下方几个点&lt;/strong>（&lt;em>&amp;ldquo;Couple of points underneath this green zone&amp;rdquo;&lt;/em>）。结构清晰、风险边界明确。&lt;/p>
+&lt;h3 id="第-4-步止盈目标看均线与下一个反向区">第 4 步：止盈目标看均线与下一个反向区&lt;/h3>
+&lt;p>在 Buy Zone 进场做多后，分批止盈目标依次看：&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>第一目标&lt;/strong>：&lt;strong>20 EMA&lt;/strong>（均线回归）；&lt;/li>
+&lt;li>&lt;strong>第二目标&lt;/strong>：上方下一个有效的 &lt;strong>Sell Zone&lt;/strong>，或者前期下跌的 &lt;strong>跳空缺口中点（Gap Midpoint）&lt;/strong>。&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 id="四失效角色互换与-context-红线">四、失效、角色互换与 Context 红线&lt;/h2>
+&lt;h3 id="1-fresh-zone--broken-zone--角色互换">1. Fresh Zone → Broken Zone → 角色互换&lt;/h3>
+&lt;p>Rose 在 Discord（2026-07-03）发过一张堪称教科书的实盘图，把一个区域的完整生命周期画得明明白白：&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/11/103700.038-22004847-b7b46521.png" alt="Rose Discord 实盘图：上方 Fresh Supply Zone 未测试，下方 Bar 39 构成的 Supply Zone 先在 Bar 62-65 压制有效，被 Bar 77 突破后转化为 Fresh Support">&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>Fresh Supply Zone（未测试新区）&lt;/strong>：上方 Bar 27–29 三连阴前的阳线 Bar 26 形成红色卖区，尚未被价格回测，首次触达时卖压最强。&lt;/li>
+&lt;li>&lt;strong>首次有效防守&lt;/strong>：下方 Bar 40–43 四连阴前的阳线 Bar 39 同样构成红色卖区，价格反弹到 Bar 62–65 时被精准压回 Bar 67。&lt;/li>
+&lt;li>&lt;strong>突破失效与角色互换（Broken → Support）&lt;/strong>：当 &lt;strong>Bar 77&lt;/strong> 用饱满大阳线实体向上击穿该区域后，旧卖区正式变为 &lt;code>BROKEN SUPPLY ZONE&lt;/code>，并立刻反手转化为蓝色的 &lt;code>FRESH SUPPORT&lt;/code>（新支撑买区）。&lt;/li>
+&lt;li>&lt;strong>跌破即看下一区&lt;/strong>：同理，如果 Buy Zone 被&lt;strong>阴线实体有效跌破&lt;/strong>，就放弃做多，顺势做空看向&lt;strong>下一个更低的 Buy Zone&lt;/strong>（&lt;em>&amp;ldquo;Only if the zone is broken with bear bars, then we could sell into the next zone&amp;rdquo;&lt;/em>）。&lt;/li>
+&lt;/ul>
+&lt;h3 id="2-最后一条红线大背景context永远高于静态区域">2. 最后一条红线：大背景（Context）永远高于静态区域&lt;/h3>
+&lt;p>哪怕你画出了一个完全符合“3 连阴前最后一根阳线”的 Sell Zone，如果价格冲进来时动能极强，也&lt;strong>绝不逆势挂限价单挡车&lt;/strong>。&lt;/p>
+&lt;p>看下面这张 Rose 在 2026-11-09 盘中发出的警示图：开盘 B1–B3 连续三根强阳线直接冲进 &lt;code>7500–7510.25&lt;/code> 的 Sell Zone，Rose 直接在群里写下：&lt;strong>&amp;ldquo;I have no limit sell orders inside the sell zone.&amp;quot;（我在卖区里没有挂任何限价空单）&lt;/strong>——等市场先给出停顿或空头信号 K 线，证明卖压真的来了再动手。&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/11/102622.708-c2aaed83-235249df.png" alt="Rose 2026-11-09 实盘图：B1-B3 连续强阳冲进 Sell Zone，大背景偏多时不盲挂限价空单">&lt;/p>
+&lt;hr>
+&lt;h2 id="五容易混淆的-3-个概念速查">五、容易混淆的 3 个概念速查&lt;/h2>
+&lt;p>如果你也在看这个系列的其他文章，下面一张表能帮你把 Rose 体系里几个听起来很像的“区域”彻底分开，避免实战串台：&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th style="text-align:left">概念&lt;/th>
+&lt;th style="text-align:left">怎么画 / 怎么定&lt;/th>
+&lt;th style="text-align:left">核心交易场景&lt;/th>
+&lt;th style="text-align:left">延伸阅读&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td style="text-align:left">&lt;strong>Buy / Sell Zone（本文）&lt;/strong>&lt;/td>
+&lt;td style="text-align:left">≥3 根连续同色 K 线前的&lt;strong>最后一根反向 K 线&lt;/strong>&lt;/td>
+&lt;td style="text-align:left">盘前标出大位置，等回踩走完 3 段回调后做 &lt;strong>Second Entry&lt;/strong>&lt;/td>
+&lt;td style="text-align:left">本文&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align:left">&lt;strong>供给需求腿（Supply/Demand Legs）&lt;/strong>&lt;/td>
+&lt;td style="text-align:left">≥3 根无重叠、带实体跳空的强单边突破&lt;strong>波段本身&lt;/strong>&lt;/td>
+&lt;td style="text-align:left">顺着刚走出的第 1 段强腿，立刻抓它的浅回调延续（Leg 2）&lt;/td>
+&lt;td style="text-align:left">&lt;a href="https://blog.forecho.com/price-action-rose-supply-demand-legs.html">供给需求腿交易策略&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align:left">&lt;strong>震荡区间 / Mother Bar 三等分（1/3 Levels）&lt;/strong>&lt;/td>
+&lt;td style="text-align:left">把区间或孕线高低点标为 &lt;code>0 ~ 1&lt;/code>，下 &lt;code>0.33&lt;/code> 买、上 &lt;code>0.66&lt;/code> 卖&lt;/td>
+&lt;td style="text-align:left">震荡日限价单高抛低吸（Rose 口语偶尔也称 &lt;code>LMT buy/sell zone&lt;/code> 或 &lt;code>upper 3rd&lt;/code>）&lt;/td>
+&lt;td style="text-align:left">&lt;a href="https://blog.forecho.com/mb-setup-scalping.html">Mother Bar 完整执行框架&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table></description></item><item><title>价格行为学 - Rose 的微观读盘法则：Bad Signal Bar、实体重叠与配对原则</title><link>https://blog.forecho.com/price-action-rose-micro-reading-rules.html</link><pubDate>Tue, 08 Dec 2026 00:08:00 +0800</pubDate><guid>https://blog.forecho.com/price-action-rose-micro-reading-rules.html</guid><description>&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/08/081044.436-2cdf8d64-fec7a8da.png" alt="Rose 微观读盘法则：Bad Signal Bar、实体重叠与配对原则">&lt;/p>
 &lt;h2 id="引言">引言&lt;/h2>
 &lt;p>在复盘 Rose 2026 年 11 月 30 日那期 57 分钟的 &lt;a href="https://www.youtube.com/watch?v=RFPNGuq3I8k">ES 5 分钟图实盘视频&lt;/a> 时，前两篇我们已经分别拆解了她的 &lt;a href="https://blog.forecho.com/price-action-rose-atr-bar.html">ATR Bar 策略&lt;/a> 和 &lt;a href="https://blog.forecho.com/price-action-rose-limit-order-market.html">震荡日里的 Limit Order Market 与被套解套逻辑&lt;/a>。&lt;/p>
 &lt;p>但如果只看大框架，实盘中你依然会在具体某根 K 线面前犯嘀咕：&lt;strong>这波回调到底还能不能拿波段？刚拉出一根强阳线是不是该反转了？Inside Bar 突破该看多远？站上 20 EMA 到底算不算真突破？&lt;/strong>&lt;/p>
@@ -1214,158 +1323,4 @@
 &lt;p>任何技术分析模型都不是胜率 100% 的圣杯。这套方法能帮你理顺“大资金在哪里猎取止损、推进留在哪、回调去哪等”，但在实盘中依然要固定好自己的参考时间周期、回测标准，并严格做好仓位管理。&lt;/p>
 &lt;blockquote>
 &lt;p>视频来源：&lt;a href="https://www.youtube.com/watch?v=QQijkhheJ9g">Learn Every ICT Concept in 17 Minutes (Liquidity, FVG, Order Blocks &amp;amp; More)&lt;/a> - Pro Trading School&lt;/p>
-&lt;/blockquote></description></item><item><title>Al Brooks：10 个最佳价格行为交易形态（全解析与中文图解）</title><link>https://blog.forecho.com/10-best-price-action-trading-patterns.html</link><pubDate>Fri, 18 Sep 2026 16:00:00 +0800</pubDate><guid>https://blog.forecho.com/10-best-price-action-trading-patterns.html</guid><description>&lt;h2 id="引言">引言&lt;/h2>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/b4479201.png" alt="不要祈求轻松的生活，祈求成为更坚强的人">&lt;/p>
-&lt;p>这 &lt;strong>10 个最佳价格行为交易形态（10 Best Price Action Trading Patterns）&lt;/strong> 是 Al Brooks 最青睐的形态。成功的交易员每天都在运用这些形态从市场中获利。在实际应用中要保持灵活，因为每个形态都有许多变体。只要你对所有可能性保持开放的心态，就会在每个交易日、任何市场以及各种时间周期上不断看到它们的身影。&lt;/p>
-&lt;p>那么，对于波段交易（Swing Trading）还是剥头皮（Scalping），哪种形态才是最好的？外汇市场适用哪种？对于日内交易者或大宗商品交易者又该选哪种？&lt;/p>
-&lt;p>答案是：&lt;strong>这并不重要&lt;/strong>。因为任何形态都有可能成为「最佳形态」，这完全取决于当前摆在你面前的图表走势。&lt;/p>
-&lt;p>不仅如此，图表上有时会同时出现多个形态。例如：价格可能在等长测算目标位（Measured Move）处对多头通道发生假突破，而这次突破最初可能源自一个三角形。有些交易员会称其为「最终旗形反转（Final Flag Reversal）」，另一些人可能会视其为「主要趋势反转（Major Trend Reversal, MTR）」，还有人则会把焦点放在「通道假突破」上。&lt;/p>
-&lt;p>核心关键在于：&lt;strong>深刻理解这些价格行为形态背后的市场力量&lt;/strong>，并在形态展现出来时，做好入场交易的准备。&lt;/p>
-&lt;hr>
-&lt;h2 id="1-主要趋势反转major-trend-reversals-mtr">1. 主要趋势反转（Major Trend Reversals, MTR）&lt;/h2>
-&lt;p>多头趋势是由一系列「更高的高点（HH）」和「更高的低点（HL）」构成的，而空头趋势则是由一系列「更低的高点（LH）」和「更低的低点（LL）」构成的。交易主要趋势反转形态，本质上是在尝试&lt;strong>于新趋势启动之初进场&lt;/strong>，期望后续能走出一段连续顺延的新趋势波段。&lt;/p>
-&lt;p>由于交易者在新趋势完全明朗之前就尝试进场，因此即便是形态极其漂亮的设置，其初期的胜率通常也只有 &lt;strong>40% 左右&lt;/strong>。这类交易者追求的是低风险（较窄的止损空间），但低风险几乎总是伴随着相对较低的胜率。在交易数学期望上，这种早期入场的交易者，与等待强突破走明朗后再入场的交易者，两者都是划算的。&lt;/p>
-&lt;p>主要趋势反转的核心要素包括：&lt;/p>
-&lt;ol>
-&lt;li>&lt;strong>已有一段清晰的趋势&lt;/strong>；&lt;/li>
-&lt;li>&lt;strong>出现突破原有趋势通道线的回调（Pullback）&lt;/strong>；&lt;/li>
-&lt;li>&lt;strong>原趋势再度恢复并尝试突破&lt;/strong>；&lt;/li>
-&lt;li>&lt;strong>出现第 2 次深度回调，并逐渐演化为反向新趋势&lt;/strong>。&lt;/li>
-&lt;/ol>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/b4f9aba5.png" alt="窄幅空头通道：次级反转引发主要趋势反转">
-&lt;em>图 1：突破极窄空头通道的第 1 次反弹通常是次级反转（Minor Reversal）。但第 2 次反转就有 40% 的概率演变成主要趋势反转（如上图）。在收盘接近最高价的阳线上方买入（绿色框）。&lt;/em>&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/b5829149.png" alt="更高高点主要反转常导致更低高点主要反转">
-&lt;em>图 2：从多头旗形（此处为三角形）向上突破后的向下反转，通常形成更高高点主要趋势反转（HH MTR）。在收盘接近最低价的阴线下方做空。更高高点反转之后，往往紧接着出现更低高点主要趋势反转（LH MTR）。空头趋势中存在多次做空机会（红色框）。&lt;/em>&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/b6259448.png" alt="发散三角形底：更低低点主要趋势反转的一种变体">
-&lt;em>图 3：图表中间出现了一波强劲的向上反弹，但空头随后再次打出了一个新低。有时新低仅仅是强劲反弹之后的一波深幅回调。每一个发散三角形底（Expanding Triangle Bottom），本质上都是更低低点主要趋势反转（LL MTR）。&lt;/em>&lt;/p>
-&lt;hr>
-&lt;h2 id="2-最终旗形final-flags">2. 最终旗形（Final Flags）&lt;/h2>
-&lt;p>最终旗形的组成要素包括：&lt;/p>
-&lt;ul>
-&lt;li>&lt;strong>处于明确趋势中&lt;/strong>；&lt;/li>
-&lt;li>&lt;strong>出现通常以水平横盘为主的回调&lt;/strong>（有时甚至短至仅有 1 根 K 线）；&lt;/li>
-&lt;li>&lt;strong>趋势通常已经逼近某个关键磁吸位&lt;/strong>（多头趋势中的阻力位，空头趋势中的支撑位）；&lt;/li>
-&lt;li>&lt;strong>往往伴随其他潜在反转信号&lt;/strong>（例如在多头趋势中，通道顶部附近抛压不断积聚）。&lt;/li>
-&lt;/ul>
-&lt;p>最终旗形是一种&lt;strong>最初表现为顺势延续形态、最终却演变为趋势反转&lt;/strong>的结构。交易者通常预期这次顺势延续会以失败告终，并随时准备反向交易。&lt;/p>
-&lt;p>与所有趋势反转一样，单次博弈波段（Swing）的概率通常只有大约 &lt;strong>40%&lt;/strong>。Al Brooks 的常规波段目标是「&lt;strong>10 根 K 线、2 条腿（10 Bars 2 Legs, TBTL）&lt;/strong>」，即预期反转行情至少持续 10 根 K 线且包含两波推动。波段交易还要求潜在盈亏比至少达到 2:1（即潜在回报至少是风险止损的 2 倍）。&lt;/p>
-&lt;p>在这类交易中，约 60% 的交易最终是微利或小亏相互抵消。想要更高胜率的交易者，通常会等待反转出现朝新方向的强势大阳/大阴线突破后再进场。在那个时刻，波段交易的胜率往往能升至 60% 以上，但此时防守止损点也变得更远。&lt;/p>
-&lt;p>这种风险承受的增加正是市场的权衡之道（Trade-off）。任何一笔交易，站在你对手盘的大资金机构必然也需要有利可图。如果你想要极高的胜率，就必须承受更宽的止损空间与相对更低的盈亏比。&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/b6cf862b.png" alt="最终空头旗形：更低低点主要趋势反转">
-&lt;em>图 4：空头趋势尾声出现的窄幅震荡区间（Tight Trading Range），往往会成为最终空头旗形（Final Bear Flag）。交易者会等待价格向下假突破后向上反转进场。&lt;/em>&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/b74c027a.png" alt="多头趋势尾声的三角形：最终多头旗形">
-&lt;em>图 5：三角形本质上是一种窄幅震荡区间。当它出现在多头趋势的晚期阶段时，通常会充当最终多头旗形（Final Bull Flag）。&lt;/em>&lt;/p>
-&lt;hr>
-&lt;h2 id="3-突破breakouts">3. 突破（Breakouts）&lt;/h2>
-&lt;p>突破什么？突破任何支撑或阻力位。这其实并不重要。&lt;/p>
-&lt;p>&lt;strong>图表上的每一根趋势 K 线（Trend Bar），本质上都是对某种结构的突破&lt;/strong>——即便它仅仅突破了前一根 K线 的高点或低点。随着看盘经验的积累，交易者自然能看清价格真正突破的是什么关键位置。&lt;/p>
-&lt;p>最常见的突破标的包括：&lt;strong>震荡区间、回调形态、前期高低点、趋势线、通道以及移动平均线（EMA）&lt;/strong>。有时候，交易者需要切换到更高的时间周期才能看清突破的形态。&lt;/p>
-&lt;p>在这 10 个最佳价格行为形态中，&lt;strong>突破形态是 Al Brooks 最喜欢的&lt;/strong>，因为追求高胜率的交易机会。&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/b7da2085.png" alt="突破：趋势K线收在支撑或阻力位之外">
-&lt;em>图 6：突破本质上就是一根向上或向下的趋势 K 线。突破必然收在至少是次级支撑或阻力位之外。K 线的实体越大、所突破的支撑/阻力位越重要，趋势延续更长一段时间的可能性就越高。&lt;/em>&lt;/p>
-&lt;hr>
-&lt;h2 id="4-high-2-多头旗形与-low-2-空头旗形">4. High 2 多头旗形与 Low 2 空头旗形&lt;/h2>
-&lt;p>许多交易者觉得数 K 线（Bar Counting）令人困惑，因为他们总希望一切都如教科书般完美严谨。但他们不明白的是：&lt;strong>市场的目的本身就是制造困惑&lt;/strong>。&lt;/p>
-&lt;p>市场希望在多空双方都认为价格公允的水平上停留尽可能长的时间，从而促成流动性交易——这也是市场存在的根本意义。&lt;/p>
-&lt;p>这两类旗形的基本逻辑是：&lt;strong>市场往往会尝试反转趋势两次，从而走出两条腿（Two Legs）&lt;/strong>。如果这两次反转尝试都失败了，市场通常就会转向原有趋势的方向。既然原趋势正在恢复，逆势交易者就会意识到自己被套陷入麻烦，一旦第二次反弹/回踩尝试失败，他们就会迅速割肉离场。&lt;/p>
-&lt;p>不仅如此，逆势方短时间内也不敢再次尝试逆势接刀。这就创造出高胜率的顺势延续形态，行情往往启动迅速。交易者通常用此设置进行剥头皮短线交易，但在顺势动能充沛时，也可以留底仓博弈大波段。&lt;/p>
-&lt;p>这类形态往往具有嵌套性（Nested），在两条大腿内部常常各自孕育着更小级别的形态。无论你在大级别还是小级别的形态上进场，只要设置合理的波段防守止损即可。&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/b86e47d7.png" alt="空头趋势或震荡区间中的 Low 1 与 Low 2 卖出设置">
-&lt;em>图 7：在空头趋势或震荡区间的空头腿中，单腿回调是 Low 1 做空设置；如果该信号触发后又向上走出一腿，就构成了 Low 2 空头旗形。Low 3 则对应三角形或倾斜楔形。任何双顶（DT）本质上都是 Low 2 空头旗形。&lt;/em>&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/b904c3f9.png" alt="多头趋势或震荡区间中的 High 1 与 High 2 买入设置">
-&lt;em>图 8：在多头趋势或震荡区间的多头腿回调中，当某根 K 线的高点首次高于或等于前一根 K 线高点时，该回调即为 High 1 多头旗形；如果触发后再次下探探底，就构成了 High 2 多头旗形。三角形是水平的 High 3 旗形，而下倾的楔形旗形则是向下倾斜的三角形。任何小型双底（DB）都是 High 2 多头旗形。&lt;/em>&lt;/p>
-&lt;hr>
-&lt;h2 id="5-楔形三次向上或向下的推升wedges">5. 楔形：三次向上或向下的推升（Wedges）&lt;/h2>
-&lt;p>传统意义上的楔形是一个向上或向下倾斜的收敛三角形，交易者通常预期突破会朝倾斜方向的反向发展：即预期&lt;strong>下倾楔形向上突破&lt;/strong>，&lt;strong>上倾楔形向下突破&lt;/strong>。&lt;/p>
-&lt;ul>
-&lt;li>当楔形作为趋势中的回调出现时，它们是&lt;strong>顺势延续形态&lt;/strong>；&lt;/li>
-&lt;li>当楔形跨度较大且市场背景合适时，它们则是&lt;strong>反转形态&lt;/strong>；&lt;/li>
-&lt;li>当它们充当旗形时，本质上就是小级别的微型反转结构（例如多头趋势中的楔形回调，本身是一段微型空头腿，交易者预期该空头腿衰竭并向上反转）。&lt;/li>
-&lt;/ul>
-&lt;p>从最广义的角度看，&lt;strong>任何具有 3 次（有时 4 次或 5 次）向上或向下推升且带有倾斜角度的走势，都可以视为楔形&lt;/strong>。它不一定非要严格收敛，第三次推升也不一定非要超过第二次。&lt;/p>
-&lt;p>一旦行情走出了两次推升，交易者就可以将两点连线并向右延伸（画出趋势通道线）。当价格第三次接近该趋势线时，就可以重点观察是否出现反转。&lt;/p>
-&lt;p>形态越接近完美标准，其可靠性越高，因为会有更多量化算法和程序将其判定为有效信号。然而，交易者永远不要忽视背后的供求驱动力量，学会适应形态的各种变体，才能在实盘中捕捉到更多的交易机会。&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/b98b9ca1.png" alt="楔形顶：日内反转走势">
-&lt;em>图 9：楔形顶（Wedge Top）通常是一个收敛的多头通道。多数楔形顶包含 3 腿上涨推升，少数有第 4 腿甚至极罕见的第 5 腿。在收盘接近最低价的阴线下方做空，预期至少有 2 腿下跌。任何多头通道都应被视为空头旗形，因为向下跌破多头趋势线的概率高达 75%。&lt;/em>&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/ba1cd076.png" alt="楔形底：外形不必教科书般完美">
-&lt;em>图 10：实盘中的楔形极少完美，多数完全不像教科书中的标准图形。如果一个空头通道出现了 3 腿下探推升，即便没有明显的楔形轮廓，也要将其视为楔形对待。市场反复尝试向下突破未果，必然会转向反向向上探索。&lt;/em>&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/baa5126d.png" alt="抛物线楔形顶：无尽回调后演化为暴跌反转日">
-&lt;em>图 11：如果极窄多头通道中出现连续 3 次加速冲击推升，该通道即为抛物线楔形（Parabolic Wedge）。这属于买盘高潮（Buy Climax），极易演变成震荡区间甚至诱发全天暴跌反转。&lt;/em>&lt;/p>
-&lt;hr>
-&lt;h2 id="6-通道channels">6. 通道（Channels）&lt;/h2>
-&lt;p>&lt;strong>市场永远运行在通道之中&lt;/strong>。有时交易者需要切换到更大级别的时间周期才能看得分明。很多通道并不符合教科书或网络图解给出的标准定义。&lt;/p>
-&lt;p>然而，优秀的交易者深知通道的真实面貌，在选取画线点时非常灵活。一旦看到两个锚点，他们就会拉出一条线，观察价格再次触碰时是否反转。他们会不断擦掉被市场无视的无效线条，并持续绘制新的关键通道线。&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/bb2f096f.png" alt="市场始终运行在通道中：反转发生的概率远高于顺势突破">
-&lt;em>图 12：任何市场始终处于某种通道之中。由于在通道边缘发生反转的概率远高于直接突破，因此交易者更倾向于在通道边缘寻找反转入场机会。&lt;/em>&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/bbc9a893.png" alt="17 根 K 线连续空头微型通道：卖盘力竭高潮">
-&lt;em>图 13：微型通道（Micro Channel）是指一系列没有任何回调重叠的连续 K 线。这是极强趋势的表现，但一旦达到约 10 根以上，往往变得不可持续并转为消耗性高潮（Climax），通常会演变为震荡区间。&lt;/em>&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/bc554dde.png" alt="向上突破楔形多头通道：标普指数历史月线牛市">
-&lt;em>图 14：标普现货指数在 1987 年崩盘到 1994 年底期间一直处于楔形多头通道中。向上成功突破多头通道的概率通常仅有 25%，但一旦成功，就演化出了波澜壮阔的超级大牛市。&lt;/em>&lt;/p>
-&lt;hr>
-&lt;h2 id="7-测算走势measured-moves">7. 测算走势（Measured Moves）&lt;/h2>
-&lt;p>市场总是倾向于把某段行情重复走两遍。其结果就是：&lt;strong>绝大多数顶部都是双顶的变体，绝大多数底部都是双底的变体&lt;/strong>；趋势走势通常至少会有第 2 条推动腿，且第 2 腿的幅度往往与第 1 腿存在等比映射关系。&lt;/p>
-&lt;p>大家最熟悉的是 &lt;strong>Leg 1 = Leg 2（第 1 腿 = 第 2 腿）&lt;/strong> 测算走势：行情在经过回调后，第 2 腿的延伸幅度与第 1 腿几乎完全相等。&lt;/p>
-&lt;p>此外，交易者还会计算震荡区间突破后的测算目标位：预期突破后的行进幅度，大约等于前期震荡区间垂直高度的 1:1 投影。计算机量化算法广泛使用各类测算走势来进行止盈离场或逆势反转建仓，其中许多测算依据日内跳空缺口或突破 K 线的垂直高度。&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/bcec896f.png" alt="第 1 腿 = 第 2 腿：趋势恢复并跌至测算目标位">
-&lt;em>图 15：当趋势经历回调后恢复运行时，第 2 腿的下探幅度往往非常接近第 1 腿。这即是 Leg 1 = Leg 2 测算走势。空头通常会在该目标位附近大举获利平仓。&lt;/em>&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/bd70d03a.png" alt="测量缺口：精准到达测算目标位">
-&lt;em>图 16：当突破发生后，趋势通常会依据前期区间的垂直高度走出等幅测算行情。交易者会做多上涨趋势并做多任何回踩，尤其是回测突破点后再次向上反转的结构。&lt;/em>&lt;/p>
-&lt;hr>
-&lt;h2 id="8-震荡区间反转trading-range-reversals">8. 震荡区间反转（Trading Range Reversals）&lt;/h2>
-&lt;p>在震荡区间彻底成型并被所有人看清之前，盘面上通常早已出现了双向对冲交易的蛛丝马迹，提醒敏锐的交易员今天大概率是震荡日。&lt;/p>
-&lt;p>在震荡日中，价格往往以强烈的动能狂飙至区间上轨，导致散户误以为这是一波凌厉的多头突破，盲目在微幅回踩时追多。同样地，散户在区间下轨看到一根巨大的阴线砸盘时，也会误以为趋势破位而慌忙追空。&lt;/p>
-&lt;p>实际发生的情况是：&lt;/p>
-&lt;ul>
-&lt;li>&lt;strong>在区间顶部&lt;/strong>：价格被「真空吸筹（Vacuum）」抽吸至阻力位，多头大资金选择止盈了结而非继续追高，空头大军突然凭空杀出。多空双方都清楚，对阻力位的测试大概率以假突破告终。&lt;/li>
-&lt;li>&lt;strong>在区间底部&lt;/strong>：当价格接近支撑位时，空头短线投机客甚至会加大砸盘力度，期望击穿支撑再下探几个 tick；而多头则暂停买入，因为他们确信价格一定会打到支撑位甚至瞬间刺穿——既然几分钟后能在更低价买到，何必现在急着接盘？&lt;/li>
-&lt;/ul>
-&lt;p>这就造成了：&lt;strong>价格在被真空吸入支撑位时，往往在最底部拉出极具欺骗性的大阴线&lt;/strong>。然而紧接着出现的不是顺势暴跌，而是汹涌的买盘。空头集中获利平仓买入，多头主力大举进场开多。&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/bdfa19cb.png" alt="震荡区间：在反转位置等待第 2 次信号进场">
-&lt;em>图 17：震荡区间内部的推升腿和下跌腿往往非常迅猛。此时等待第 2 次反转信号（Second Signal）再进场，盈利的确定性会大大提升。&lt;/em>&lt;/p>
-&lt;p>初学者在收盘之前往往根本意识不到市场正在走震荡区间。但 K 线很早就给出了信号：&lt;strong>频繁出现的明显长影线、频繁深度回调、前一日收于窄幅横盘中（市场具有惯性），以及极少出现连续 2–3 根大实体趋势 K 线&lt;/strong>。&lt;/p>
-&lt;p>新手会因为反复的反抽和反转感到困惑沮丧，而成熟交易员深知：&lt;strong>这种困惑感正是震荡区间最典型的特征&lt;/strong>。经验丰富的交易者会将每一次突破视为潜在的假突破反转机会，坚决执行「低吸、高抛、剥头皮（Buy Low, Sell High, Scalp）」策略。&lt;/p>
-&lt;hr>
-&lt;h2 id="9-开盘反转opening-reversals">9. 开盘反转（Opening Reversals）&lt;/h2>
-&lt;p>开盘反转形态的核心特征包括：&lt;/p>
-&lt;ul>
-&lt;li>&lt;strong>开盘后往往迅速冲向某个强磁吸位（关键支撑位或阻力位）&lt;/strong>；&lt;/li>
-&lt;li>&lt;strong>在开盘前 60–90 分钟内完成反转，并走出持续数小时乃至全天的波段行情&lt;/strong>。&lt;/li>
-&lt;/ul>
-&lt;p>在日线级别上，绝大多数强阳线在实体下方通常都有一个小下影线，这往往就是由开盘反转所致（开盘急挫诱空后迅速拉起形成反转）。同理，日线大阴线上方的小上影线，也多半源自早盘冲高后的向下开盘反转。&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/be80b3d8.png" alt="开盘卖盘真空测试昨日低点：买入向上反转">
-&lt;em>图 18：早盘出现巨幅暴跌，这是针对昨日低点的卖盘真空测试（昨日低点通常是强支撑候选位）。随后行情企稳向上反转，全天走出持续上涨行情。&lt;/em>&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/bf005383.png" alt="跳空高开：楔形多头旗形开盘反转">
-&lt;em>图 19：跳空高开后，价格回踩 20 EMA 均线。随后的向上反转是全天第 3 次上攻尝试，因此构成了回踩 EMA 的楔形多头旗形开盘反转买点。&lt;/em>&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/bf856599.png" alt="跳空低开：均线下方紧贴的双顶空头旗形">
-&lt;em>图 20：每当出现跳空低开时，交易者需警惕价格在 EMA 均线附近构筑双顶空头旗形。在向下的反转点做空，博弈形成日内最高点和全天单边空头走势。&lt;/em>&lt;/p>
-&lt;hr>
-&lt;h2 id="10-磁吸位支撑与阻力magnets">10. 磁吸位：支撑与阻力（Magnets）&lt;/h2>
-&lt;p>这 10 个最佳价格行为形态中的最后一个，比起具体的进场设置，它更像是一个贯穿交易的核心思维概念。&lt;/p>
-&lt;p>市场始终处于「探索测试」之中，试图寻找公允的交易区间。&lt;strong>市场通常必须走得过头（Go too far），才能确认自己是否已经涨够了或跌透了&lt;/strong>。&lt;/p>
-&lt;ul>
-&lt;li>&lt;strong>支撑位&lt;/strong>：是位于现价下方的某个价格水位，多头会在该位置开多，空头会在此获利买入平仓，从而涌现出买盘。&lt;/li>
-&lt;li>&lt;strong>阻力位&lt;/strong>：是位于现价上方的价格水位，多头会在此获利平多，空头会在此建仓开空，从而形成抛压。&lt;/li>
-&lt;/ul>
-&lt;p>常见的市场磁吸位包括：&lt;strong>震荡区间的顶部与底部、前期最高最低点、趋势线、通道轨线、等幅测算目标位以及移动平均线&lt;/strong>。如今计算机算法主导着盘面，所有的支撑与阻力位本质上都是算法可量化计算的点位。因此，一旦大量算法模型认定价格即将触达某个目标位，市场在逼近该点位时往往会出现加速冲刺效应（磁吸抽吸）。&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/c0080249.png" alt="磁吸位：突破测试与双底结构">
-&lt;em>图 21：当价格突破前期高点后，往往会发生回踩以测试突破位。多头会在回踩向上反转时坚决买入。&lt;/em>&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/c08a2f29.png" alt="震荡区间日：开盘价全天充当磁铁，尤其在尾盘">
-&lt;em>图 22：在震荡区间日，价格全天往往围绕开盘价上下反复摆动。如果在收盘前最后 2 小时价格处于全天极值点（高点或低点）附近，应积极寻找回抽开盘价的反转机会。绝大多数震荡日最终都会收在开盘价附近。&lt;/em>&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/c10c333b.png" alt="磁吸位：新手眼中的「随机暴跌反转」">
-&lt;em>图 23：初学者面对凌厉的上涨突然急转直下陷入崩盘暴跌时，往往会崩溃抱怨：「为什么这么好的多头趋势会突然崩掉？这不公平！庄家又在收割我的钱！」&lt;/em>&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/09/18/c18b6d5e.png" alt="磁吸位：成熟交易者眼中的阻力位买盘力竭高潮">
-&lt;em>图 24：成熟的交易者心如明镜，他们清楚地知道关键阻力位在何处，并在阻力位守株待兔等待做空反转信号。任何冲向强阻力位的猛烈拉升，都极有可能只是针对阻力位的一次「买盘真空测试」而已。&lt;/em>&lt;/p>
-&lt;hr>
-&lt;h2 id="总结">总结&lt;/h2>
-&lt;p>正如 Al Brooks 所言，这 10 个形态不是机械的生搬硬套，而是理解大资金博弈与多空力量流转的透镜。在日常交易中：&lt;/p>
-&lt;ol>
-&lt;li>&lt;strong>先看市场大背景（Context）&lt;/strong>：识别当前是单边趋势（止损单市场）还是震荡区间（限价单市场）；&lt;/li>
-&lt;li>&lt;strong>留意磁吸位与测算走势&lt;/strong>：时刻清楚上下方最重要的引力点在哪里；&lt;/li>
-&lt;li>&lt;strong>管理好交易期望与风险&lt;/strong>：追求高胜率就接受宽止损与小盈亏比，追求大盈亏比就欣然接受较低的初期胜率并做好分批止损保护。&lt;/li>
-&lt;/ol>
-&lt;hr>
-&lt;h2 id="参考来源与延伸阅读">参考来源与延伸阅读&lt;/h2>
-&lt;ul>
-&lt;li>原文来源：&lt;a href="https://www.brookstradingcourse.com/price-action/10-best-price-action-trading-patterns/">10 best price action trading patterns - Brooks Trading Course&lt;/a>&lt;/li>
-&lt;li>作者：Al Brooks（专业价格行为学日内交易员，经典著作《Reading Price Charts Bar by Bar》及价格行为三部曲《Trends》、《Trading Ranges》、《Reversals》作者）&lt;/li>
-&lt;/ul></description></item></channel></rss>
+&lt;/blockquote></description></item></channel></rss>
