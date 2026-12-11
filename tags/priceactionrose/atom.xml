@@ -11,9 +11,9 @@
 &lt;p>价格的每一个微小变动，都是买卖双方力量博弈的真实记录。真正的交易大师，能够像阅读一本书一样，从连续的 K 线中读出市场的完整故事：谁在掌控局面？谁被套牢了？下一个最可能发生的情节是什么？&lt;/p>
 &lt;p>本文将深入拆解 Al Brooks 价格行为学的两大核心支柱，并通过详细的图文案例，带你学习如何进行专业的“逐根 K 线分析”，从而真正理解市场，并与机构交易者站在同一边。&lt;/p>
 &lt;p>本文所有内容都来自于 rose 的 Discord 讨论内容，我负责翻译和整理。&lt;/p></description></item><item><title>价格行为学 - 供给需求腿 (Supply/Demand Legs) 交易策略</title><link>https://blog.forecho.com/price-action-rose-supply-demand-legs.html</link><pubDate>Wed, 20 Aug 2025 20:00:00 +0800</pubDate><guid>https://blog.forecho.com/price-action-rose-supply-demand-legs.html</guid><description>&lt;h2 id="引言">引言&lt;/h2>
-&lt;p>本文将详细介绍一种名为“供给需求腿”（Supply and Demand Legs）的交易策略。该方法本质上是**“突破-回调-延续”**模型的量化应用，它通过一个免费的 TradingView 指标，帮助交易者清晰地识别趋势的启动，并专注于捕捉高胜率的第二段行情。&lt;/p>
-&lt;p>这套系统尤其适合那些在交易中感到困难、希望获得更明确交易信号的交易者。&lt;/p>
-&lt;p>本文所有内容都来自于 rose 的 Discord 讨论内容，我只是负责翻译和整理。&lt;/p></description></item><item><title>价格行为学 - Rose 的 Caveman (野人) 交易策略</title><link>https://blog.forecho.com/price-action-rose-caveman-setup.html</link><pubDate>Wed, 23 Jul 2025 23:00:00 +0800</pubDate><guid>https://blog.forecho.com/price-action-rose-caveman-setup.html</guid><description>&lt;h2 id="引言">引言&lt;/h2>
+&lt;p>本文将详细介绍一种名为“供给需求腿”（Supply and Demand Legs）的交易策略。该方法本质上是 &lt;strong>突破-回调-延续（Breakout - Pullback - Continuation）&lt;/strong> 模型的量化应用，通过一个免费的 TradingView 指标，帮助交易者更直观地识别单边动能启动，并专注于捕捉高胜率的第二段行情（Second Leg）。&lt;/p>
+&lt;p>这套系统尤其适合在实盘中容易犹豫、希望获得更清晰筛选信号的交易者。&lt;/p>
+&lt;p>本文内容整理自 Rose 在 Discord &lt;code>#pa-strategies-chat&lt;/code> 频道的原始教学帖、示例图注与后续答疑。&lt;/p></description></item><item><title>价格行为学 - Rose 的 Caveman (野人) 交易策略</title><link>https://blog.forecho.com/price-action-rose-caveman-setup.html</link><pubDate>Wed, 23 Jul 2025 23:00:00 +0800</pubDate><guid>https://blog.forecho.com/price-action-rose-caveman-setup.html</guid><description>&lt;h2 id="引言">引言&lt;/h2>
 &lt;p>&lt;img src="https://img.forecho.com/mgV9OX.png" alt="">&lt;/p>
 &lt;p>本文将介绍一种由交易员 Rose 提出的高效剥头皮（Scalp）策略——“Caveman Setup”（野人策略）。这个策略的核心思想是识别并利用一次失败的趋势突破尝试，在市场反转的瞬间入场，捕捉快速的利润。&lt;/p>
 &lt;p>该策略之所以被称为“野人”，或许是因为它的规则简单直接，一旦符合条件便果断出击。它非常适合用来交易那些看似要突破却没能成功的“陷阱”。&lt;/p>

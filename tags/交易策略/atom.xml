@@ -29,9 +29,9 @@
 &lt;blockquote>
 &lt;p>本文内容主要基于 &lt;a href="http://swing-trading-strategies.com/james16-forex-trading-strategies/">James16 Forex Trading Strategies&lt;/a> 对 James16 交易方法的解读和总结。&lt;/p>
 &lt;/blockquote></description></item><item><title>价格行为学 - 供给需求腿 (Supply/Demand Legs) 交易策略</title><link>https://blog.forecho.com/price-action-rose-supply-demand-legs.html</link><pubDate>Wed, 20 Aug 2025 20:00:00 +0800</pubDate><guid>https://blog.forecho.com/price-action-rose-supply-demand-legs.html</guid><description>&lt;h2 id="引言">引言&lt;/h2>
-&lt;p>本文将详细介绍一种名为“供给需求腿”（Supply and Demand Legs）的交易策略。该方法本质上是**“突破-回调-延续”**模型的量化应用，它通过一个免费的 TradingView 指标，帮助交易者清晰地识别趋势的启动，并专注于捕捉高胜率的第二段行情。&lt;/p>
-&lt;p>这套系统尤其适合那些在交易中感到困难、希望获得更明确交易信号的交易者。&lt;/p>
-&lt;p>本文所有内容都来自于 rose 的 Discord 讨论内容，我只是负责翻译和整理。&lt;/p></description></item><item><title>J Law 交易课程 EP4：移动平均线的真正用法——冠军交易心法</title><link>https://blog.forecho.com/jlaw-meta-strategy-ep4.html</link><pubDate>Sat, 26 Jul 2025 13:00:00 +0800</pubDate><guid>https://blog.forecho.com/jlaw-meta-strategy-ep4.html</guid><description>&lt;h2 id="引言">引言&lt;/h2>
+&lt;p>本文将详细介绍一种名为“供给需求腿”（Supply and Demand Legs）的交易策略。该方法本质上是 &lt;strong>突破-回调-延续（Breakout - Pullback - Continuation）&lt;/strong> 模型的量化应用，通过一个免费的 TradingView 指标，帮助交易者更直观地识别单边动能启动，并专注于捕捉高胜率的第二段行情（Second Leg）。&lt;/p>
+&lt;p>这套系统尤其适合在实盘中容易犹豫、希望获得更清晰筛选信号的交易者。&lt;/p>
+&lt;p>本文内容整理自 Rose 在 Discord &lt;code>#pa-strategies-chat&lt;/code> 频道的原始教学帖、示例图注与后续答疑。&lt;/p></description></item><item><title>J Law 交易课程 EP4：移动平均线的真正用法——冠军交易心法</title><link>https://blog.forecho.com/jlaw-meta-strategy-ep4.html</link><pubDate>Sat, 26 Jul 2025 13:00:00 +0800</pubDate><guid>https://blog.forecho.com/jlaw-meta-strategy-ep4.html</guid><description>&lt;h2 id="引言">引言&lt;/h2>
 &lt;p>本文内容整理自 YouTube 博主 &lt;strong>J Law&lt;/strong> 的“终极股票交易课程”系列视频的第四集。在本集中，J Law 分享了他作为&lt;strong>全美投资大赛 (US Investing Championship) 冠军&lt;/strong>，是如何使用一个最常见却最容易被误解的工具——&lt;strong>移动平均线 (Moving Average, MA)&lt;/strong> 的。&lt;/p>
 &lt;p>他强调，99% 的散户都用错了移动平均线。MA 绝不是一个可以孤立使用的“神奇指标”，而是作为构建“多重优势进场点 (M.E.T.A.)”的重要组成部分，其真正的威力在于与其他技术优势相结合。&lt;/p></description></item><item><title>J Law 交易课程 EP3：平行通道的奥秘——揭示股价运行模式</title><link>https://blog.forecho.com/jlaw-meta-strategy-ep3.html</link><pubDate>Sat, 26 Jul 2025 12:00:00 +0800</pubDate><guid>https://blog.forecho.com/jlaw-meta-strategy-ep3.html</guid><description>&lt;h2 id="引言">引言&lt;/h2>
 &lt;p>本文内容整理自 YouTube 博主 &lt;strong>J Law&lt;/strong> 的“终极股票交易课程”系列视频的第三集。在前两集中，我们学习了 M.E.T.A. 的核心思想以及趋势线的应用。本集将深入探讨一个更为神奇的图表模式——&lt;strong>平行通道 (Parallel Channel)&lt;/strong>。&lt;/p>
