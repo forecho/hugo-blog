@@ -1,4 +1,68 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>forecho's Blog</title><link>https://blog.forecho.com/</link><description>Recent content on forecho's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Fri, 11 Dec 2026 18:15:00 +0800</lastBuildDate><atom:link href="https://blog.forecho.com/atom.xml" rel="self" type="application/rss+xml"/><item><title>价格行为学 - Rose 的 Buy Zone 与 Sell Zone：精确画法与实盘交易规则</title><link>https://blog.forecho.com/price-action-rose-buy-sell-zones.html</link><pubDate>Fri, 11 Dec 2026 18:15:00 +0800</pubDate><guid>https://blog.forecho.com/price-action-rose-buy-sell-zones.html</guid><description>&lt;h2 id="引言">引言&lt;/h2>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>forecho's Blog</title><link>https://blog.forecho.com/</link><description>Recent content on forecho's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Thu, 17 Dec 2026 10:00:00 +0800</lastBuildDate><atom:link href="https://blog.forecho.com/atom.xml" rel="self" type="application/rss+xml"/><item><title>用价格行为百科全书读懂开盘到午盘：Brad Wolff 的二元决策与早盘剧本</title><link>https://blog.forecho.com/brad-wolff-open-to-midday-encyclopedia-guide.html</link><pubDate>Thu, 17 Dec 2026 10:00:00 +0800</pubDate><guid>https://blog.forecho.com/brad-wolff-open-to-midday-encyclopedia-guide.html</guid><description>&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/17/090909.200-4c71bdbc-67ddae9c.png" alt="用价格行为百科全书读懂开盘到午盘：Brad Wolff 实战框架">&lt;/p>
+&lt;h2 id="引言">引言&lt;/h2>
+&lt;p>看完了 Brooks Trading Course 频道里 Brad Wolff 的那场公开课——&lt;a href="https://www.youtube.com/watch?v=uSDmjqq1HqY">Using Encyclopedia on the Open, Opening Range, and up to Midday&lt;/a>，感触挺深的。&lt;/p>
+&lt;p>我自己以前学 Al Brooks 价格行为学时，也有过一个典型误区：觉得《图表形态百科全书》（Brooks Encyclopedia of Chart Patterns）里塞满了上千张图，只要我把这些图一张张背下来，实盘自然就知道怎么做了。结果真到了开盘那半小时，K 线一跳动，脑子里全是浆糊——根本来不及翻记忆，越想面面俱到越容易手足无措。&lt;/p>
+&lt;p>Brad 在这 16 分钟里其实讲透了一件事：&lt;strong>百科全书不是用来硬背的，也不是用来替代视频课的，而是用来在实盘中「快速查表缩小范围」的工具&lt;/strong>。前提是你得先有一套极简的二元决策框架，把开盘到午盘的复杂盘面压成两三个清晰剧本。下面我把整场课最核心的决策树、概率锚点和午盘切换逻辑重新整理了一遍，顺手把原片里的英文幻灯片转成了中文图解，方便自己以后盘前快速回顾。&lt;/p>
+&lt;h2 id="百科全书的正确打开方式先学课程再啃索引表">百科全书的正确打开方式：先学课程，再啃索引表&lt;/h2>
+&lt;p>很多人用不好百科全书，原因其实特别直白——&lt;strong>不知道自己在找什么&lt;/strong>。&lt;/p>
+&lt;p>Brad 一上来就泼了盆冷水：新手总以为交易很简单、背熟十几个 K 线形态或者找到某个神秘完美 setup 就能稳定赚钱。但如果不先通过视频课（Video Course）把某一个板块的基础吃透（比如专门学完「开盘交易」那一章，搞清楚开盘常见的特征和自己的交易优势 Edge 在哪），直接一头扎进几千页的百科全书里，只会越看越晕。&lt;/p>
+&lt;p>学完对应章节的视频课之后，第二步也不是从第一页往后翻，而是先去官网底部下载那份 &lt;strong>Index Excel 索引表&lt;/strong>（涵盖 Part 1 到 Part 16 以及每个形态的缩写快捷键）。&lt;/p>
+&lt;p>实盘时的用法非常轻量：比如今天开盘走了一个明显的大跳空高开，你不用去背所有形态，只需要打开索引定位到 Gap Up 区块，把眼前可能发生的剧本瞬间收窄到两三个——比如「开盘多头趋势延续」（&lt;code>GU T1B U&lt;/code>）、「开盘多头趋势反转」（&lt;code>GU T1B U Rev&lt;/code>）或者「开盘多头趋势转交易区间」（&lt;code>GU T1B U TR&lt;/code>）。脑子里有了这几个清晰的逻辑分支，再去看图就会从容很多。&lt;/p>
+&lt;h2 id="底层思维用二元决策树对抗分析瘫痪">底层思维：用二元决策树对抗「分析瘫痪」&lt;/h2>
+&lt;p>实盘最怕的不是看不懂，而是「想太多」——多头有理由、空头也有理由，纠结三分钟行情早就跑了，这就是 Brad 反复提到的&lt;strong>分析瘫痪&lt;/strong>（Analysis Paralysis）。&lt;/p>
+&lt;p>他的解法是把交易决策压缩成一连串「二选一」：同一时刻只做一个最简单的判断，逐层往下缩小范围。&lt;/p>
+&lt;p>&lt;img src="https://cdn.imgant.com/2026/12/17/092709.185-1f3db77a-635956f5.png" alt="市场状态二元决策树：减少决策数量，防止分析瘫痪">&lt;/p>
+&lt;p>这张决策树平时复盘时值得反复练成肌肉记忆。另外，Al Brooks 体系里最核心的 &lt;code>Always In&lt;/code>（始终在场）概念，本质上也是一道二元题：不要管目标是多少个点、几个 tick 还是百分之几，只问自己一句——「如果现在必须冒 4 个点风险去赚 4 个点，我更愿意做多还是做空？」答案偏向哪一边，就顺着哪一边找机会，通常更容易赚钱。&lt;/p>
+&lt;p>除了方向，&lt;strong>K 线编号&lt;/strong>同样能帮你省掉大量无效交易。Brad 在每日博客里总劝大家开盘先等 &lt;code>6&lt;/code> 到 &lt;code>12&lt;/code> 根 K 线，背后就是 5 分钟图上当日高低点的概率递增规律：&lt;/p>
+&lt;p>&lt;img src="https://cdn.imgant.com/2026/12/17/092830.639-afd56b01-7647d273.png" alt="早盘 K 线编号与当日高低点概率递增（5 分钟图）">&lt;/p>
+&lt;p>我以前老喜欢在 &lt;code>Bar 1&lt;/code> 走完就急着挂单追突破，其实第一根 K 线成为全天极值的概率只有 &lt;code>20%&lt;/code>，开盘前半小时绝大多数时候都是重叠来回洗盘的限价单市场。只要你先入为主地默认「前半小时大概率横盘震荡」，把第一根 K 线当观察样本而不是冲锋号，光这一条就能直接砍掉一大半早盘亏损。&lt;/p>
+&lt;h2 id="开盘区间怎么快速定调三种核心剧本">开盘区间怎么快速定调：三种核心剧本&lt;/h2>
+&lt;p>到了开盘阶段，有一条反直觉的经验必须先记牢：&lt;strong>大背景（Context）在开盘时没那么重要&lt;/strong>。昨天走了什么趋势、上周收在什么位置，对今天开盘的影响远不如当下走出来的 K 线结构。因为市场刚开盘时正在重新寻找当日支撑和阻力，低概率走势非常常见。&lt;/p>
+&lt;p>虽然几乎每一次开盘反转都踩在前几日留下的支撑或阻力位上，知道这些位置有帮助，但没必要被昨天的剧本绑死。更实用的做法是盯紧市场正在搭建的三大基石——&lt;strong>楔形&lt;/strong>、&lt;strong>双顶/双底&lt;/strong>、&lt;strong>强突破&lt;/strong>——然后用下面这棵分类树，尽快把今天的开盘归入三大剧本之一：&lt;/p>
+&lt;p>&lt;img src="https://cdn.imgant.com/2026/12/17/082005.171-ad5a5a0b-ba6b10b6.png" alt="目标：尽可能快地对开盘进行分类">&lt;/p>
+&lt;p>之所以反复强调双顶、双底、楔形顶、楔形底，是因为 &lt;code>80%&lt;/code> 的交易日开盘都会走出某种形式的交易区间，而这四个形态本质上全都是交易区间的变体。只要你能迅速判断眼前是「开盘即趋势」「突破模式」还是「开盘反转」，就能直接去百科全书对应章节找演变路径。&lt;/p>
+&lt;h3 id="剧本一开盘即趋势别忘了-602020-和-8050">剧本一：开盘即趋势，别忘了 60/20/20 和 80/50&lt;/h3>
+&lt;p>看到开盘连拉三四根大阳线，新手最容易上头追高，以为今天肯定是一飞冲天的单边日。Brad 给出的统计规律直接把人拉回现实：&lt;/p>
+&lt;p>&lt;img src="https://cdn.imgant.com/2026/12/17/092953.487-a9739fa1-89963c9e.png" alt="跳空高开与开盘多头趋势：3 种可能性">&lt;/p>
+&lt;p>&lt;img src="https://cdn.imgant.com/2026/12/17/082520.113-c779b8a5-03c0ba80.png" alt="开盘突破：50% 发生主要反转，80% 发生次要反转">&lt;/p>
+&lt;p>这两组数字我打算也打印出来贴在显示器边上：&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>60/20/20&lt;/strong> 提醒你：哪怕开盘走出教科书式的多头趋势，也有 &lt;code>60%&lt;/code> 的概率在盘中演变成交易区间，真正一路涨到收盘的小回调单边日只有 &lt;code>20%&lt;/code>。&lt;/li>
+&lt;li>&lt;strong>80/50&lt;/strong> 提醒你：开盘第一波拉得再凶、砸得再狠，也别急着在极值追单。&lt;code>80%&lt;/code> 的日子会给一次至少 &lt;code>5&lt;/code> 根 K 线的反向回调腿（次要反转）；更有 &lt;code>50%&lt;/code> 的时候，看似势不可挡的开盘大暴跌或暴涨，其实只是对昨日低点/高点的「高潮测试」或「真空测试」，测完直接反手走出 &lt;code>2&lt;/code> 到 &lt;code>3&lt;/code> 小时的反向波段。&lt;/li>
+&lt;/ul>
+&lt;h3 id="剧本二与三突破模式bom和开盘反转先量区间大小">剧本二与三：突破模式（BOM）和开盘反转，先量区间大小&lt;/h3>
+&lt;p>如果开盘没有直接走出单边，那多半会落进「突破模式」（Breakout Mode）或「开盘反转」（Opening Reversal）。这里有一个决定你止盈预期能不能兑现的关键动作——&lt;strong>先拿开盘区间（或初始波段）的幅度，和前几天的日均波幅做对比&lt;/strong>。&lt;/p>
+&lt;p>&lt;img src="https://cdn.imgant.com/2026/12/17/082639.459-37af2b74-16386b32.png" alt="开盘反转：支撑位或阻力位处的早期反转">&lt;/p>
+&lt;p>&lt;img src="https://cdn.imgant.com/2026/12/17/093101.693-0c49a519-997ac98c.png" alt="大幅失败的空头突破：更可能演变为交易区间，而非大牛市趋势">&lt;/p>
+&lt;p>Brad 在视频里举了当天 E-mini 的实盘例子：那天早盘初始下跌非常深，等到第 &lt;code>20&lt;/code> 到 &lt;code>24&lt;/code> 根 K 线终于走出开盘反转向上拉升时，价格涨回到开盘价附近就彻底熄火了，根本没走出等距上涨（Measured Move）。原因就在上面这张图的右半边——&lt;strong>第一波跌势已经把当天 &lt;code>50%&lt;/code> 到 &lt;code>100%&lt;/code> 的常规振幅耗光了&lt;/strong>，后面就算反弹很猛，大概率也只是交易区间日；反过来，只有初始波段只占日均波幅 &lt;code>25%&lt;/code> 到 &lt;code>50%&lt;/code> 时，反转后才容易大幅越过开盘价，走出真正的大级别单边趋势。&lt;/p>
+&lt;h3 id="补充速查遇到大幅跳空高开怎么办">补充速查：遇到大幅跳空高开怎么办&lt;/h3>
+&lt;p>只要开盘出现明显大于平时的跳空缺口，Brad 会第一时间切到百科全书索引里的 Gap 区块，同时对照下面这组大跳空高开概率表：&lt;/p>
+&lt;p>&lt;img src="https://cdn.imgant.com/2026/12/17/093137.586-288889a9-a1cf88cb.png" alt="大幅跳空高开（Big Gap Up）：多头占优与 6 条核心概率">&lt;/p>
+&lt;p>这里最容易踩坑的一条是「赌补缺口」：很多人看到大跳空高开就觉得涨太多了肯定要跌回去补缺，结果逆势做空一路挨打。实际上大跳空高开当天完全补缺的概率只有 &lt;code>35%&lt;/code>，整体胜率明显偏向多头；但同时 &lt;code>85%&lt;/code> 的日子在前 &lt;code>1&lt;/code> 到 &lt;code>2&lt;/code> 小时都会给回调，所以既不该逆势摸顶，也不必在第一根 K 线高点硬追。&lt;/p>
+&lt;h2 id="过渡到午盘结构变了吗初始趋势只是区间里的一条腿吗">过渡到午盘：结构变了吗？初始趋势只是区间里的一条腿吗？&lt;/h2>
+&lt;p>开盘折腾完一两个小时、走到午盘（Midday）时，交易思路要立刻切到下一个问题：&lt;strong>现在的市场结构，和开盘时相比发生变化了吗？&lt;/strong>&lt;/p>
+&lt;p>大多数交易日会在开盘 &lt;code>1&lt;/code> 到 &lt;code>3&lt;/code> 小时后切换性格——比如开盘多头趋势转成震荡区间、震荡区间扩大后再转成趋势，或者直接反转成熊市。当然，如果开盘就是震荡区间，午盘依然在同一个箱体里来回晃，那说明什么都没变，直接延续早盘的区间打法就行。&lt;/p>
+&lt;p>午盘阶段最值钱的一个辨别技巧，是判断眼前这段「初始趋势」究竟是&lt;strong>真趋势&lt;/strong>，还是&lt;strong>交易区间里的一条腿&lt;/strong>。Brad 教了一个非常接地气的&lt;strong>换位思考法&lt;/strong>：&lt;/p>
+&lt;p>&lt;img src="https://cdn.imgant.com/2026/12/17/093249.485-7174051f-b2911c3d.png" alt="午盘结构切换：真趋势还是交易区间里的一条腿？">&lt;/p>
+&lt;p>假设盘面正在往下跌，你别光盯着空头看，试着把自己代入到&lt;strong>逆势多头&lt;/strong>的视角里问一句：「如果我是多头，现在在 K 线低点下方逢低买、甚至分批加仓，能不能轻松赚到钱？」&lt;/p>
+&lt;ul>
+&lt;li>如果多头买一次套一次、根本跑不出来，而且回调极浅、突破缺口一直保持打开，那这就是真趋势（很可能是小回调趋势），老老实实顺势做空，去百科全书查 &lt;code>Small Pullback Trends&lt;/code>；&lt;/li>
+&lt;li>如果多头在前低下方挂限价单能轻松剥头皮赚钱，空头反而在不断新低处获利了结，回调动辄拖个 &lt;code>5&lt;/code> 到 &lt;code>10&lt;/code> 根还把突破缺口给补掉了，那这大概率只是宽幅震荡区间里的一条腿。这时候继续追空很容易被反抽打止损，应该去百科全书查 &lt;code>Trading Ranges&lt;/code> 或 &lt;code>Gaps Closing&lt;/code>。&lt;/li>
+&lt;/ul>
+&lt;p>反过来，如果早盘一直困在交易区间里，到了临近午盘想抓真正的破局机会，就重点盯住图里底部列的四个强势前兆（连续收在高点、实体变大无重叠、5 根里至少 3 根强阳且远高于 EMA、上方有磁力位且对手盘被套），确认动量真的出来了再顺势跟进。&lt;/p>
+&lt;h2 id="总结">总结&lt;/h2>
+&lt;p>把 Brad Wolff 这场 16 分钟的分享浓缩成盘前可以照着执行的几条动作，其实非常干练：&lt;/p>
+&lt;ol>
+&lt;li>&lt;strong>别硬背百科全书&lt;/strong>：先把视频课对应章节吃透，实盘靠 &lt;strong>Index Excel 索引表&lt;/strong> 快速把盘面收窄到 &lt;code>2&lt;/code> 到 &lt;code>3&lt;/code> 个剧本。&lt;/li>
+&lt;li>&lt;strong>用二元决策树降噪&lt;/strong>：先判「趋势还是区间」，再判「窄幅还是宽幅 / 突破还是通道」，开盘前 &lt;code>6&lt;/code> 到 &lt;code>12&lt;/code> 根 K 线默认当震荡区间看，少在 &lt;code>Bar 1&lt;/code> 赌方向。&lt;/li>
+&lt;li>&lt;strong>盯死开盘三大剧本与区间尺寸&lt;/strong>：归类为开盘即趋势（记住 &lt;code>60/20/20&lt;/code> 和 &lt;code>80/50&lt;/code>）、突破模式（BOM）或开盘反转（OR）；区间小才看单边与等距目标，初始波幅已经吃掉日均 &lt;code>50%&lt;/code> 以上时，反转后优先按交易区间处理。&lt;/li>
+&lt;li>&lt;strong>午盘做一次结构复检&lt;/strong>：用「逆势交易者能不能赚钱」以及「缺口有没有被回补」，区分真趋势和交易区间里的一条腿，随时准备切换打法。&lt;/li>
+&lt;/ol>
+&lt;h3 id="参考资料">参考资料&lt;/h3>
+&lt;ul>
+&lt;li>原视频：&lt;a href="https://www.youtube.com/watch?v=uSDmjqq1HqY">Brad Wolff - Using Encyclopedia on the Open, Opening Range, and up to Midday (Brooks Trading Course)&lt;/a>&lt;/li>
+&lt;li>延伸阅读：&lt;a href="https://blog.forecho.com/how-to-read-the-open-first-30-minutes.html">开盘前 30 分钟怎么读盘：跳空缺口、b1 标尺与开盘区间&lt;/a>&lt;/li>
+&lt;/ul></description></item><item><title>价格行为学 - Rose 的 Buy Zone 与 Sell Zone：精确画法与实盘交易规则</title><link>https://blog.forecho.com/price-action-rose-buy-sell-zones.html</link><pubDate>Fri, 11 Dec 2026 18:15:00 +0800</pubDate><guid>https://blog.forecho.com/price-action-rose-buy-sell-zones.html</guid><description>&lt;h2 id="引言">引言&lt;/h2>
 &lt;p>在听 Rose 的盘后复盘（例如 &lt;a href="https://www.youtube.com/watch?v=c1wMjbFIPGw">2026-12-08 标普 500 复盘视频&lt;/a>），或者看她在 Discord 里的实盘标注时，&lt;strong>Buy Zone（买区 / Demand Zone）&lt;/strong> 和 &lt;strong>Sell Zone（卖区 / Supply Zone）&lt;/strong> 是出现频率最高的两个词。&lt;/p>
 &lt;p>它们不是靠感觉随便画的支撑阻力框，而是一套&lt;strong>非常机械、没有例外的 K 线画法&lt;/strong>。这篇文章结合 Rose 在 YouTube 视频与 Discord 里的原话及原图，把 &lt;strong>怎么画、为什么有效、怎么进出场、何时失效反转&lt;/strong> 四件事一次讲透。&lt;/p>
 &lt;hr>
@@ -1152,175 +1216,4 @@
 &lt;li>&lt;strong>多语言&lt;/strong>：目前支持简中、繁中和英文；&lt;/li>
 &lt;li>&lt;strong>后续重心&lt;/strong>：继续扩充收录深度，校准各品类之间的替代关系。&lt;/li>
 &lt;/ul>
-&lt;p>如果你平时找工具也曾遇到过「怎么现在才知道这个宝藏软件」或者「被各种水榜搞得眼花缭乱」的烦恼，欢迎去 &lt;a href="https://softbests.com/">softbests.com&lt;/a> 逛逛。遇到收录遗漏或判断偏差，随时欢迎提建议。&lt;/p></description></item><item><title>ICT 核心概念笔记：流动性、FVG、Power of 3 与订单块</title><link>https://blog.forecho.com/learn-every-ict-concept.html</link><pubDate>Mon, 26 Oct 2026 17:00:00 +0800</pubDate><guid>https://blog.forecho.com/learn-every-ict-concept.html</guid><description>&lt;h2 id="引言">引言&lt;/h2>
-&lt;p>这篇是我看 Pro Trading School 的视频 &lt;a href="https://www.youtube.com/watch?v=QQijkhheJ9g">Learn Every ICT Concept in 17 Minutes (Liquidity, FVG, Order Blocks &amp;amp; More)&lt;/a> 整理的笔记。视频全长 17 分半，把 ICT / SMC 体系里最核心的四个词：流动性（Liquidity）、公允价值缺口（FVG）、Power of 3（PO3）和订单块（Order Block），用一套非常连贯的读图逻辑串了起来。&lt;/p>
-&lt;p>很多讲 ICT 的内容容易搞得神乎其神，好像机构无所不能在图表后面算计每个人。抛开那些拟人化的叙事，从纯粹的价格行为来看，这套东西其实给了一套清晰的看盘顺序：先看哪里的止损单最密集（流动性），再看价格有没有假突破去扫这些单子（扫荡与诱导），随后有没有走出大实体的剧烈推进（失衡与结构突破），最后在价格首次回调时去哪里找入场位置（FVG 或订单块）。&lt;/p>
-&lt;p>我按视频讲解的顺序把概念、画法和作者给出的过滤条件梳理出来。文中的配图全部截自原视频，版权归原作者 &lt;a href="https://www.youtube.com/@ProTradingSchool">Pro Trading School&lt;/a> 所有。&lt;/p>
-&lt;h2 id="1-流动性与两种常见陷阱">1. 流动性与两种常见陷阱&lt;/h2>
-&lt;p>在 ICT 的语境里，「流动性」（Liquidity）不是指宏观资金面或者买卖盘有多深，而是指&lt;strong>图表上挂单最集中的区域&lt;/strong>。这些挂单绝大部分是散户设置的止损单（Stop-Loss），以及突破交易者预挂的突破入场单。&lt;/p>
-&lt;p>大资金资金量大，没办法像散户那样随意市价进出，需要有足够多的对手盘才能完成建仓或出货。散户扎堆放止损的地方，正好能提供这种流动性。&lt;/p>
-&lt;h3 id="买方流动性bsl与卖方流动性ssl">买方流动性（BSL）与卖方流动性（SSL）&lt;/h3>
-&lt;p>流动性按触发后的订单属性分为两类：&lt;/p>
-&lt;ul>
-&lt;li>&lt;strong>买方流动性（Buy-Side Liquidity, BSL）&lt;/strong>：位于价格上方，典型位置是前高、日线/周线高点或等高点（Equal Highs）。这里集中了两类买单（Buy Stop）：做空者的止损买单，以及追涨者的突破买单。价格冲破高点扫掉这些单子后迅速反转向下，就是买方流动性猎取（Buyside Liquidity Grab）。&lt;/li>
-&lt;li>&lt;strong>卖方流动性（Sell-Side Liquidity, SSL）&lt;/strong>：位于价格下方，典型位置是前低、日线/周线低点或等低点（Equal Lows）。这里集中了两类卖单（Sell Stop）：做多者的止损卖单，以及追跌者的突破卖单。价格砸穿低点触发这些卖单后迅速反转向上，就是卖方流动性猎取（Sellside Liquidity Grab）。&lt;/li>
-&lt;/ul>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/10/27/9237350e.webp" alt="买方流动性：等高点上方同时集中着突破买单和空头止损买单">
-&lt;em>蓝色带位于等高点上方。左侧 Buy Stops 对应突破买单，右侧 Stop Loss Orders 对应空头止损；两类订单触发后都会在市场上产生买入需求。&lt;/em>&lt;/p>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/10/27/942e6b88.webp" alt="左侧买方流动性在前高上方，右侧卖方流动性在前低下方，价格扫过后反向运行">
-&lt;em>左图向上扫过前高后转跌；右图先跌穿等低点下方的蓝色带，触发卖单后向上拉回。&lt;/em>&lt;/p>
-&lt;h3 id="实战中的两种流动性陷阱">实战中的两种流动性陷阱&lt;/h3>
-&lt;p>在实际行情里，流动性扫荡最常出现在区间震荡和支撑阻力附近，形成典型的多空双杀：&lt;/p>
-&lt;ol>
-&lt;li>&lt;strong>区间上沿的买方陷阱（Buyside Trap）&lt;/strong>：价格在区间内震荡，散户看到阻力位做空，止损放在阻力线上方；同时突破交易者在阻力线上方挂买单做多。主力把价格向上推穿阻力，空头止损被扫，追多者被诱入，紧接着价格直接跌回区间内，两拨人同时被套。&lt;/li>
-&lt;li>&lt;strong>支撑下方的卖方陷阱（Sellside Trap）&lt;/strong>：在下跌或震荡中，散户在支撑位做多，止损放支撑下方；突破交易者在支撑下方挂卖单追空。价格砸破支撑触发所有卖单后立刻拉回区间上方，随后真正的大涨才正式展开。&lt;/li>
-&lt;/ol>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/10/27/94aaabd0.webp" alt="英镑兑日元区间案例：价格刺破黄色阻力线，随后跌回区间并继续下跌">
-&lt;em>黄色水平线是区间上沿，白色箭头标出向上假突破。收回阻力下方后一路下行，右侧红绿工具是作者的做空仓位示意。&lt;/em>&lt;/p>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/10/27/94fca4b1.webp" alt="美元兑日元案例：价格跌破黄色支撑线后收回，随后向上运行">
-&lt;em>价格跌破黄色支撑线扫清下方卖方流动性，随后重新站上支撑位展开反弹。&lt;/em>&lt;/p>
-&lt;p>判断这到底是真突破还是陷阱，核心看&lt;strong>越过高低点之后价格能不能迅速收回&lt;/strong>。如果价格放量收在区间外并持续推进，那就是趋势延续；只有迅速收回区间，陷阱才成立。&lt;/p>
-&lt;h2 id="2-fvg三根-k-线留下的失衡区">2. FVG：三根 K 线留下的失衡区&lt;/h2>
-&lt;p>公允价值缺口（Fair Value Gap，简称 FVG）描述的是一种价格失衡（Price Imbalance）。当市场单边快速推进时，走得太急太猛，买卖撮合不充分，K 线之间留下了空白区间。这个未被充分换手的区域就像一块磁铁，后市往往会吸引价格回踩。&lt;/p>
-&lt;h3 id="看涨与看跌-fvg-的判定规则">看涨与看跌 FVG 的判定规则&lt;/h3>
-&lt;p>FVG 必须通过连续的 3 根 K 线来识别（记为第 1、2、3 根），中间那根必须是实体饱满的强势推动 K 线：&lt;/p>
-&lt;table>
-&lt;thead>
-&lt;tr>
-&lt;th>类型&lt;/th>
-&lt;th>成立条件&lt;/th>
-&lt;th>FVG 下边界&lt;/th>
-&lt;th>FVG 上边界&lt;/th>
-&lt;/tr>
-&lt;/thead>
-&lt;tbody>
-&lt;tr>
-&lt;td>看涨 FVG&lt;/td>
-&lt;td>第 3 根最低价 &amp;gt; 第 1 根最高价（&lt;code>L3 &amp;gt; H1&lt;/code>）&lt;/td>
-&lt;td>第 1 根最高价（H1）&lt;/td>
-&lt;td>第 3 根最低价（L3）&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>看跌 FVG&lt;/td>
-&lt;td>第 3 根最高价 &amp;lt; 第 1 根最低价（&lt;code>H3 &amp;lt; L1&lt;/code>）&lt;/td>
-&lt;td>第 3 根最高价（H3）&lt;/td>
-&lt;td>第 1 根最低价（L1）&lt;/td>
-&lt;/tr>
-&lt;/tbody>
-&lt;/table>
-&lt;p>画区域时看的是&lt;strong>第 1 根和第 3 根的影线极值&lt;/strong>。如果第 1 根和第 3 根的影线相互重叠，那么即使中间那根 K 线实体再大，也不存在有效的 FVG。&lt;/p>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/10/27/ae7d3cde.webp" alt="看涨和看跌 FVG 的三根 K 线结构，黄色线标出第 1 根与第 3 根影线之间的边界">
-&lt;em>左右两组三根 K 线。左侧看涨：下黄线为第 1 根最高点，上黄线为第 3 根最低点；右侧看跌：上黄线为第 1 根最低点，下黄线为第 3 根最高点。中间留白的区间就是 FVG。&lt;/em>&lt;/p>
-&lt;h3 id="视频作者的-4-条高胜率筛选技巧">视频作者的 4 条高胜率筛选技巧&lt;/h3>
-&lt;p>图表上的 FVG 非常多，如果见缺口就做，很容易被反复打脸。作者给出了 4 条过滤原则：&lt;/p>
-&lt;p>&lt;strong>1. 只做未回测过的缺口（Unmitigated Gaps）&lt;/strong>：新鲜的缺口有效性最高。价格从来没碰过的叫 Unmitigated，一旦价格回头碰触过（哪怕只是一根影线戳进去），就变成了 Mitigated，它的优势就大幅减弱，后续应该放弃。同时注意回踩力度：如果回踩过深，实体收在缺口内部或直接跌破缺口，这个形态就作废了。理想状态是价格触碰缺口后迅速受到支撑并反弹。&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/10/27/b7106a82.png" alt="有效的 FVG ">
-&lt;em>价格首次回踩黄色 FVG 区域，受到明显支撑后拉起，属于合格的首次回测。&lt;/em>&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/10/27/c90223a2.png" alt="无效的 FVG">
-&lt;em>价格直接穿透缺口并收在缺口下方，结构已被破坏，这种形态直接放弃。&lt;/em>&lt;/p>
-&lt;p>&lt;strong>2. 优先选择更大的缺口（Size matters）&lt;/strong>：较大的缺口代表买卖双方的力量失衡更剧烈，后续价格回踩这个区域并产生强烈反应的概率更高。当图上同时出现多个缺口时，优先考虑跨度更宽的那个。&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/10/27/e7435c28.png" alt="多个 FVG 并存时优先关注尺寸更大的区域">
-&lt;em>上方小缺口与下方大缺口并存时，大缺口代表更激进的失衡，回踩反应更值得关注。&lt;/em>&lt;/p>
-&lt;p>&lt;strong>3. 避开靠近关键支撑阻力的缺口&lt;/strong>：比如一个看涨 FVG 正好形成在一条强阻力线的正下方，这往往是个危险信号。因为价格回抽后往上走两步就会直接撞上大阻力，很可能受阻暴跌，反过来把你的 FVG 砸穿。做交易前必须观察周围空间，远离近在咫尺的大障碍。&lt;/p>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/10/27/037da25a.webp" alt="看涨 FVG 上方靠近主要阻力位，视频用虚线示意价格受阻后可能跌穿缺口">
-&lt;em>上方黄色水平线是关键阻力，下方黄色区域是 FVG。空间不足时很容易遭遇阻力砸盘。&lt;/em>&lt;/p>
-&lt;p>&lt;strong>4. 优先关注伴随结构突破（BOS）的缺口&lt;/strong>：最可靠的 FVG 通常出现在突破关键结构点（前高或前低）的瞬间。当价格破位并同时留下一段干净的 FVG，这里就是资金再次进场的高概率区，首次回踩往往反应剧烈。&lt;/p>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/10/27/c627b076.webp" alt="价格突破前高后形成 FVG，随后返回黄色区域进行首次回测">
-&lt;em>白线是被突破的前高（BOS），紧随其后留下黄色 FVG，价格右侧首次回踩即产生多头反应。&lt;/em>&lt;/p>
-&lt;h2 id="3-power-of-3盘整操纵与扩张">3. Power of 3：盘整、操纵与扩张&lt;/h2>
-&lt;p>Power of 3（简称 PO3，在 ICT 体系中也对应 Accumulation-Manipulation-Distribution，即 AMD 模型）把行情展开的节奏拆成了三个经典阶段：&lt;/p>
-&lt;ol>
-&lt;li>&lt;strong>盘整（Consolidation / Accumulation / Distribution）&lt;/strong>：价格在一个较窄的区间内横盘整理。散户通常觉得行情沉闷，但主力正是在这个阶段悄悄建立头寸。&lt;/li>
-&lt;li>&lt;strong>操纵（Manipulation / Liquidity Sweep）&lt;/strong>：价格突然假突破走出区间（向上或向下），诱使散户追单，同时打掉反向持仓者的止损。这不是真正的趋势启动，而是主力为了吃饱流动性故意做出来的动作。&lt;/li>
-&lt;li>&lt;strong>扩张或加速（Acceleration / Expansion / Markup / Markdown）&lt;/strong>：流动性扫荡完成之后，价格迅速收回区间，并向着相反的方向开启一波快速、凌厉的单边走势。&lt;/li>
-&lt;/ol>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/10/27/c662656b.webp" alt="看涨 Power of 3 的完整示意：横盘后跌破区间下沿，再向上扩张">
-&lt;em>黄色虚线框出横盘区间，紫圈标出向下跌破诱空的操纵阶段，随后绿色箭头展示真正的向上扩张阶段。&lt;/em>&lt;/p>
-&lt;h3 id="看涨与看跌的交易执行规则">看涨与看跌的交易执行规则&lt;/h3>
-&lt;p>识别出形态后，作者给出了具体的进场、止损与止盈规则：&lt;/p>
-&lt;table>
-&lt;thead>
-&lt;tr>
-&lt;th>交易要素&lt;/th>
-&lt;th>看跌版本（顶部派发）&lt;/th>
-&lt;th>看涨版本（底部吸筹）&lt;/th>
-&lt;/tr>
-&lt;/thead>
-&lt;tbody>
-&lt;tr>
-&lt;td>行情背景&lt;/td>
-&lt;td>价格经过强劲上涨后进入高位窄幅震荡&lt;/td>
-&lt;td>价格经过大幅下跌后进入低位窄幅震荡&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>操纵动作&lt;/td>
-&lt;td>向上冲破阻力位（诱多扫空头止损）&lt;/td>
-&lt;td>向下跌破支撑位（诱空扫多头止损）&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>&lt;strong>入场信号&lt;/strong>&lt;/td>
-&lt;td>&lt;strong>K 线重新跌回并收在区间内部的那一刻&lt;/strong>&lt;/td>
-&lt;td>&lt;strong>K 线重新拉回并收在区间内部的那一刻&lt;/strong>&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>&lt;strong>止损设置&lt;/strong>&lt;/td>
-&lt;td>假突破那根 K 线的最高点上方&lt;/td>
-&lt;td>近期扫荡波段低点的下方&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>&lt;strong>止盈目标&lt;/strong>&lt;/td>
-&lt;td>下一个主要支撑位&lt;/td>
-&lt;td>下一个重要阻力位&lt;/td>
-&lt;/tr>
-&lt;/tbody>
-&lt;/table>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/10/27/073658.749-c523d524-c74be4f6.webp" alt="看跌 Power of 3 图表案例：上破盘整区间后收回，随后向下扩张">
-&lt;em>黄色框为横盘区间，价格假突破上破后收回，进场做空，止损放刺穿高点上方，目标看向下方支撑。&lt;/em>&lt;/p>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/10/27/c84f00cc.webp" alt="看涨 Power of 3 图表案例：跌破区间后收回，右侧价格随后向上运行">
-&lt;em>黄色框底部出现长下影线下破诱空，收回区间后进场做多，止损放扫荡低点下方，目标看向上方阻力。&lt;/em>&lt;/p>
-&lt;p>Power of 3 的核心在于克制在假突破瞬间去追单的冲动，耐心地等待&lt;strong>价格重新收回区间&lt;/strong>这一步确认。&lt;/p>
-&lt;h2 id="4-订单块大资金强势推动的起点">4. 订单块：大资金强势推动的起点&lt;/h2>
-&lt;p>订单块（Order Block，简称 OB）是指大机构（银行、基金等）集中下单建仓或出货的价格区域。散户无法撼动市场，当图表上出现某根 K 线或某个位置之后价格突然爆发出极强的单向走势，往往就是机构资金进场留下的脚印。&lt;/p>
-&lt;ul>
-&lt;li>&lt;strong>看涨订单块（Bullish OB）&lt;/strong>：强势向上拉升之前的启动区域。&lt;/li>
-&lt;li>&lt;strong>看跌订单块（Bearish OB）&lt;/strong>：强势向下砸盘之前的启动区域。&lt;/li>
-&lt;/ul>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/10/27/e89c830f.webp" alt="看涨与看跌订单块：黄色矩形分别标出向上推动和向下推动的起点区域">
-&lt;em>左侧黄色区域是看涨订单块，右侧黄色区域是看跌订单块，两者都是强单边行情的始发站。&lt;/em>&lt;/p>
-&lt;h3 id="订单块与传统支撑阻力的三大区别">订单块与传统支撑/阻力的三大区别&lt;/h3>
-&lt;p>很多人分不清订单块和传统支撑阻力（S/R），视频专门从三个维度做了对比：&lt;/p>
-&lt;ol>
-&lt;li>&lt;strong>形成逻辑不同&lt;/strong>：支撑阻力来自于价格在某个位置&lt;strong>反复反弹或受阻&lt;/strong>（Repeated Rejections）；订单块则来自大资金&lt;strong>激进爆发推进的起点&lt;/strong>（Impulsive Move）。&lt;/li>
-&lt;li>&lt;strong>形态厚度不同&lt;/strong>：支撑阻力通常是一根细水平线或窄带；订单块是一个相对较厚的实体区间（Thicker Zone），代表机构订单集中挂单的价格带。&lt;/li>
-&lt;li>&lt;strong>回测时效不同（一次性机会 vs 多次生效）&lt;/strong>：强支撑阻力往往能被多次测试（几周内弹个三四次很常见）；订单块通常是&lt;strong>一次性窗口（One-time Window）&lt;/strong>，价格首次回测（Retest）测试大玩家是否护盘，一旦发生反应，原先留在里面的挂单基本被消化完毕，后续不再具备同等优势。&lt;/li>
-&lt;/ol>
-&lt;h3 id="有效订单块的三条硬性筛选规则">有效订单块的三条硬性筛选规则&lt;/h3>
-&lt;p>不是随便一根阳线或阴线都能算订单块。作者强调了三条必不可少的成立条件：&lt;/p>
-&lt;p>&lt;strong>1. 离开时必须留下失衡（Imbalance / FVG）&lt;/strong>：价格必须脱离得非常迅速，在蜡烛图之间留下干净的缺口。如果离开时慢慢吞吞、影线相互交叠，那就不是有效订单块。&lt;strong>画法&lt;/strong>：取失衡发生前的最后一根 K 线，从影线最高点到最低点（Wick High to Wick Low）画矩形。&lt;/p>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/10/27/e8f4ab22.webp" alt="两段强势上涨的对比：右侧出现影线之间的缺口，视频圈出了失衡前的候选订单块 K 线">
-&lt;em>左侧无缺口（No Gap），影线重叠，不能算 OB；右侧留有干净缺口（Gap），紫圈标记的那根 K 线就是有效的订单块。&lt;/em>&lt;/p>
-&lt;p>&lt;strong>2. 必须是未回测过的（Unmitigated）&lt;/strong>：订单块是一次性工具。价格第一次回到这个区域（哪怕只是一根下影线碰到了上边缘），这个订单块就算已被测试（Mitigated），原有的订单已经成交，必须从观察名单中划掉，绝不在第二次回踩时再用它开仓。&lt;/p>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/10/27/cabbc7b9.webp" alt="订单块首次被回测的示意：右侧红色 K 线进入黄色区域，白色箭头标出 Retest">
-&lt;em>右侧回踩 K 线的影线碰触黄色订单块后，该区域的任务就已完成（红叉示意作废），不能反复使用。&lt;/em>&lt;/p>
-&lt;p>&lt;strong>3. 必须伴随结构破坏（BOS 或 CHoCH）确认&lt;/strong>：这是最关键的一环。价格离开之后，必须顺着趋势突破前高/跌破前低（结构突破 BOS），或者打掉反向结构点发生性质转变（CHoCH）。没有打碎结构的启动都是假动作。&lt;/p>
-&lt;p>&lt;img src="https://r2.imgant.com/2026/10/27/e199fe72.png" alt="跌破前低确认看跌订单块">
-&lt;em>价格快速下挫打破原有的上升结构，确认了上方订单块的有效性。&lt;/em>&lt;/p>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/10/27/e95b031b.webp" alt="看跌订单块案例：上方黄色矩形标记候选区域，价格向下突破黄色支撑线确认 BOS">
-&lt;em>上方黄色矩形是订单块，随后价格大阴线下跌并击穿黄色支撑线完成 BOS 确认，等待后续回测。&lt;/em>&lt;/p>
-&lt;h3 id="经典看涨案例订单块与原阻力位的共振">经典看涨案例：订单块与原阻力位的共振&lt;/h3>
-&lt;p>当订单块正好与之前被突破的关键水平位（如原阻力位转支撑位）处于同一价格区间时，就形成了非常强烈的&lt;strong>共振（Confluence）&lt;/strong>。&lt;/p>
-&lt;p>在看涨行情中，价格突破前期阻力并向上飞奔留下两处失衡。我们画出对应的订单块，其中一个订单块正好坐落在原先被突破的阻力线上（阻力转支撑）。当价格第一次回抽到这个重叠区域时，多方力量在此汇聚，回踩后立即展开了强劲的上涨走势。&lt;/p>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/10/27/ea2cdd89.webp" alt="看涨订单块与原阻力位重合，右侧圆圈标出回测位置，虚线箭头指向作者预期的上涨方向">
-&lt;em>黄色水平线是前期阻力，红框是启动上涨的看涨订单块。两者重叠形成共振，右侧紫色圆圈回踩确认后大幅走高。&lt;/em>&lt;/p>
-&lt;h2 id="总结">总结&lt;/h2>
-&lt;p>梳理完这个视频，我觉得它最大的价值不在于教了多少新名词，而是把零散的概念拼成了一套有先后顺序的交易检查清单：&lt;/p>
-&lt;ol>
-&lt;li>&lt;strong>先找流动性（Liquidity）&lt;/strong>：打开图表不要急着找指标，先看盘面上哪里的前高前低最明显、哪里的等高/等低点上方下方堆着大量散户止损。&lt;/li>
-&lt;li>&lt;strong>观察操纵行为（PO3 / Sweep）&lt;/strong>：价格有没有出现冲破这些高低点后又迅速收回的假动作？如果有，说明有人在扫流动性，等待收回区间那一刻的信号。&lt;/li>
-&lt;li>&lt;strong>确认推进痕迹（FVG 与 OB）&lt;/strong>：假动作完成后，价格有没有走出大实体的脱离，并打穿结构（BOS）？如果有，标记出伴随失衡的 FVG 和推进起点的订单块（OB）。&lt;/li>
-&lt;li>&lt;strong>耐心等首次回测（Unmitigated Retest）&lt;/strong>：不要在半空中追单，等价格第一次回到未回测过的 FVG 或订单块区域。进场前看清周围空间，止损严格放在扫荡极值之外，去博取下一个关键流动性目标。&lt;/li>
-&lt;/ol>
-&lt;p>任何技术分析模型都不是胜率 100% 的圣杯。这套方法能帮你理顺“大资金在哪里猎取止损、推进留在哪、回调去哪等”，但在实盘中依然要固定好自己的参考时间周期、回测标准，并严格做好仓位管理。&lt;/p>
-&lt;blockquote>
-&lt;p>视频来源：&lt;a href="https://www.youtube.com/watch?v=QQijkhheJ9g">Learn Every ICT Concept in 17 Minutes (Liquidity, FVG, Order Blocks &amp;amp; More)&lt;/a> - Pro Trading School&lt;/p>
-&lt;/blockquote></description></item></channel></rss>
+&lt;p>如果你平时找工具也曾遇到过「怎么现在才知道这个宝藏软件」或者「被各种水榜搞得眼花缭乱」的烦恼，欢迎去 &lt;a href="https://softbests.com/">softbests.com&lt;/a> 逛逛。遇到收录遗漏或判断偏差，随时欢迎提建议。&lt;/p></description></item></channel></rss>
