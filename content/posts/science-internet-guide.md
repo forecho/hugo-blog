@@ -52,25 +52,6 @@ Shadowsocks 是一个开源的代理软件，可以让你科学上网。你需�
 
 目前我使用的第三方服务是：
 
-[![朵朵云加速](https://r2.imgant.com/2026/07/30/470ec374.png)](https://vip.dd8008.com)
-
-- [朵朵云加速](https://vip.dd8008.com)：这两天我亲自测试了一下，实际表现确实有点出乎意料。🚀
-
-连接速度很快，切换节点基本都是秒连。连续使用下来也很稳定，没有频繁掉线、忽快忽慢的情况。刷 TikTok、看 YouTube 和 Netflix 都很流畅，4K / 8K 视频加载速度也很快，拖动进度条几乎不用等。
-
-它家的节点主要采用：
-
-- ✅ 家宽线路
-- ✅ 原生 IP
-- ✅ 低延迟、连接稳定
-- ✅ 支持 Windows、macOS、Android、iOS 全平台客户端
-
-近期觉得节点卡顿、视频一直转圈的，可以自己试试看。我这边实测下来：**速度快、延迟低，稳定性确实不错。** 朵朵云的价格会高一些，优势是 IP 更纯净，同时提供家宽线路，适合看重线路质量和稳定性的用户。
-
-[![火烧云](https://r2.imgant.com/2026/07/30/a23a2ac8.png)](https://front.cvucqh.com/register?code=Vye52kzA)
-
-- [火烧云](https://front.cvucqh.com/register?code=Vye52kzA)：IP 质量很好，用来访问 Claude 更放心，也能降低因 IP 质量导致的封号风险。它还提供家宽线路，流量不限量，有需要的朋友可以自己去看看。
-
 [![](https://r2.imgant.com/2026/06/16/46a3e1b6.png)](https://xn--9kqz23b19z.com/#/register?code=W8cYeH9o)
 
 - [良心云](https://xn--9kqz23b19z.com/#/register?code=W8cYeH9o)：每月只要 6 块钱，价格很便宜，线路质量也会低一些，适合预算有限、日常使用需求较轻的用户。建议先按月付费体验，确认速度和节点满足自己的使用场景后再长期使用。一分价格一分货，可以根据自己的需求选择。
