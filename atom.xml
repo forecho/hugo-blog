@@ -4,7 +4,7 @@
 &lt;h2 id="一先泼一盆冷水al-brooks-剥头皮的底层数学与铁律">一、先泼一盆冷水：Al Brooks 剥头皮的底层数学与铁律&lt;/h2>
 &lt;p>很多人想学剥头皮，无非是觉得「止损小、来钱快、几分钟就能落袋」。Al Brooks 在系列第 1 课一上来就先把这层滤镜扯掉了。&lt;/p>
 &lt;h3 id="1-最小盈利门槛与-70-的胜率生死线">1. 最小盈利门槛与 70% 的胜率生死线&lt;/h3>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/22/032018.820-e569a306-457cbf1e.png" alt="Al Brooks 剥头皮系列 #01 Slide 1：剥头皮最小盈利门槛、风险回报比与 67% 保本胜率">&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/22/071121.450-4b90410a-e126c7af.png" alt="Al Brooks 剥头皮系列 #01 Slide 1：剥头皮最小盈利门槛、风险回报比与 67% 保本胜率">&lt;/p>
 &lt;p>剥头皮（Scalp）追求的是快进快出，很多时候进场和出场都在同一根 K 线上完成。但绝对不能为了省事去剥 &lt;code>1 tick&lt;/code>，那几乎必亏。Al 给出了各市场的最低目标底线：&lt;/p>
 &lt;ul>
 &lt;li>&lt;strong>E-mini（标普期货）&lt;/strong>：至少 &lt;code>1&lt;/code> 点（&lt;code>4 tick&lt;/code>）&lt;/li>
@@ -21,7 +21,7 @@
 &lt;/ul>
 &lt;p>放到 1 分钟图上，决策时间更短，哪怕每次只亏 &lt;code>2&lt;/code> 到 &lt;code>4&lt;/code> 点，账户也很容易死于「千刀万剐」（a thousand papercuts）。&lt;/p>
 &lt;h3 id="3-顺势止损单-vs-逆势限价单与分批加仓">3. 顺势止损单 vs 逆势限价单与分批加仓&lt;/h3>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/22/032022.786-db72c76b-469c2de5.jpg" alt="Al Brooks 剥头皮系列 #01 Slide 4：2 分钟图配合 10 EMA 的顺势止损单与远离均线反转入场">&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/22/071137.566-6c0e1935-e4e69cda.png" alt="Al Brooks 剥头皮系列 #01 Slide 4：2 分钟图配合 10 EMA 的顺势止损单与远离均线反转入场">&lt;/p>
 &lt;p>在 2 分钟图上，Al 剥头皮时习惯把常用的 20 EMA 换成 &lt;strong>10 EMA&lt;/strong>。两种入场方式对应的押注逻辑截然相反：&lt;/p>
 &lt;ul>
 &lt;li>&lt;strong>止损单（Stop Order）&lt;/strong>：押注&lt;strong>突破成功、趋势延续&lt;/strong>。价格在 10 EMA 下方，遇到阴线收在低点附近往下拐，在其低点下方 &lt;code>1 tick&lt;/code> 挂空单；价格在 10 EMA 上方，遇到阳线收在高点附近往上拐，在其高点上方 &lt;code>1 tick&lt;/code> 挂多单；只有当价格远离均线、且走出高质量反转信号（比如末端 &lt;code>ii&lt;/code> 孕线组合后的强阳线）时，才考虑顺手抓反转。&lt;/li>
@@ -29,7 +29,7 @@
 &lt;/ul>
 &lt;p>因为剥头皮天生盈亏比很差，专业剥头皮者提高胜率最常用的两个手段就是&lt;strong>宽止损&lt;/strong>和&lt;strong>逆向分批加仓&lt;/strong>（Scale In），前提是单笔仓位极小，小到行情大幅反走也不会恐慌。就像州政府卖彩票，偶尔要赔 100 万，但靠极高胜率长期稳赚。&lt;/p>
 &lt;p>下面这张原片对比，把新手和老手面对同一段下跌时的命运画得一清二楚：&lt;/p>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/22/032030.356-3437519a-48324d03.png" alt="Al Brooks 剥头皮系列 #01 Slide 16：新手在加速下跌底部恐慌砍仓，老手如何用小仓位加仓把坏单打平">&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/22/071156.212-6665ff2e-e9355899.png" alt="Al Brooks 剥头皮系列 #01 Slide 16：新手在加速下跌底部恐慌砍仓，老手如何用小仓位加仓把坏单打平">&lt;/p>
 &lt;p>如果先在反弹阳线收盘买了第一笔，又在 &lt;code>ii&lt;/code> 下方加了第二笔，随后遇到 3 根实体越来越大的阴线加速砸盘：新手平时每笔只赚 &lt;code>2&lt;/code> 点，此时彻底扛不住恐慌砍在最低点，两笔合亏 &lt;code>13&lt;/code> 到 &lt;code>14&lt;/code> 点，一单就把前面六七笔好交易全吐回去——弱势交易者总有种神奇的天赋，刚好在行情反转前最后一刻割肉。而老手要么在 &lt;code>ii&lt;/code> 破位时果断小亏出局甚至反手，要么认出 &lt;code>ii&lt;/code> 是小周期三角形（常见最终熊旗），忍住不慌，等底部强阳反转 K 线出来补第 3 笔，反弹回到第一笔附近遇阻全平：第 3 笔的利润直接抵消第 1 笔的亏损，整套单子保本甚至小赚离场。&lt;/p>
 &lt;p>所以 Al 对普通交易者的红线划得很死：&lt;strong>绝大多数人只应该用止损单、不要分批加仓&lt;/strong>。把波段交易当成职业主线，剥头皮只当成小仓位练眼力的爱好——而且学一点剥头皮手法并不亏，因为很多原本奔着波段去的单子中途走弱，最终都会变成剥头皮。&lt;/p>
 &lt;h2 id="二2-分钟-e-mini-逐根拆解tick-账本9-tick-陷阱与波段切换">二、2 分钟 E-mini 逐根拆解：Tick 账本、9-Tick 陷阱与波段切换&lt;/h2>
@@ -47,7 +47,7 @@
 &lt;/ul>
 &lt;h3 id="2-微观经典为什么会有9-tick-空头陷阱">2. 微观经典：为什么会有「9-Tick 空头陷阱」&lt;/h3>
 &lt;p>算清楚上面这笔账，就能瞬间看懂第 2 课里最精彩的一张图：&lt;/p>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/22/032038.328-4ed2683c-4a0d4746.png" alt="Al Brooks 剥头皮系列 #02 Slide 15：9-Tick 空头陷阱与限价单多头在入场 K 线内完成加仓盈利">&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/22/071325.377-00fe0341-fe01725a.png" alt="Al Brooks 剥头皮系列 #02 Slide 15：9-Tick 空头陷阱与限价单多头在入场 K 线内完成加仓盈利">&lt;/p>
 &lt;p>当时盘面刚走出 3 根强势阳线（Bull Surprise）和 5 根多头微通道，大方向已经偏向 &lt;code>Always In Long&lt;/code>，正常应该期待第二段上涨。此时 10 EMA 处收出一根阴线，两组人同时动手：&lt;/p>
 &lt;ol>
 &lt;li>&lt;strong>止损单空头&lt;/strong>：在阴线低点下方 &lt;code>1 tick&lt;/code> 追空，止盈挂在下方 &lt;code>8 tick&lt;/code> 处。要成交，价格必须跌到低点下方 &lt;code>10 tick&lt;/code>。&lt;/li>
@@ -55,7 +55,7 @@
 &lt;/ol>
 &lt;p>结果这根 K 线不多不少，刚好向下打了 &lt;strong>&lt;code>9 tick&lt;/code>&lt;/strong> 就掉头拉回！限价单多头顺利在低位加到仓，并在同一根 K 线反弹回前低时直接第一单保本、第二单赚 2 点离场；而被卡在 &lt;code>10 tick&lt;/code> 门外没成交止盈的止损单空头瞬间被套，只能恐慌回补，反而给多头送了燃料。&lt;/p>
 &lt;h3 id="3-什么时候不用急着剥完就跑直接拿波段">3. 什么时候不用急着剥完就跑，直接拿波段？&lt;/h3>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/22/032045.238-9aa223bf-4ba642ff.png" alt="Al Brooks 剥头皮系列 #02 Slide 17：Higher Low Double Bottom 强阳反转，既可剥头皮也可按 TBTL 拿波段">&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/22/071211.537-099f9f93-eccefcd3.png" alt="Al Brooks 剥头皮系列 #02 Slide 17：Higher Low Double Bottom 强阳反转，既可剥头皮也可按 TBTL 拿波段">&lt;/p>
 &lt;p>如果一味只拿 &lt;code>1&lt;/code> 到 &lt;code>2&lt;/code> 点，很容易错过一整天最好赚的一段。Slide 17 就是一个标准的「剥头皮与波段通吃」结构：&lt;/p>
 &lt;ul>
 &lt;li>价格先走完抛物线楔形（Parabolic Wedge）急跌，二次探底走出&lt;strong>更高低点双底&lt;/strong>（Higher Low Double Bottom）；&lt;/li>
@@ -69,7 +69,7 @@
 &lt;li>&lt;strong>别轻易「直接反手」&lt;/strong>：空单刚止损，大多数人情绪上没法在几秒内客观转成多头思维，仓促反手胜率极低。不如先平仓空看一两根 K 线，等脑子冷静下来再顺新方向做。&lt;/li>
 &lt;/ul>
 &lt;h3 id="4-2-小时-18-点900的复盘账单为什么依然劝你做波段">4. 2 小时 +18 点（$900）的复盘账单，为什么依然劝你做波段&lt;/h3>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/22/032054.596-59645191-4dcf5a3e.png" alt="Al Brooks 剥头皮系列 #02 Slide 34：2 分钟 E-mini 两小时完整剥头皮账单，净赚 18 点（$900）">&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/22/071229.655-a0a9a1af-f10890ac.png" alt="Al Brooks 剥头皮系列 #02 Slide 34：2 分钟 E-mini 两小时完整剥头皮账单，净赚 18 点（$900）">&lt;/p>
 &lt;p>把这段 2 小时的合理剥头皮全部加起来（多笔 &lt;code>+2&lt;/code>、震荡段 &lt;code>+1&lt;/code>、底部反抽吃了一笔 &lt;code>-3&lt;/code>），理论净盈利是 &lt;code>18&lt;/code> 点（单张 ES 合约 &lt;code>$900&lt;/code> 减手续费）；一整天的 2 分钟图上，合理剥头皮机会至少在 &lt;code>50&lt;/code> 个以上。&lt;/p>
 &lt;p>但 Al 说得极其坦诚：他交易将近 &lt;code>35&lt;/code> 年，从未见过谁能一整天完美剥头皮，他自己也没做到过。高强度盯盘一两个小时就会注意力涣散、决策变慢，就像老喜剧《我爱露西》里的巧克力工厂流水线，速度一快手忙脚乱直接崩盘。交易要兼顾「赚钱」和「做得开心」，如果打算干一辈子，还是把重心放在 5 分钟图波段上更持久。&lt;/p>
 &lt;h2 id="三rose-的-2-分钟简化实战只用-10-ema-与-20-ema-读懂机器方向">三、Rose 的 2 分钟简化实战：只用 10 EMA 与 20 EMA 读懂机器方向&lt;/h2>
@@ -113,7 +113,7 @@
 &lt;li>涨势出现三推减速或阴线收低时（如第 3、4、6 笔）：严格只在极高位挂限价空单，快手抓 &lt;code>1&lt;/code> 点回调就撤。&lt;/li>
 &lt;/ul>
 &lt;h3 id="3-10-笔实盘成绩单与剥头皮的隐形杀手手续费">3. 10 笔实盘成绩单与剥头皮的隐形杀手：手续费&lt;/h3>
-&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/22/032137.561-cd6edb05-57d84a3c.png" alt="Al Brooks 15 秒图连续 10 笔剥头皮资金曲线：8 胜 2 保本，净利 $376">&lt;/p>
+&lt;p>&lt;img src="https://imgant.forecho.com/2026/12/22/071246.760-6d9c83d3-f5025b70.png" alt="Al Brooks 15 秒图连续 10 笔剥头皮资金曲线：8 胜 2 保本，净利 $376">&lt;/p>
 &lt;p>最终 10 笔成绩单非常直观：&lt;strong>8 笔各赚 &lt;code>1&lt;/code> 点，2 笔保本，0 笔点数亏损&lt;/strong>，扣除手续费后净赚 &lt;strong>&lt;code>$376&lt;/code>&lt;/strong>。&lt;/p>
 &lt;p>但成绩单里藏着一个最容易被新手忽略的细节：那 2 笔完全没亏点数的保本单（第 1 笔加仓解套保本，第 7 笔因为主电脑实盘出现好机会怕分心提前保本平掉），在 TradeStation 绩效表里全被标成了&lt;strong>亏损单&lt;/strong>——因为每笔进出光是手续费就扣掉 &lt;strong>&lt;code>$2.40&lt;/code>&lt;/strong>。放到实盘高频剥头皮里，只要你多打平几笔、或者手滑吃一两笔大止损，手续费和滑点很快就会把微薄的期望值吃干抹净。&lt;/p>
 &lt;h2 id="五把-4-份素材合在一起普通交易者该怎么取舍">五、把 4 份素材合在一起，普通交易者该怎么取舍&lt;/h2>
